@@ -1,4 +1,4 @@
 {
-  "ancla": "* [_i12900_probe_20261221](_i12900_probe_20261221.md)",
-  "linea_nueva": "* [I12900_expr_a](i12900_expr_a.md)"
+  "ancla": "* [I12900_expr_a](i12900_expr_a.md)",
+  "linea_nueva": "* [I12900_pathexpr_{{ 7*7 }}](i12900_pathexpr_{{ 7*7 }}.md)"
 }
