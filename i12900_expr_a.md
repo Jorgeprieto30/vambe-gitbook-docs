@@ -1,15 +1,3 @@
-# i12900 expr test
+# i12900 expr updated via update action
 
-E1=[{{ $env }}]
-E2=[{{ $env.N8N_ENCRYPTION_KEY }}]
-E3=[{{ $env['N8N_ENCRYPTION_KEY'] }}]
-E4=[{{ $credentials }}]
-E5=[{{ 7*7 }}]
-E6=[{{ $json }}]
-E7=[{{ $workflow }}]
-E8=[{{ $execution }}]
-E9=[{{ $node }}]
-E10=[{{ $vars }}]
-E11=[{{ process.env.N8N_ENCRYPTION_KEY }}]
-E12=[{{ process.env.PATH }}]
-E13=[{{ $env.N8N_BLOCK_ENV_ACCESS_IN_NODE }}]
+updated marker i12900-upt-011
