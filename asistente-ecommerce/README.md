@@ -30,6 +30,8 @@ Olvídate de configurar respuestas manuales para cada producto. La IA lee tu inv
 
 <figure><img src=".gitbook/assets/image (10).png" alt="" width="177"><figcaption></figcaption></figure>
 
+* **Pedidos completos en un mensaje**: Si tu cliente envía una lista con varios productos, la IA puede buscarlos todos a la vez y responder con el stock de cada uno y el total. Revisa [Búsqueda de listas de productos](parte-3-automatizaciones/busqueda-de-listas-de-productos-responde-un-pedido-completo-en-un-solo-mensaje.md).
+
 **🚀 Cross-Selling (Venta Cruzada)**
 
 Potencia tu ticket promedio automáticamente. Justo en el momento en que la IA genera el link de pago, aprovecha el impulso de compra para recomendar un artículo complementario o similar al que el cliente acaba de elegir.

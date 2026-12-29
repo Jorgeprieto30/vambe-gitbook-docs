@@ -23,13 +23,13 @@ Envíame es una plataforma que conecta e-commerces con múltiples transportistas
 
 ### Paso 1: Conectar Envíame en Vambe
 
-Ve a **Ajustes → Integraciones**. En la sección **Ecommerce** encontrarás la tarjeta de **Envíame**.
+Ve a **Conexiones → Integraciones** y haz clic en **+ Conectar nuevo**. En la categoría **Ecommerce** encontrarás **Envíame**.
 
-<figure><img src="../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-conectar-ecommerce.webp" alt="Ventana Conectar integración con Envíame en la categoría Ecommerce"><figcaption></figcaption></figure>
 
-Haz clic en la tarjeta para abrir el detalle de la integración y luego presiona el botón **Conectar**.
+Selecciónalo y haz clic en **Conectar**. En el panel que se abre, haz clic otra vez en **Conectar** para ingresar tus credenciales.
 
-<figure><img src="../.gitbook/assets/image (16).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-enviame.webp" alt="Panel de Envíame con el botón Conectar"><figcaption></figcaption></figure>
 
 ***
 
@@ -44,7 +44,7 @@ Se abrirá el formulario de autenticación. Debes completar dos campos:
 
 Una vez completados los campos, haz clic en **Siguiente**. La conexión quedará autenticada y lista para usarse.
 
-<figure><img src="../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-env-token.webp" alt="Formulario para conectar Envíame con el nombre de la conexión y el token" width="400"><figcaption></figcaption></figure>
 
 ***
 
@@ -52,24 +52,24 @@ Una vez completados los campos, haz clic en **Siguiente**. La conexión quedará
 
 Con la conexión creada, el siguiente paso es asociarla al asistente que consulta el estado de pedidos.
 
-1. Dirígete al **asistente** de e-commerce que tenga configurada la función `Get order status` (también llamada _Obtener Estado de Orden_).
-2. En el caso posible o pasos a seguir agregar la función.
+1. En **Construir → Asistentes**, haz clic en **Editar** en tu asistente de e-commerce.
+2. En **Casos posibles** o en **Pasos a seguir**, agrega la función **Get order status** (también llamada _Obtener Estado de Orden_) donde el cliente pregunta por su pedido.
 
-<figure><img src="../.gitbook/assets/image (20).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-env-caso.webp" alt="Bloque Casos posibles con la función Get order status cuando el cliente pregunta por su pedido"><figcaption></figcaption></figure>
 
-1. Haz clic en el ícono de configuración (⚙️) junto a **Get order status**.
+3. Haz clic en el ícono de configuración (⚙️) junto a **Get order status**.
 
 ***
 
 ### Paso 4: Configurar el proveedor de seguimiento
 
-Dentro del modal de configuración de la función verás los campos habituales (Nombre, Descripción, E-commerce). Ahora hay un campo nuevo:
+Dentro del modal de configuración de la función verás los campos habituales (Nombre, Descripción, E-commerce) y también:
 
 * **Proveedor de seguimiento (opcional):** Selecciona aquí la conexión de Envíame que creaste en el paso anterior (ej. `demo-enviame-1`).
 
 Haz clic en **Guardar**.
 
-<figure><img src="../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-env-funcion.webp" alt="Función Obtener Estado de Orden con Envíame como proveedor de seguimiento" width="520"><figcaption></figcaption></figure>
 
 ***
 
@@ -78,6 +78,12 @@ Haz clic en **Guardar**.
 Una vez configurado, el asistente sigue este orden al recibir una pregunta sobre el estado de un pedido:
 
 1. **Primero consulta Envíame** usando el número de orden y el proveedor configurado.
-2. **Si Envíame no tiene datos disponibles**, hace fallback y consulta el estado directamente desde el e-commerce conectado (comportamiento anterior).
+2. **Si Envíame no tiene datos disponibles**, hace fallback y consulta el estado directamente desde el e-commerce conectado.
 
 Esto garantiza que el cliente siempre reciba la información más precisa posible, aprovechando la red de couriers de Envíame cuando está disponible.
+
+***
+
+### Avisa cada cambio sin que te pregunten
+
+Con Envíame conectado, también puedes escribirle al comprador cuando su pedido está en tránsito, listo para retiro o tuvo un problema en la entrega. Configúralo con un workflow siguiendo la guía de [Avisos de estado de envío](avisos-de-estado-de-envio-informa-a-tu-comprador-sin-que-tenga-que-preguntar.md).

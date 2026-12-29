@@ -18,3 +18,5 @@
 * [Integración con Envíame: Seguimiento de pedidos en tiempo real](parte-3-automatizaciones/integracion-con-enviame-seguimiento-de-pedidos-en-tiempo-real.md)
 * [Cambio de dirección de envío en Shopify](parte-3-automatizaciones/cambio-de-direccion-de-envio-en-shopify.md)
 * [Recuperación de carrito abandonado: configura tu flujo desde Vambe](parte-3-automatizaciones/recuperacion-de-carrito-abandonado-configura-tu-flujo-desde-vambe.md)
+* [Avisos de estado de envío: informa a tu comprador sin que tenga que preguntar](parte-3-automatizaciones/avisos-de-estado-de-envio-informa-a-tu-comprador-sin-que-tenga-que-preguntar.md)
+* [Búsqueda de listas de productos: responde un pedido completo en un solo mensaje](parte-3-automatizaciones/busqueda-de-listas-de-productos-responde-un-pedido-completo-en-un-solo-mensaje.md)

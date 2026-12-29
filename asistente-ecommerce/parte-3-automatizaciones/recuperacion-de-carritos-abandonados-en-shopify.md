@@ -94,13 +94,9 @@ No cierres esta pestaña, ya que volveremos a copiar esta información.
 5.  Seleccionar Crear **Automatizacion Personalizada**<br>
 
     <figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
-
-
 6.  Seleccionar **Explorar Plantillas**<br>
 
     <figure><img src="../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
-
-
 7. Selecciona la plantilla **Recuperar un pedido abandonado**.
 
 ![](<../.gitbook/assets/image png Dec 23 2025 01 31 29 3983 PM.png>)
@@ -124,7 +120,7 @@ Dentro del flujo de automatización:
 
 Recomendación: 5 horas.
 
-<figure><img src="../.gitbook/assets/image (24).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (23).png" alt=""><figcaption></figcaption></figure>
 
 Este valor puedes ajustarlo según tu estrategia.
 {% endstep %}
@@ -155,7 +151,7 @@ Usa la información de Vambe que obtuviste en el Paso 1. Copia y pega donde apar
 
 Volver a Shopify y seleccionar **Importar Curl** y pegar el copiado en Vambe<br>
 
-<figure><img src="../.gitbook/assets/image (29).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (28).png" alt=""><figcaption></figcaption></figure>
 
 Luego click en Importar y listo !<br>
 {% endstep %}
