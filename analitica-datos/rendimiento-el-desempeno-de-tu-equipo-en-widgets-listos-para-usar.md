@@ -12,9 +12,9 @@ Como el resto de los dashboards de Servicio, Rendimiento se filtra por rango de 
 
 Junto al selector de período encontrarás dos filtros rápidos, **Equipo** y **Ejecutivo**, que acotan el dashboard al instante: elige uno o varios equipos, o busca directamente a la persona que te interesa, y los widgets, los drill-downs, el PDF y el export a Excel se ajustan al momento. Es un filtro temporal, así que puedes acotar la vista para revisar un caso puntual sin tocar las vistas guardadas del dashboard.
 
-![Filtro rápido de Equipo, con selección múltiple por checkbox](.gitbook/assets/filtro-equipo.png)
+<figure><img src=".gitbook/assets/nv-rend-equipo.webp" alt="Filtro rápido de Equipo, con buscador y selección múltiple"><figcaption></figcaption></figure>
 
-![Dashboard filtrado por Equipo y Ejecutivo, con los widgets y la tabla ya acotados a la selección](.gitbook/assets/filtro-equipo-ejecutivo.png)
+<figure><img src=".gitbook/assets/nv-rend-ejecutivo.webp" alt="Filtro rápido de Ejecutivo sobre la tabla de rendimiento"><figcaption></figcaption></figure>
 
 Al final del dashboard encontrarás dos widgets pensados específicamente para leer el desempeño de tu equipo sin cruzar reportes por tu cuenta: un **widget agrupado** con las métricas clave del equipo, y un **widget de actividad** para revisar qué pasó en cualquier bloque de tiempo del día.
 
@@ -53,7 +53,7 @@ El widget de actividad muestra el volumen de eventos de tu equipo dividido en bl
 
 Debajo de los widgets encontrarás la tabla de rendimiento por Ejecutivo, con los tickets, tasas, cumplimiento de SLA, plantillas enviadas, horas en línea y CSAT de cada uno. Puedes elegir qué columnas mostrar según lo que te interese: si tu cuenta no tiene configurado SLA o CSAT, por ejemplo, puedes ocultar esas columnas y quedarte solo con la información que sí usas.
 
-![Tabla de rendimiento por Ejecutivo, con las columnas de tickets, tasas, SLA, plantillas, horas en línea y CSAT](https://3650857209-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FR6k5cMG5ynKIqrRSg5Ph%2Fuploads%2FHAmupAa13AmFVYManFlJ%2Ftabla-rendimiento-ejecutivos.png?alt=media)
+<figure><img src=".gitbook/assets/nv-rend-tabla.webp" alt="Tabla de rendimiento por Ejecutivo, con las columnas de tickets, tasas, SLA, horas y CSAT"><figcaption></figcaption></figure>
 
 #### Las columnas de SLA: el cumplimiento como dato principal
 
@@ -77,17 +77,17 @@ Al hacer clic en cualquier fila de la tabla de Ejecutivos se abre el detalle de 
 
 Cada tarjeta de métrica se compara por defecto contra el **promedio del equipo**, pero puedes cambiar el punto de referencia con el selector **Comparar con**, eligiendo el **período anterior** o a otro **Ejecutivo** específico. Junto al valor de la tarjeta verás el del punto de comparación y la diferencia entre ambos, en verde si el Ejecutivo queda por sobre ese punto y en rojo si queda por debajo.
 
-![Tarjetas de métricas del detalle de un Ejecutivo, cada una con el valor comparado y la diferencia en verde o rojo](.gitbook/assets/comparar-con.png)
+<figure><img src=".gitbook/assets/nv-rend-comparar.webp" alt="Detalle de un Ejecutivo con el selector Comparar con abierto"><figcaption></figcaption></figure>
 
 #### Evolución de métrica: el mismo número, a lo largo del período
 
 El gráfico de **Evolución de métrica** muestra cómo se movió una métrica específica durante el período seleccionado: **Tickets totales**, **Tasa de éxito**, **CSAT**, **Horas en línea**, **SLA primera respuesta** o **SLA resolución**, según cuál elijas desde el selector sobre el gráfico. La línea del Ejecutivo se dibuja junto a la del punto que escogiste en Comparar con, para que el contraste se vea de un vistazo y no solo en el número de la tarjeta.
 
-![Selector de métrica del gráfico de Evolución de métrica, con la línea de Promedio del equipo ya visible](.gitbook/assets/evolucion-selector-metrica.png)
+<figure><img src=".gitbook/assets/nv-rend-metrica.webp" alt="Selector de métrica del gráfico de Evolución de métrica, junto a la línea de Promedio del equipo"><figcaption></figcaption></figure>
 
-También puedes agrupar la evolución por día o por semana, según qué tan al detalle quieras revisar el período.
+También puedes agrupar la evolución por día, por semana o por mes, según qué tan al detalle quieras revisar el período.
 
-![Evolución de métrica mostrando Tasa de éxito con agrupación Semanal](.gitbook/assets/evolucion-semanal.png)
+<figure><img src=".gitbook/assets/nv-rend-semana.webp" alt="Selector para agrupar la evolución por día, semana o mes"><figcaption></figcaption></figure>
 
 #### Incumplimientos de SLA en el detalle individual
 

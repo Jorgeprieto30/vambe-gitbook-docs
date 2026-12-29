@@ -19,10 +19,10 @@ Una **app** es una página de analítica que no tienes que construir pieza por p
 * **Apps de Vambe** (pestaña **Analítica Vambe**): vienen listas en todas las cuentas y no se editan. **Resumen** te da la vista general de tu operación (mensajes, contactos, cobertura de IA y tickets), y **Email** muestra la entregabilidad de tus correos.
 * **Apps de la cuenta** (pestaña **Tu analítica**): las que crea tu equipo. Pueden ser privadas, visibles para todo el equipo o compartidas con personas puntuales.
 
-<figure><img src=".gitbook/assets/ap-01-resumen.webp" alt="App Resumen con las métricas generales de conversaciones y tickets"><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/nv-apps-resumen.webp" alt="App Resumen con las métricas generales de conversaciones"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-¿Una app de Vambe se parece a lo que necesitas, pero no del todo? Usa **Usar como base** para crear tu propia versión y modificarla.
+¿Una app de Vambe se parece a lo que necesitas, pero no del todo? Usa **Duplicar** para crear tu propia versión y modificarla.
 {% endhint %}
 
 ***
