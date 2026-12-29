@@ -4,7 +4,7 @@ Al conectar tu tienda **PrestaShop** con Vambe, tu asistente de IA trabaja con l
 
 La conexión se hace una sola vez, toma unos minutos y se realiza con un módulo de Vambe que se instala en tu tienda. En este artículo verás qué puede hacer tu asistente con PrestaShop, qué información utiliza y cómo conectar tu tienda paso a paso.
 
-> Para entrar: en Vambe, ve a **Configuración**, luego a **Integraciones** y selecciona **PrestaShop**.
+> Para entrar: en el menú de la izquierda de Vambe, ve a **Conexiones** y luego a **Integraciones**. Haz clic en **Conectar nuevo** y selecciona **PrestaShop**. Si tu menú no muestra Conexiones, encontrarás Integraciones dentro de **Ajustes**.
 
 ***
 
@@ -53,7 +53,7 @@ Vambe accede a tu tienda en modo de **solo lectura**: nunca modifica tus product
 {% step %}
 ### Instala el módulo de Vambe
 
-1. En Vambe, ve a **Configuración → Integraciones → PrestaShop** y descarga el **Módulo de Vambe para PrestaShop** (`batchcart.zip`).
+1. En Vambe, ve a **Conexiones → Integraciones**, haz clic en **Conectar nuevo**, selecciona **PrestaShop** y descarga el **Módulo de Vambe para PrestaShop** (`batchcart.zip`).
 2. En tu tienda, ve a **Módulos → Gestor de módulos → Subir un módulo** y selecciona ese archivo.
 
 {% hint style="info" %}

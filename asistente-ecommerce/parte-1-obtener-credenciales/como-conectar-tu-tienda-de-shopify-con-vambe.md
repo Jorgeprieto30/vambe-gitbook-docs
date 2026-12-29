@@ -19,20 +19,21 @@ Requisitos previos
 #### Ingresar a Integraciones en Vambe
 
 * Ingresa a **Vambe**.
-* Dirígete al menú inferior izquierdo y haz clic en **Ajustes**.
-* Luego selecciona **Integraciones**.
-* Busca **Shopify** en el listado de integraciones disponibles.
-* Haz clic sobre **Shopify**.
+* En el menú de la izquierda, haz clic en **Conexiones** y luego en **Integraciones**. Si tu menú no muestra Conexiones, encontrarás Integraciones dentro de **Ajustes**.
+* En la esquina superior derecha, haz clic en **Conectar nuevo**.
+* Dentro de la categoría **Ecommerce**, selecciona **Shopify** y haz clic en **Conectar**.
 
-![Integración Shopify en Vambe](<../.gitbook/assets/image png Dec 23 2025 12 15 51 2299 PM.png>)
+<figure><img src="../.gitbook/assets/magento-paso-1-conexiones-integraciones.png" alt="Pantalla Integraciones dentro de Conexiones, con el botón Conectar nuevo destacado"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/shopify-seleccionar.png" alt="Ventana Conectar integración, categoría Ecommerce, con Shopify destacado"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 #### Ir a Shopify App Store
 
-* Dentro de la integración de Shopify, haz clic en **Ir a instalar desde Shopify App Store**.
+* En el detalle de la integración de Shopify, haz clic en **Ir a instalar desde Shopify App Store**.
 
-![Ir a Shopify App Store](<../.gitbook/assets/image png Dec 23 2025 12 17 46 4294 PM.png>)
+<figure><img src="../.gitbook/assets/shopify-paso-2-instalar-app-store.png" alt="Detalle de la integración de Shopify con la opción Ir a instalar desde Shopify App Store destacada" width="480"><figcaption></figcaption></figure>
 
 * Automáticamente serás redirigido a la **Shopify App Store**.
 {% endstep %}
@@ -56,12 +57,12 @@ Una vez completado este paso, la aplicación quedará instalada en tu tienda y a
 #### Volver a Vambe y finalizar
 
 * Una vez instalada la aplicación en Shopify, regresa a **Vambe**.
-* La integración quedará disponible y lista para ser utilizada.
+* Entra a **Conexiones → Integraciones → Shopify**. Tu tienda aparecerá en **Tus cuentas** con un check verde.
 * A partir de este momento, Vambe podrá interactuar con tu tienda según los flujos y asistentes que configures.
 
-![Integración activa en Vambe](<../.gitbook/assets/image png Dec 23 2025 12 22 29 1673 PM.png>)
+<figure><img src="../.gitbook/assets/shopify-conectado.png" alt="Detalle de Shopify con la tienda conectada en Tus cuentas y un check verde"><figcaption></figcaption></figure>
 
-Si vuelves a Vambe y no te aparece conectando, debes recargar la página.
+Si vuelves a Vambe y tu tienda no aparece conectada, recarga la página.
 {% endstep %}
 {% endstepper %}
 

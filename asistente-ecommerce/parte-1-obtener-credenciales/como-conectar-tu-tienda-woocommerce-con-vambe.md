@@ -19,23 +19,25 @@ Requisitos previos
 #### Ingresar a Integraciones en Vambe
 
 * En Vambe, dirígete al menú lateral izquierdo.
-* Haz clic en **Ajustes**.
-* Ingresa a la sección **Integraciones**.
-* Busca y selecciona **WooCommerce**.
+* Haz clic en **Conexiones** y luego en **Integraciones**. Si tu menú no muestra Conexiones, encontrarás Integraciones dentro de **Ajustes**.
+* En la esquina superior derecha, haz clic en **Conectar nuevo**.
+* Dentro de la categoría **Ecommerce**, selecciona **WooCommerce** y haz clic en **Conectar**.
 
-![](<../.gitbook/assets/image png Dec 23 2025 12 36 51 5581 PM.png>)
+<figure><img src="../.gitbook/assets/magento-paso-1-conexiones-integraciones.png" alt="Pantalla Integraciones dentro de Conexiones, con el botón Conectar nuevo destacado"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/woocommerce-seleccionar.png" alt="Ventana Conectar integración, categoría Ecommerce, con WooCommerce destacado"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 #### Descargar el plugin de WooCommerce
 
-* Dentro de la integración de WooCommerce, haz clic en **Conectar**.
+* En el detalle de la integración de WooCommerce, haz clic en **Conectar**.
 
-![](<../.gitbook/assets/image png Dec 23 2025 12 37 29 2146 PM.png>)
+<figure><img src="../.gitbook/assets/woocommerce-conectar.png" alt="Detalle de la integración de WooCommerce con el botón Conectar destacado"><figcaption></figcaption></figure>
 
 * Vambe te mostrará un archivo para descargar.
 
-![](<../.gitbook/assets/image png Dec 23 2025 12 38 12 4279 PM.png>)
+<figure><img src="../.gitbook/assets/woocommerce-plugin.png" alt="Formulario Conectar Vambe a WooCommerce con el archivo del plugin destacado" width="420"><figcaption></figcaption></figure>
 
 * **Descarga obligatoriamente este archivo**, ya que es el plugin que permitirá la conexión entre WooCommerce y Vambe.
 {% endstep %}
@@ -71,12 +73,10 @@ Requisitos previos
 {% step %}
 #### Verificar la conexión
 
-* Vuelve a **Ajustes → Integraciones → WooCommerce** en Vambe.
-* Deberías ver la integración como **Conectado**.
+* Vuelve a **Conexiones → Integraciones → WooCommerce** en Vambe.
+* Tu tienda debería aparecer en **Tus cuentas** con un check verde.
 
 ✅ Si la integración aparece activa, tu tienda WooCommerce ya está correctamente conectada a Vambe.
-
-![](<../.gitbook/assets/image png Dec 23 2025 12 45 42 7574 PM.png>)
 {% endstep %}
 {% endstepper %}
 

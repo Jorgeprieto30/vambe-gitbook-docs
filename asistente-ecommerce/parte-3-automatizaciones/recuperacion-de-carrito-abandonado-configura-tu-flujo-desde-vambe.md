@@ -106,7 +106,7 @@ El indicador de salud te avisa cuando algo impide que el flujo funcione. Si una 
 Por ejemplo, una plantilla que está **En revisión** te permite guardar el flujo, pero este se mantiene inactivo. Cuando WhatsApp aprueba la plantilla, el flujo se vuelve a activar.
 
 {% hint style="warning" %}
-La detección del carrito abandonado sigue llegando desde tu tienda. En Shopify necesitas tener configurado Flow; en WooCommerce, el plugin activado, y en PrestaShop, el módulo **Batch Cart** con el permiso `batchcart_abandoned_carts`. Revisa las guías de [Shopify](recuperacion-de-carritos-abandonados-en-shopify.md), [WooCommerce](como-activar-la-recuperacion-de-carritos-abandonados-en-woocommerce.md) y [PrestaShop](../parte-1-obtener-credenciales/como-conectar-tu-tienda-prestashop-con-vambe.md) para dejarlo listo.
+La detección del carrito abandonado sigue llegando desde tu tienda. En Shopify necesitas tener configurado Flow; en WooCommerce, el plugin activado, y en PrestaShop, el módulo **Batch Cart** con el permiso `batchcart_abandoned_carts`. En Magento basta con tener la tienda conectada: Vambe revisa los carritos cada hora y el mensaje sale normalmente entre 1 y 2 horas después del último cambio del carrito. Revisa las guías de [Shopify](recuperacion-de-carritos-abandonados-en-shopify.md), [WooCommerce](como-activar-la-recuperacion-de-carritos-abandonados-en-woocommerce.md), [PrestaShop](../parte-1-obtener-credenciales/como-conectar-tu-tienda-prestashop-con-vambe.md) y [Magento](../parte-1-obtener-credenciales/como-conectar-tu-tienda-magento-con-vambe.md) para dejarlo listo.
 {% endhint %}
 
 ***

@@ -18,17 +18,17 @@ description: >-
 ### Ingresar a Integraciones en Vambe
 
 1. En Vambe, dirígete al menú lateral izquierdo.
-2. Haz clic en **Ajustes**.
-3. Ingresa a la sección **Integraciones**.
-4. Dentro de la categoría **Ecommerce**, busca y selecciona **Odoo Ecommerce**.
+2. Haz clic en **Conexiones** y luego en **Integraciones**. Si tu menú no muestra Conexiones, encontrarás Integraciones dentro de **Ajustes**.
+3. En la esquina superior derecha, haz clic en **Conectar nuevo**.
+4. Dentro de la categoría **Ecommerce**, selecciona **Odoo Ecommerce** y haz clic en **Conectar**.
 
-<figure><img src="../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/magento-paso-1-conexiones-integraciones.png" alt="Pantalla Integraciones dentro de Conexiones, con el botón Conectar nuevo destacado"><figcaption></figcaption></figure>
 
 ***
 
 ### Conectar tu tienda
 
-1. Dentro de la integración de Odoo Ecommerce, haz clic en **Conectar**.
+1. En el detalle de la integración de Odoo Ecommerce, haz clic en **Conectar**.
 2. Se abrirá un formulario con tres campos obligatorios:
 
 | Campo             | Descripción                                 | Ejemplo                     |
@@ -46,7 +46,7 @@ description: >-
 
 Una vez completada la conexión:
 
-1. Vuelve a **Ajustes → Integraciones → Odoo Ecommerce** en Vambe.
+1. Vuelve a **Conexiones → Integraciones → Odoo Ecommerce** en Vambe.
 2. Deberías ver la integración como **Conectado**.
 3. Vambe comenzará a sincronizar automáticamente los productos de tu tienda.
 

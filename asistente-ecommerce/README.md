@@ -2,18 +2,23 @@
 description: >-
   Transforma tu tienda online. Descubre cómo la IA gestiona tu catálogo en
   tiempo real, recupera carritos, cierra ventas y mide resultados en Shopify,
-  WooCommerce y Jumpseller.
+  WooCommerce, Jumpseller, Magento y más.
 ---
 
 # Asistente Ecommerce: Tu vendedor experto con IA
 
 El **Asistente Ecommerce** de Vambe no es solo un chatbot; es un vendedor entrenado capaz de conectarse directamente al "cerebro" de tu tienda online.
 
-Actualmente, soportamos integración nativa con las tres plataformas líderes del mercado:
+Vambe se integra de forma nativa con las principales tiendas del mercado:
 
 * 🛍️ **Shopify**
 * 🟣 **WooCommerce**
 * 🏷️ **Jumpseller**
+* 🧡 **Magento**
+* 🛒 **PrestaShop**
+* 🟪 **Odoo Ecommerce**
+
+Las funciones disponibles pueden variar según la tienda. En la guía de conexión de cada una encontrarás el detalle.
 
 Al conectar tu tienda, habilitas a la Inteligencia Artificial para realizar el ciclo completo de venta: desde la recomendación del producto hasta el cobro y la recuperación de ventas perdidas.
 
