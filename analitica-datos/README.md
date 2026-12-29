@@ -12,24 +12,29 @@ El SLA no es solo una métrica: es una herramienta de gestión que te permite pa
 
 El SLA se configura dentro de cada tipo de ticket. Para llegar ahí:
 
-1. Ve al menú lateral izquierdo y selecciona **CRM**.
-2. Dentro de CRM, entra a **Configurar Tickets**.
-3. Ubica el ticket al que quieres aplicar el SLA y haz clic en **Ir a editar**.
+1. En el menú de la izquierda, ve a **Atender → Embudo** y abre el embudo que quieres configurar.
+2. Haz clic en **⋯**, arriba a la derecha, y elige **Editar embudo**.
+3. Entra a **Ticket** y abre la pestaña **SLA, NPS, calidad**.
 
-> 💡 Si aún no tienes tickets creados, puedes crear uno nuevo desde esta misma vista con el botón **Crear nuevo ticket**.
+> 💡 Si varios embudos comparten el mismo ticket, el SLA se aplica a todos ellos. Para ver todos tus tickets juntos, ve a **Construir → Embudos** y abre la pestaña **Tickets**.
 
-<figure><img src=".gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/nd-embudo-ticket-sla.webp" alt="Configuración del ticket de un embudo con la pestaña SLA, NPS, calidad y la tarjeta Políticas SLA"><figcaption></figcaption></figure>
 
 #### Paso 2 — Abrir el módulo de SLA
 
-Dentro del editor del ticket, verás un panel lateral con la opción **Configurar SLA**. Desde ahí puedes gestionar todas las políticas de tiempo para ese tipo de ticket.
+En la tarjeta **Políticas SLA**, haz clic en **Administrar**. Se abre el panel **Configurar SLA**, desde donde puedes gestionar todas las políticas de tiempo para ese tipo de ticket.
 
-<figure><img src=".gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+> 💡 También puedes entrar directo desde **Servicio → Ajustes del ticket**, con el botón **Configurar SLA** de cada ticket.
+
+<figure><img src=".gitbook/assets/nd-sla-config.webp" alt="Panel Configurar SLA con el nombre, el horario laboral y las tres métricas"><figcaption></figcaption></figure>
 
 Antes de crear una política, define:
 
 * **Nombre de la política** — ponle un nombre descriptivo (ej: "**SLA Soporte**").
-* **Horario laboral** — asocia un horario para que el temporizador se pause automáticamente fuera del horario de tu equipo (ej: noches y fines de semana). Usa la zona horaria correcta para tu operación.
+* **Horario laboral** — asocia un horario para que el temporizador se pause automáticamente fuera del horario de tu equipo (ej: noches y fines de semana). Usa la zona horaria correcta para tu operación. Si atiendes en varios países, con **Horario laboral por campo personalizado** asignas un horario distinto según el valor de un campo, como País.
+* **Medir desde la asignación** — si lo activas, los tiempos humanos empiezan a correr cuando se asigna un ejecutivo, y no cuando el ticket entra a una etapa humana. Mientras el ticket espera sin ejecutivo, el tiempo queda en pausa. Úsalo si quieres medir el desempeño de cada persona sin cargarle la espera previa.
+
+<figure><img src=".gitbook/assets/ch-08-sla.webp" alt="Configuración del SLA con la opción Medir desde la asignación"><figcaption></figcaption></figure>
 
 > ⚠️ **Importante:** El SLA nunca se pausa automáticamente por otros motivos. Si tu equipo está de vacaciones o hay un feriado, debes pausar el SLA manualmente para que no afecte tus métricas.
 
@@ -37,7 +42,7 @@ Antes de crear una política, define:
 
 Puedes activar hasta tres tipos de métricas independientes. Cada una mide una parte distinta del ciclo de atención:
 
-**Primera respuesta** Mide el tiempo desde que el cliente envía su primer mensaje hasta que el agente responde por primera vez. Es la métrica más crítica: nadie quiere esperar mucho para recibir una respuesta inicial.
+**Primera respuesta** Mide el tiempo desde que el cliente envía su primer mensaje hasta que el ejecutivo responde por primera vez. Es la métrica más crítica: nadie quiere esperar mucho para recibir una respuesta inicial.
 
 **Siguiente respuesta** Mide el tiempo de respuesta para cada interacción posterior. Cada vez que el cliente vuelve a escribir, se genera un nuevo evento de SLA de siguiente respuesta.
 
@@ -45,23 +50,24 @@ Puedes activar hasta tres tipos de métricas independientes. Cada una mide una p
 
 > 💡 **Recomendación para empezar:** Si eres nuevo en esto, activa primero solo la métrica de **Primera respuesta**. Mídela, contrólala y luego avanza con las demás.
 
-<figure><img src=".gitbook/assets/image (5).png" alt=""><figcaption></figcaption></figure>
-
 #### Paso 4 — Definir tiempos y alertas
 
-Para cada métrica activada puedes configurar:
+Haz clic en **Administrar** en cada métrica para activarla, elegir si mide a tus **ejecutivos** o a tus **asistentes de IA**, y configurar:
 
 * **Tiempo objetivo** — el tiempo máximo en que quieres generar esa respuesta (ej: 30 minutos para soporte).
 * **Tiempo de advertencia** — cuándo quieres que el sistema te avise antes de incumplir (ej: alerta a los 20 minutos si el objetivo es 30).
 * **Modo de visualización** — elige entre:
-  * **Temporizador:** muestra la cuenta regresiva exacta en la tarjeta del ticket en el pipeline.
+  * **Temporizador:** muestra el tiempo exacto en la tarjeta del ticket en el pipeline.
   * **Indicador de color:** verde (a tiempo), amarillo (en advertencia) o rojo (incumplido).
+* **Dirección del temporizador** — cuenta regresiva o tiempo transcurrido.
+
+<figure><img src=".gitbook/assets/nd-sla-metrica.webp" alt="Configuración de la primera respuesta con sus tiempos por opción y la visualización en tarjeta"><figcaption></figcaption></figure>
 
 > 💡 El temporizador es la opción más recomendada para que tu equipo pueda priorizar visualmente.
 
 #### Paso 5 — Configurar tiempos por campo (opcional)
 
-Si quieres aplicar tiempos distintos según el tipo de consulta, puedes usar la opción **Tiempo por campo**. Esto te permite definir reglas basadas en un campo del ticket.
+Si quieres aplicar tiempos distintos según el tipo de consulta, elige un campo del ticket en **Selecciona un campo** y define el tiempo para cada una de sus opciones.
 
 Por ejemplo: si el ticket tiene el campo "Prioridad" con opciones Alta, Media y Baja, puedes asignar 5 minutos para Alta, 15 para Media y 60 para Baja.
 
@@ -71,6 +77,12 @@ Por el momento, se puede configurar **un solo SLA por tipo de ticket**. Esto sig
 
 Si necesitas medir ambos, crea dos tipos de ticket distintos.
 
+#### Tiempo en cola: cuánto espera un ticket sin ejecutivo
+
+Cuando un ticket está en una etapa humana y todavía no tiene ejecutivo, su tarjeta en el Embudo muestra la etiqueta **En cola** con el tiempo que lleva esperando. Es el complemento de la medición desde la asignación: el SLA te dice cómo responde cada persona, y el tiempo en cola, cuánto demora un ticket en llegar a alguien.
+
+<figure><img src=".gitbook/assets/ch-09-cola.webp" alt="Tarjeta de un ticket en el Embudo con la etiqueta En cola y el tiempo de espera"><figcaption></figcaption></figure>
+
 ***
 
 ### Parte 2: Dashboard de analítica SLA
@@ -79,7 +91,9 @@ Una vez que tienes tu política activa y comienzan a generarse tickets, puedes m
 
 #### Cómo acceder
 
-Ve al menú lateral y selecciona **Analítica → SLA**. Desde ahí puedes crear un dashboard nuevo o trabajar con uno existente.
+Ve al menú lateral y selecciona **Servicio → SLA**. Desde ahí puedes crear un dashboard nuevo o trabajar con uno existente.
+
+<figure><img src=".gitbook/assets/nd-servicio-sla.webp" alt="Menú Servicio con la opción SLA"><figcaption></figcaption></figure>
 
 Al crear un dashboard puedes elegir:
 
@@ -92,7 +106,7 @@ Al crear un dashboard puedes elegir:
 
 Desde **Agregar widget** puedes construir tu dashboard con los siguientes bloques:
 
-<figure><img src=".gitbook/assets/image (6).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/nd-sla-widgets.webp" alt="Ventana Agregar widget con los bloques de SLA disponibles"><figcaption></figcaption></figure>
 
 **Resumen**
 
@@ -104,7 +118,7 @@ Desde **Agregar widget** puedes construir tu dashboard con los siguientes bloque
 | **Incumplimientos vs. cumplidos** | Gráfico que muestra cuántos SLAs se cumplieron y cuántos no en el periodo.                                                 |
 | **Tiempo de resolución SLA**      | Tiempo promedio o percentil de resolución en minutos.                                                                      |
 
-<figure><img src=".gitbook/assets/image (7).png" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/nd-sla-dashboard.webp" alt="Dashboard de SLA con indicadores, incumplidos vs cumplidos, tendencia y mapa de calor"><figcaption></figcaption></figure>
 
 **Resolución y detalle**
 
@@ -115,8 +129,6 @@ Desde **Agregar widget** puedes construir tu dashboard con los siguientes bloque
 | **Tendencia de tiempo de resolución SLA**       | Evolución del tiempo de resolución a lo largo del tiempo.                                                                    |
 | **Desglose del tiempo de resolución**           | Cuántos tickets se resolvieron en cada rango de tiempo.                                                                      |
 | **Tendencia tiempo de respuesta de resolución** | Evolución del tiempo promedio por ticket en el tiempo.                                                                       |
-
-<figure><img src=".gitbook/assets/image (8).png" alt=""><figcaption></figcaption></figure>
 
 #### Cómo leer el percentil de resolución
 

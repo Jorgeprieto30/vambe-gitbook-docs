@@ -39,6 +39,8 @@ Puedes agregar varios widgets agrupados en el mismo dashboard y elegir un Ejecut
 
 El timeline de disponibilidad muestra, para el período que elijas, quién de tu equipo estuvo conectado y por cuánto tiempo. Si dejas el período en los últimos 7 días, se suman todas las personas que estuvieron conectadas en algún momento de esa semana; si lo cambias a, por ejemplo, solo hoy, verás únicamente la disponibilidad de ese día.
 
+Con **Descargar**, en el widget del timeline, obtienes un archivo con cada cambio de estado de tus Ejecutivos: cuándo empezó, cuándo terminó y cuánto duró. Te sirve para revisar turnos, pausas o el uso de tus [estados personalizados](https://academy.vambe.ai/usuarios/notificaciones/como-gestionar-la-disponibilidad-de-tu-equipo-y-controlar-la-carga-de-trabajo).
+
 ***
 
 ### Actividad por bloques de tiempo: qué hizo tu equipo y cuándo

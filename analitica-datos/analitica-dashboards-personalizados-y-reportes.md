@@ -1,6 +1,6 @@
 # Analítica: Dashboards Personalizados y Reportes
 
-La sección de **Analítica** te permite construir tus propios dashboards para visualizar y cruzar la información de tu operación en Vambe: ventas, conversaciones, satisfacción, cumplimiento de SLA y automatización de Instagram. Puedes armarlos desde cero, partir de una plantilla, o simplemente pedírselo a **PandAI** en lenguaje natural.
+La sección de **Analítica** te permite visualizar y cruzar la información de tu operación en Vambe: ventas, conversaciones, satisfacción, cumplimiento de SLA y automatización de Instagram. Los análisis de **Tickets** y **Conversaciones** se crean como [Apps](apps-de-analitica-pide-el-analisis-que-necesitas-y-pandai-lo-arma.md), describiéndole a PandAI lo que quieres ver. Los de **Nivel de Servicio**, **SLA** e **Instagram** se arman como dashboards, desde cero o a partir de una plantilla.
 
 {% hint style="info" %}
 ¿Buscas el análisis automático semanal con recomendaciones? Esa es la sección **Insights**, distinta de los Dashboards Personalizados que se explican aquí.
@@ -14,13 +14,13 @@ La sección de **Analítica** te permite construir tus propios dashboards para v
 
 Cada dashboard se arma con **widgets**: bloques de visualización que eliges y configuras uno por uno. Un dashboard puede combinar tantos widgets como necesites, y cada widget tiene su propio tipo de gráfico, sus métricas y sus filtros.
 
-Existen **5 tipos de dashboard**, cada uno enfocado en un área distinta del negocio:
+Existen **3 tipos de dashboard**, cada uno enfocado en un área distinta del negocio:
 
-1. **Tickets** (embudo/pipeline de ventas y atención)
-2. **Conversaciones** (mensajería y actividad del asistente)
-3. **Nivel de Servicio** (CSAT / NPS)
-4. **SLA** (cumplimiento de acuerdos de servicio)
-5. **Instagram** (automatización de comentarios)
+1. **Nivel de Servicio** (CSAT / NPS)
+2. **SLA** (cumplimiento de acuerdos de servicio)
+3. **Instagram** (automatización de comentarios)
+
+Para analizar tickets o conversaciones, crea una app. Más abajo encontrarás las métricas que puedes pedir en cada caso.
 
 Puedes crear un dashboard **desde cero** o partir de una **plantilla** ya armada con widgets predefinidos, y luego ajustarla a tu gusto.
 
@@ -30,7 +30,7 @@ Puedes crear un dashboard **desde cero** o partir de una **plantilla** ya armada
 {% step %}
 **Elige el tipo de dashboard**
 
-Elige primero el tipo: **Tickets**, **Conversaciones**, **Nivel de Servicio**, **SLA** o **Instagram**. Esta decisión es la que determina qué widgets y filtros vas a tener disponibles después, así que es el punto de partida.
+Elige primero el tipo: **Nivel de Servicio**, **SLA** o **Instagram**. Esta decisión es la que determina qué widgets y filtros vas a tener disponibles después, así que es el punto de partida.
 {% endstep %}
 
 {% step %}
@@ -38,10 +38,9 @@ Elige primero el tipo: **Tickets**, **Conversaciones**, **Nivel de Servicio**, *
 
 Dale un nombre al dashboard. Según el tipo elegido, hay un filtro de entrada obligatorio:
 
-* **Tickets:** debes elegir el embudo (pipeline).
 * **Nivel de Servicio:** debes elegir el tipo de encuesta (CSAT o NPS) y el o los embudos.
 * **SLA:** debes elegir el o los embudos.
-* **Conversaciones** e **Instagram** no piden un filtro obligatorio de entrada.
+* **Instagram** no pide un filtro obligatorio de entrada.
 
 Si no defines un rango de fechas, el dashboard parte por defecto mostrando los **últimos 30 días** (lo puedes cambiar cuando quieras).
 {% endstep %}
@@ -55,7 +54,7 @@ Puedes dejarlo **vacío** y agregar widgets uno por uno, o partir de una **plant
 {% step %}
 **Agrega widgets uno por uno**
 
-Para cada widget: elige su tipo (ej. "Tráfico de etapas", "Conversaciones por canal"), dale un nombre y configura sus filtros propios (métricas, intervalo de tiempo, tipo de visualización si aplica, etapas, canales, campos personalizados, etc.). Si no le das filtros propios, el widget hereda los filtros generales del dashboard. El widget se ubica solo en el layout, no necesitas ordenarlo manualmente.
+Para cada widget: elige su tipo (ej. "Tendencia SLA", "Puntaje de satisfacción"), dale un nombre y configura sus filtros propios (métricas, intervalo de tiempo, tipo de visualización si aplica, etapas, canales, campos personalizados, etc.). Si no le das filtros propios, el widget hereda los filtros generales del dashboard. El widget se ubica solo en el layout, no necesitas ordenarlo manualmente.
 
 {% hint style="warning" %}
 Agrega los widgets **de a uno por vez**. Crear varios al mismo tiempo puede desordenar el layout del dashboard.
@@ -67,9 +66,70 @@ Los cambios se guardan de inmediato al confirmarlos: no existe un botón separad
 
 ***
 
-### 1. Dashboard de Tickets
+### 1. Dashboard de Nivel de Servicio (CSAT / NPS)
 
-Este tipo requiere elegir un **embudo específico** y es el más completo en widgets disponibles.
+Requiere elegir el tipo de encuesta (CSAT o NPS) y el o los embudos a analizar.
+
+* **Puntaje de satisfacción** (número): NPS o CSAT del periodo, con método de cálculo estándar o promedio simple.
+* **Satisfacción del cliente en el tiempo** (líneas): evolución del puntaje.
+* **Tasa de respuesta** (número): % de encuestas respondidas.
+* **Distribución de puntajes** (barras).
+* **Distribución por categoría** (pie): promotores, pasivos, detractores (aplica a NPS).
+* **Total de respuestas** (número).
+* **Respuestas de feedback** (tabla): listado individual con contacto, ticket y atribución humano/IA.
+
+**Filtros disponibles:** canal, intervención humana y campos personalizados del ticket o del contacto. Revisa cómo usarlos en [Satisfacción por campos personalizados](https://academy.vambe.ai/vambe-service/satisfaccion-por-campos-personalizados-descubre-quienes-estan-contentos-y-quienes-no).
+
+{% hint style="info" %}
+Aquí puedes elegir **varios embudos a la vez**. Los datos se muestran agregados en conjunto (no lado a lado, uno contra otro).
+{% endhint %}
+
+**Plantillas:** _Analíticas CSAT_ (8 widgets), _Analíticas NPS_ (7 widgets).
+
+***
+
+### 2. Dashboard de SLA
+
+Mide el cumplimiento de tus acuerdos de nivel de servicio.
+
+* **Tasa de cumplimiento SLA** (número): % cumplido, por tipo de métrica (primera respuesta, siguiente respuesta, resolución) y atribución (humano/IA).
+* **Mapa de calor SLA** (día × hora): cumplimiento o cantidad de eventos.
+* **Tendencia SLA** (líneas): cumplimiento en el tiempo.
+* **Incumplimientos vs. cumplidos** (pie).
+* **Tiempo de resolución SLA** (número): promedio, P50 (mediana) o P90.
+* **Tiempo de respuesta de resolución** (número): tiempo total de resolución, tiempo de gestión interna, o tiempo de espera del cliente.
+* **Desglose del tiempo de resolución** (pie): gestión interna vs. espera del cliente.
+* **Tendencia de tiempo de resolución / de respuesta** (líneas).
+* **Incumplimientos SLA** (tabla): detalle de incumplimientos activos o completados.
+
+**Filtros disponibles:** embudo, canal, ejecutivo, tipo de métrica, atribución (humano/IA), percentil.
+
+{% hint style="info" %}
+Igual que en Nivel de Servicio, aquí puedes elegir **varios embudos a la vez**, y los datos se agregan en conjunto, no se comparan lado a lado.
+{% endhint %}
+
+**Plantillas:** _Cumplimiento de servicio_ (10 widgets, enfocado en resultado) y _Control de niveles de servicio_ (16 widgets, enfocado en gestión activa y detección de dónde intervenir).
+
+***
+
+### 3. Dashboard de Instagram
+
+Enfocado en la automatización de comentarios.
+
+* **KPIs generales** (número): métricas clave de la automatización.
+* **Actividad de automatización** (líneas): respuestas por tipo de acción.
+* **Mapa de calor de actividad**: distribución horaria del procesamiento de comentarios.
+* **Posts destacados** (tabla): posts con más respuestas automatizadas.
+
+**Filtro:** cuenta de Instagram específica.
+
+**Plantilla:** _Estadísticas de Instagram_ (4 widgets).
+
+***
+
+### Métricas de Tickets para tus apps
+
+Estas son las métricas que puedes pedir al [crear una app](apps-de-analitica-pide-el-analisis-que-necesitas-y-pandai-lo-arma.md) sobre tus embudos de ventas o atención. Indica siempre qué embudo quieres analizar.
 
 **Métricas generales**
 
@@ -106,17 +166,11 @@ Este tipo requiere elegir un **embudo específico** y es el más completo en wid
 
 **Filtros disponibles:** etapa, estado del ticket (ganado/perdido/pendiente), ejecutivo, canal, intervención humana, y cualquier campo personalizado de ticket o contacto.
 
-{% hint style="info" %}
-Un dashboard de Tickets queda anclado a **un solo embudo**: no es posible que un widget de este tipo compare o mezcle datos de dos embudos distintos en el mismo gráfico. Si necesitas comparar dos embudos, crea un dashboard de Tickets para cada uno y revísalos en paralelo.
-{% endhint %}
-
-**Plantillas:** _Dashboard Ecommerce_ (14 widgets: ingresos, conversión, recorrido, rendimiento por canal) y _Dashboard de Postventa_ (10 widgets: tickets, recorrido, campos personalizados, resoluciones).
-
 ***
 
-### 2. Dashboard de Conversaciones
+### Métricas de Conversaciones para tus apps
 
-Cubre toda la mensajería y la actividad del asistente, a nivel de todo el workspace.
+Cubren toda la mensajería y la actividad del asistente, a nivel de toda tu cuenta.
 
 **Métricas generales**
 
@@ -128,7 +182,7 @@ Cubre toda la mensajería y la actividad del asistente, a nivel de todo el works
 * **Mensajes en el tiempo / Conversaciones en el tiempo** (líneas): agrupable por remitente, tipo (Humano/IA) o canal, con intervalo configurable.
 * **Contactos en el tiempo** (líneas): activos o creados.
 * **Contactos atendidos en el tiempo** (líneas): por remitente o tipo.
-* **Mensajes por agente / Conversaciones por agente / Mensajes por canal / Conversaciones por canal** (barras o pie): con opción de desglosar Humano/IA dentro de cada barra.
+* **Mensajes por ejecutivo / Conversaciones por ejecutivo / Mensajes por canal / Conversaciones por canal** (barras o pie): con opción de desglosar Humano/IA dentro de cada barra.
 * **Mapa de calor de mensajes** (día × hora): volumen entrante o saliente.
 * **Cobertura de IA:** distribución de carga entre IA y humanos.
 * **Carga fuera de horario:** mensajes recibidos dentro vs. fuera del horario laboral configurado.
@@ -150,76 +204,13 @@ Cubre toda la mensajería y la actividad del asistente, a nivel de todo el works
 
 **Filtros disponibles:** canal, tipo de remitente (humano/IA), remitentes específicos.
 
-**Plantillas:** _Analíticas generales_ (6 widgets), _Analíticas de un canal_ (3 widgets, uno por canal), _Comparación de canales_ (vista lado a lado).
-
-***
-
-### 3. Dashboard de Nivel de Servicio (CSAT / NPS)
-
-Requiere elegir el tipo de encuesta (CSAT o NPS) y el o los embudos a analizar.
-
-* **Puntaje de satisfacción** (número): NPS o CSAT del periodo, con método de cálculo estándar o promedio simple.
-* **Satisfacción del cliente en el tiempo** (líneas): evolución del puntaje.
-* **Tasa de respuesta** (número): % de encuestas respondidas.
-* **Distribución de puntajes** (barras).
-* **Distribución por categoría** (pie): promotores, pasivos, detractores (aplica a NPS).
-* **Total de respuestas** (número).
-* **Respuestas de feedback** (tabla): listado individual con contacto, ticket y atribución humano/IA.
-
-**Filtros disponibles:** canal, intervención humana.
-
-{% hint style="info" %}
-A diferencia de Tickets, aquí sí puedes elegir **varios embudos a la vez**. Los datos se muestran agregados en conjunto (no lado a lado, uno contra otro).
-{% endhint %}
-
-**Plantillas:** _Analíticas CSAT_ (8 widgets), _Analíticas NPS_ (7 widgets).
-
-***
-
-### 4. Dashboard de SLA
-
-Mide el cumplimiento de tus acuerdos de nivel de servicio.
-
-* **Tasa de cumplimiento SLA** (número): % cumplido, por tipo de métrica (primera respuesta, siguiente respuesta, resolución) y atribución (humano/IA).
-* **Mapa de calor SLA** (día × hora): cumplimiento o cantidad de eventos.
-* **Tendencia SLA** (líneas): cumplimiento en el tiempo.
-* **Incumplimientos vs. cumplidos** (pie).
-* **Tiempo de resolución SLA** (número): promedio, P50 (mediana) o P90.
-* **Tiempo de respuesta de resolución** (número): tiempo total de resolución, tiempo de gestión interna, o tiempo de espera del cliente.
-* **Desglose del tiempo de resolución** (pie): gestión interna vs. espera del cliente.
-* **Tendencia de tiempo de resolución / de respuesta** (líneas).
-* **Incumplimientos SLA** (tabla): detalle de incumplimientos activos o completados.
-
-**Filtros disponibles:** pipeline, canal, agente, tipo de métrica, atribución (humano/IA), percentil.
-
-{% hint style="info" %}
-Igual que en Nivel de Servicio, aquí puedes elegir **varios embudos a la vez**, y los datos se agregan en conjunto, no se comparan lado a lado.
-{% endhint %}
-
-**Plantillas:** _Cumplimiento de servicio_ (10 widgets, enfocado en resultado) y _Control de niveles de servicio_ (16 widgets, enfocado en gestión activa y detección de dónde intervenir).
-
-***
-
-### 5. Dashboard de Instagram
-
-Enfocado en la automatización de comentarios.
-
-* **KPIs generales** (número): métricas clave de la automatización.
-* **Actividad de automatización** (líneas): respuestas por tipo de acción.
-* **Mapa de calor de actividad**: distribución horaria del procesamiento de comentarios.
-* **Posts destacados** (tabla): posts con más respuestas automatizadas.
-
-**Filtro:** cuenta de Instagram específica.
-
-**Plantilla:** _Estadísticas de Instagram_ (4 widgets).
-
 ***
 
 ### Configuración común a todos los dashboards
 
 * **Crear desde cero o desde plantilla:** las plantillas traen widgets ya configurados que puedes editar libremente.
 * **Agregar, editar o quitar widgets** de un dashboard existente: cambia nombre, tipo de visualización (ej. barra ↔ pie, pie ↔ tabla) y filtros en cualquier momento.
-* **Filtros a dos niveles:** a nivel de todo el dashboard (aplican a todos los widgets) o a nivel de cada widget individual. En Tickets, algunos filtros son "universales" —estado del ticket, ejecutivo, canal y campos personalizados— y funcionan en cualquier widget aunque no aparezcan listados explícitamente.
+* **Filtros a dos niveles:** a nivel de todo el dashboard (aplican a todos los widgets) o a nivel de cada widget individual.
 * **Rango de fechas y comparación automática** contra el periodo anterior en los widgets numéricos.
 * **Intervalos de agregación temporal:** hora, día, semana, mes o año, en los widgets de series de tiempo.
 * **Cruce con campos personalizados:** cualquier campo de ticket o de contacto (texto, número, opciones, sí/no) puede analizarse en su propia visualización.
@@ -238,7 +229,7 @@ Para que alguien invitado pueda abrir un dashboard compartido, su rol dentro de 
 
 ### Crea tus análisis pidiéndoselo a PandAI
 
-No necesitas construir cada widget manualmente: puedes pedirle a **PandAI** que arme el gráfico, la tabla o el dashboard completo en lenguaje natural.
+No necesitas construir cada widget manualmente: puedes pedirle a **PandAI** que arme el gráfico, la tabla, el dashboard o la app completa en lenguaje natural.
 
 {% hint style="info" %}
 👉 [**Pídele a PandAI que cree tus análisis**](https://academy.vambe.ai/pandai/pidele-a-pandai-que-cree-tus-analisis) — cómo formular un buen pedido, qué puede y qué no puede hacer, y ejemplos por tipo de negocio.
