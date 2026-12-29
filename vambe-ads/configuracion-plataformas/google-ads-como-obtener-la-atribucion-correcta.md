@@ -39,6 +39,25 @@ Esta configuración aplica para los siguientes tipos de campañas:
 
 ***
 
+## Atajo: corrige los parámetros con el asistente de Vambe Ads
+
+Si tienes Google Ads conectado, no necesitas configurar cada campaña a mano. El asistente de Vambe Ads puede escribir por ti los parámetros de URL que falten o estén incompletos:
+
+1. En el inicio del asistente, abre el panel **Salud de atribución**, que revisa qué parte de tu gasto se puede atribuir.
+2. Si hay parámetros de Google Ads por corregir, haz clic en **Corregir con el asistente**.
+3. Se abre una conversación con una tarjeta que detalla cada corrección: la cuenta o campaña, el campo (sufijo de URL final o plantilla de seguimiento), el valor actual y el propuesto.
+4. Elige cuáles aplicar y confirma. El asistente las escribe directo en Google Ads.
+
+<figure><img src="../.gitbook/assets/ad-01-corregir.webp" alt="Panel Salud de atribución con el botón Corregir con el asistente"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/ad-02-tarjeta.webp" alt="Conversación con el asistente y la tarjeta con las correcciones propuestas"><figcaption></figcaption></figure>
+
+{% hint style="info" %}
+Nada se modifica hasta que confirmas. La corrección aplica a las visitas que lleguen desde ese momento y verás el resultado en el siguiente diagnóstico. Si prefieres hacerlo a mano, sigue los pasos 1 y 2; el paso 3 es necesario en ambos casos.
+{% endhint %}
+
+***
+
 ## Paso 1: Ingresar a la configuración de la campaña
 
 {% stepper %}

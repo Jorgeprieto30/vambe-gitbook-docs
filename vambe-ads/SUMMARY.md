@@ -23,6 +23,7 @@
 * [Conoce al Nuevo Asistente Inteligente de Vambe Ads: Tu Copiloto de Marketing](asistente-vambe-ads/conoce-al-nuevo-asistente-inteligente-de-vambe-ads-tu-copiloto-de-marketing.md)
 * [Configuración de alertas y reportes de performance por WhatsApp del Asistente IA de Vambe Ads](asistente-vambe-ads/configuracion-de-alertas-y-reportes-de-performance-por-whatsapp-del-asistente-ia-de-vambe-ads.md)
 * [Asistente IA embebido en las vistas de Vambe Ads](asistente-vambe-ads/asistente-ia-embebido-en-las-vistas-de-vambe-ads.md)
+* [Videos IA: crea, edita y ajusta videos para tus anuncios](asistente-vambe-ads/videos-ia-crea-edita-y-ajusta-videos-para-tus-anuncios.md)
 
 ## Analiza tus campañas
 
