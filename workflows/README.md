@@ -10,7 +10,7 @@ Los **Workflows** son el motor de automatización de Vambe. Similar a herramient
 
 #### 1. Estructura de un Workflow
 
-Para crear uno, ve a **Construir → Workflows** en el menú lateral izquierdo y haz clic en **Crear Flow**. Puedes partir de una plantilla o de cero, conversando con **PandAI** o editando a mano en la vista **Manual**. Nada se guarda hasta que tú lo confirmas.
+Para crear uno, ve a **Construir → Workflows** en el menú lateral izquierdo y haz clic en **Crear Flow**. Puedes partir de una plantilla o de cero, conversando con **PandAI** o editando a mano en la vista **Manual**. Nada se guarda hasta que tú lo confirmas. Aprende a pedirle a PandAI que lo construya, lo corrija o explique por qué falló en [Crea y edita tus workflows con PandAI](crea-y-edita-tus-workflows-con-pandai.md).
 
 Un flujo se compone de tres piezas clave:
 
@@ -103,6 +103,7 @@ Finalmente, define qué hará Vambe. Puedes encadenar múltiples acciones una tr
 
 #### Conversacional
 
+* **Contactar:** Reúne en un solo paso los mensajes, correos, SMS y llamadas, y te deja elegir por qué canal llegan. Ver [Acción Contactar](accion-contactar-llega-a-cada-persona-por-el-canal-correcto.md).
 * **Enviar mensaje con IA**
 * **Detener respuesta de la IA**
 * **Enviar plantilla:** Envía un mensaje pre-aprobado de WhatsApp. Ideal cuando han pasado más de 24 horas desde el último mensaje del cliente.
