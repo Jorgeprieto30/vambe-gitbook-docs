@@ -48,6 +48,20 @@ Desde esta pantalla puedes:
 
 Si tu tienda ya tenía la recuperación activa, encontrarás tu flujo creado y funcionando. Si es tu primera vez, puedes crearlo con un clic desde esta misma pantalla.
 
+### Qué pasa si todavía no creas tu flujo
+
+Te recomendamos crearlo apenas conectes tu tienda. Si nunca lo has creado y tienes un WhatsApp conectado, Vambe puede enviar igual una plantilla por defecto, según tu tienda:
+
+| Tienda                                            | Si el flujo nunca se creó                                                                    |
+| ------------------------------------------------- | -------------------------------------------------------------------------------------------- |
+| **WooCommerce, Jumpseller, Magento y Tiendanube** | Vambe puede enviar la plantilla por defecto.                                                 |
+| **Shopify**                                       | Vambe puede enviarla solo si tienes configurado el Flow de carrito abandonado en tu Shopify. |
+| **PrestaShop**                                    | No se envía ningún mensaje hasta que crees el flujo y lo actives.                            |
+
+{% hint style="warning" %}
+**¿No quieres enviar estos mensajes?** Crea el flujo y deja apagado el interruptor **Flujo activo**. Salvo en PrestaShop, no basta con dejarlo sin crear.
+{% endhint %}
+
 ***
 
 ## Cómo funciona el flujo
