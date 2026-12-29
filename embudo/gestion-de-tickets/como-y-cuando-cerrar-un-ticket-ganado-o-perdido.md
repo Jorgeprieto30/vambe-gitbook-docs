@@ -42,7 +42,7 @@ Estos hitos pueden activarse:
 
 Para cambiarlo, abre tu embudo en **Atender → Embudo**, haz clic en **⋯**, elige **Editar embudo**, entra a **Ticket** y abre la pestaña **Cierre**. Solo pueden cambiarlo el dueño de la cuenta o un Super Administrador.
 
-<figure><img src="../.gitbook/assets/ch-11-resuelto.webp" alt="Selector para cerrar los tickets como Ganado / Perdido o Resuelto / No resuelto"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nv-cierre.webp" alt="Pestaña Cierre con las opciones Ganado / Perdido y Resuelto / No resuelto"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Cambia el nombre del resultado en toda la cuenta, no la forma de cerrar. En esta guía usamos Ganado y Perdido; si eliges la otra opción, equivalen a Resuelto y No resuelto.
