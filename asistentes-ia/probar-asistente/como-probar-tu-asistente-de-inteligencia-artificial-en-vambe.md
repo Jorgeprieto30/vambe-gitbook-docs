@@ -4,7 +4,7 @@
 
 Antes de probar, su asistente debe estar completamente creado y configurado.
 
-En Vambe existen tres formas de probar cómo responde su IA, dependiendo de si quiere evaluar una sola inteligencia artificial, todo el embudo o hacer simulaciones avanzadas. A continuación, le explicamos cada una.
+En Vambe existen varias formas de probar cómo responde su IA, dependiendo de si quiere evaluar una sola inteligencia artificial, todo el embudo o hacer simulaciones avanzadas. A continuación, le explicamos cada una.
 
 ***
 
@@ -20,9 +20,9 @@ Esta opción sirve cuando quiere evaluar solo un asistente en particular, aislad
 
 **Probar el asistente**
 
-Una vez dentro del asistente, verá arriba a la derecha un botón llamado **Probar**.
+Una vez dentro del asistente, haga clic en el **ícono de chat**, arriba a la derecha.
 
-![](https://content.gitbook.com/content/jZ46rFloLOG1hJ2JQGi0/blobs/rMlOoJJxSHbzuiwGGjIe/image%20png%20Dec%2003%202025%2003%2059%2021%200818%20PM.png)
+<figure><img src="../.gitbook/assets/nd-asistente-chat.webp" alt="Chat de prueba dentro del asistente, con el ícono de chat destacado"><figcaption></figcaption></figure>
 
 Al hacer clic:
 
@@ -37,7 +37,7 @@ Al hacer clic:
 {% endstep %}
 
 {% step %}
-**Probar todo el embudo completo (Playground)**
+**Probar todo el embudo completo (sección Probar)**
 
 Esta es la prueba más representativa del mundo real. Simula a un cliente entrando por primera vez a su embudo y avanzando etapa por etapa.
 
@@ -45,19 +45,23 @@ Esta es la prueba más representativa del mundo real. Simula a un cliente entran
 
 {% stepper %}
 {% step %}
-En el menú izquierdo, entre a **Asistentes**.
+En el menú izquierdo, entre a **Construir**.
 {% endstep %}
 
 {% step %}
-Seleccione la opción **Playground**.
+Seleccione la opción **Probar**.
 {% endstep %}
 
 {% step %}
-Escriba un mensaje para comenzar la prueba.
+En **Selecciona para probar**, elija el embudo que quiere revisar. Desde aquí mismo también puede probar un asistente específico, sin entrar a editarlo.
+{% endstep %}
+
+{% step %}
+Escriba un mensaje para comenzar la prueba. A la derecha verá la información que se va recopilando, igual que en un chat real.
 {% endstep %}
 {% endstepper %}
 
-![](https://content.gitbook.com/content/jZ46rFloLOG1hJ2JQGi0/blobs/nUcdN3rwoCEeG8WL6mfX/image%20png%20Dec%2003%202025%2004%2002%2015%208775%20PM.png)
+<figure><img src="../.gitbook/assets/nd-construir-probar.webp" alt="Sección Probar dentro del menú Construir"><figcaption></figcaption></figure>
 
 **¿Qué puede probar aquí?**
 
@@ -67,6 +71,13 @@ Escriba un mensaje para comenzar la prueba.
 * Qué ocurre cuando el cliente cumple ciertas condiciones dentro del proceso.
 * La efectividad de los `guard rails` configurados para prevenir respuestas no deseadas o **alucinaciones**.
 
+**Cada persona prueba en su propio chat**
+
+* Varias personas de su equipo pueden probar al mismo tiempo sin interferir entre sí: cada usuario tiene su propia conversación de prueba.
+* El asistente le habla por su nombre, el del usuario que está probando.
+* Puede probar automatizaciones que usan WhatsApp Flows y plantillas.
+* Los tickets de prueba aparecen en el embudo solo para quien hizo la prueba.
+
 Es la prueba ideal cuando:
 
 * Está revisando un embudo nuevo.
@@ -75,70 +86,30 @@ Es la prueba ideal cuando:
 {% endstep %}
 
 {% step %}
-**Probar con IA (simulación automatizada)**
+**Evaluaciones (pruebas automatizadas)**
 
-Esta opción permite generar pruebas automáticas, donde múltiples perfiles simulados interactúan con su embudo al mismo tiempo. Es una forma avanzada de testeo que ayuda a identificar errores que podrían pasarse por alto en pruebas manuales.
+Las evaluaciones simulan conversaciones con su asistente para revisar si responde bien, sin que tenga que escribir cada mensaje a mano. Son ideales para ejecutarlas después de cada cambio y detectar errores que podrían pasarse por alto en una prueba manual.
 
 **Cómo acceder**
 
-{% stepper %}
-{% step %}
-En el menú izquierdo, entre a **Asistentes**.
-{% endstep %}
+En el menú izquierdo, entre a **Construir → Evaluaciones** y quédese en la pestaña **Evaluar**.
 
-{% step %}
-Haga clic en **Probar con IA**.
-{% endstep %}
-{% endstepper %}
+<figure><img src="../.gitbook/assets/nd-evaluaciones.webp" alt="Sección Evaluaciones con la calidad del asistente y sus categorías de pruebas"><figcaption></figcaption></figure>
 
-![](https://content.gitbook.com/content/jZ46rFloLOG1hJ2JQGi0/blobs/QNbwUMc74pcPliyELAo7/image%20png%20Dec%2004%202025%2002%2022%2050%205392%20PM.png)
+**Cómo ejecutar las pruebas**
 
-**Cómo ejecutar un test**
+1. En **Selecciona un asistente**, elija el que quiere revisar.
+2. Verá sus pruebas agrupadas por categoría, por ejemplo Ecommerce o Google Calendar.
+3. Haga clic en **Ejecutar** en la categoría que quiera probar.
 
-{% stepper %}
-{% step %}
-Haga clic en **Crear nuevo test**.
+**Cómo leer los resultados**
 
-![](https://content.gitbook.com/content/jZ46rFloLOG1hJ2JQGi0/blobs/lIr2X4784X3K626XI5ld/image%20png%20Dec%2004%202025%2002%2023%2028%206603%20PM.png)
-{% endstep %}
+* **Calidad:** cuántas pruebas pasan sobre el total.
+* **Falla:** el asistente no responde lo esperado. Abra la prueba para ver la conversación.
+* **A veces falla:** en algunos intentos responde bien y en otros no; suele indicar que la instrucción es ambigua.
+* **Sin ejecutar:** pruebas que todavía no se han corrido.
 
-{% step %}
-Seleccione el embudo que quiere probar.
-
-![](https://content.gitbook.com/content/jZ46rFloLOG1hJ2JQGi0/blobs/LzUqSfGwGOWCD5SvOyLL/image%20png%20Dec%2004%202025%2002%2023%2058%201378%20PM.png)
-{% endstep %}
-
-{% step %}
-Elija los **perfiles simulados**.
-
-* Vambe genera algunos perfiles automáticamente.
-* Puede editar perfiles o crear otros completamente nuevos.
-
-![](https://content.gitbook.com/content/jZ46rFloLOG1hJ2JQGi0/blobs/1rGQtql8ktIBOCI87mWk/image%20png%20Dec%2004%202025%2002%2025%2056%201586%20PM.png)
-{% endstep %}
-
-{% step %}
-Haga clic en **Siguiente** para iniciar las simulaciones.
-{% endstep %}
-{% endstepper %}
-
-**¿Qué hace este sistema?**
-
-* Simula varias personas hablándole a su embudo.
-* Prueba diferentes rutas, casos posibles y variaciones.
-* Recorre todo el flujo buscando inconsistencias y posibles **alucinaciones** que los `guard rails` deberían evitar.
-
-![](https://content.gitbook.com/content/jZ46rFloLOG1hJ2JQGi0/blobs/eRO4WjOxFtcmpPG1TPe8/image%20png%20Dec%2004%202025%2002%2028%2046%204196%20PM.png)
-
-**Resultados**
-
-Una vez finalizado el test, recibirá:
-
-* Respuestas generadas por los asistentes ante cada situación.
-* Alertas de comportamiento inesperado.
-* Sugerencias de mejoras en pasos a seguir, casos posibles, información faltante, o ajustes en los `guard rails` para prevenir **alucinaciones**.
-
-![](https://content.gitbook.com/content/jZ46rFloLOG1hJ2JQGi0/blobs/lq1L7mZ5n9azeyEelkDn/image%20png%20Dec%2004%202025%2002%2032%2036%208652%20PM.png)
+Si hay fallas, puede pedirle a **PandAI** que las arregle desde el mismo panel. En la pestaña **Historial** quedan las ejecuciones anteriores.
 {% endstep %}
 
 {% step %}
@@ -174,12 +145,12 @@ Esta opción le permite llevar la experiencia de prueba directamente a su dispos
 
 **¿Cómo hacerlo?**
 
-1. Vaya a la sección de Embudo en el menú lateral izquierdo.
-2. Haga clic en el icono de código QR que aparece en la parte superior derecha de la pantalla.
-3.  Se abrirá una ventana emergente con un código QR único para ese embudo.\
+1. En el menú lateral izquierdo, vaya a **Atender → Embudo**.
+2. Haga clic en **Probar embudo**, en la parte superior derecha de la pantalla.
+3.  En el panel que se abre a la izquierda, elija **Probar con QR**. Verá un código QR único para ese embudo.\
     <br>
 
-    <figure><img src="https://1176996256-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FjZ46rFloLOG1hJ2JQGi0%2Fuploads%2FdpHw0hyXfYX9UdWP5dPY%2Fimage.png?alt=media&#x26;token=c9e63ae6-e08a-4351-bec8-a356f51d6c32" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/nd-probar-qr.webp" alt="Panel Prueba tu embudo con la opción Probar con QR"><figcaption></figcaption></figure>
 4. Escanee el código con la cámara de su teléfono o compártalo mediante el enlace generado.
 5. **Importante**: Al escanearlo, se abrirá un chat de WhatsApp con un mensaje predeterminado. Debe enviar ese mensaje exacto para iniciar la simulación del embudo.
 
@@ -197,7 +168,7 @@ Esta opción le permite llevar la experiencia de prueba directamente a su dispos
 
 Cada prueba que haces queda guardada para que puedas retomarla cuando quieras. Al hacer clic en **Nueva prueba**, Vambe conserva la conversación anterior y abre una conversación en blanco, de modo que ni tus pruebas ni las de tu equipo se pierden al probar otro escenario.
 
-El historial está disponible en el Playground general, en el test de embudo y en el test del asistente. Para abrirlo, haz clic en el ícono de historial que aparece junto a **Selecciona para probar**; desde ahí puedes alternar entre las pestañas **Embudos** y **Asistentes** según lo que quieras revisar.
+El historial está disponible en la sección **Probar**, en el test de embudo y en el test del asistente. Para abrirlo, haz clic en el ícono de historial que aparece junto a **Selecciona para probar**; desde ahí puedes alternar entre las pestañas **Embudos** y **Asistentes** según lo que quieras revisar.
 
 <figure><img src="../.gitbook/assets/probar-asistente-02-historial-pruebas.webp" alt="Historial de pruebas del asistente con la lista de pruebas guardadas, su fecha y la prueba activa"><figcaption></figcaption></figure>
 
@@ -215,6 +186,10 @@ Estas opciones están disponibles en el menú de tres puntos que aparece junto a
 
 No necesitas ponerle nombre a cada prueba: Vambe la nombra sola con IA a partir del primer mensaje de la conversación, por ejemplo "Agenda una cita" o "Cotización de auto". Así encuentras rápidamente la prueba que buscas, y puedes cambiar el nombre cuando quieras.
 
+### Convierte una prueba en un test
+
+Si durante una prueba el asistente responde algo que quieres cuidar o corregir, puedes guardar ese momento como un test y volver a ejecutarlo cada vez que hagas cambios. Haz clic en el ícono de la huella de **PandAI** junto al mensaje y elige **Evitar que vuelva a cometer este error**. Revisa el detalle en [Tests desde conversaciones](tests-desde-conversaciones-asegura-que-tu-asistente-no-repita-un-error.md).
+
 ***
 
 #### Resumen general
@@ -222,7 +197,7 @@ No necesitas ponerle nombre a cada prueba: Vambe la nombra sola con IA a partir 
 | **Método**                  | **Para qué sirve**                      | **Cuándo usarlo**                                                                                                                 |
 | --------------------------- | --------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------- |
 | Probar asistente individual | Testear solo un asistente               | Revisar lógica interna o bloques específicos, validar **`guard rails`**                                                           |
-| Playground (flujo completo) | Simular el recorrido de un cliente real | Validar que el embudo completo funciona y que los **`guard rails`** operan correctamente                                          |
-| Probar con IA               | Pruebas masivas con perfiles simulados  | Buscar errores complejos, validar robustez y la efectividad de los **`guard rails`**                                              |
+| Probar (flujo completo)     | Simular el recorrido de un cliente real | Validar que el embudo completo funciona y que los **`guard rails`** operan correctamente                                          |
+| Evaluaciones                | Pruebas automatizadas del asistente     | Buscar errores complejos, validar robustez y la efectividad de los **`guard rails`**                                              |
 | IA VS IA Masivo             | Comparar y optimizar modelos de IA      | Escalar la calidad, velocidad y consistencia de sus IA, **evaluando el impacto de `guard rails` y las métricas de alucinaciones** |
 | Código QR                   | Prueba real en WhatsApp móvil           | Validar la experiencia final antes de conectar un canal, observando el comportamiento con **`guard rails`**                       |

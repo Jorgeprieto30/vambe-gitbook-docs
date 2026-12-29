@@ -47,6 +47,7 @@
 ## Probar Asistente
 
 * [¿Cómo probar tu asistente de inteligencia artificial en Vambe?](probar-asistente/como-probar-tu-asistente-de-inteligencia-artificial-en-vambe.md)
+* [Tests desde conversaciones: asegura que tu asistente no repita un error](probar-asistente/tests-desde-conversaciones-asegura-que-tu-asistente-no-repita-un-error.md)
 * [¿Cómo corregir a la IA cuando se equivoca en una conversación?](probar-asistente/como-corregir-a-la-ia-cuando-se-equivoca-en-una-conversacion.md)
 
 ## Asistentes con Bloques (V2)

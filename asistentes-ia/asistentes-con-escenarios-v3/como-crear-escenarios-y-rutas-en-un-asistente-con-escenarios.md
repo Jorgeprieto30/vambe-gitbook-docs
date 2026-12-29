@@ -69,7 +69,7 @@ Supongamos que tienes una tienda de ropa y quieres que tu asistente maneje venta
 
 * _Descripción del escenario:_ "Cuando el cliente quiere saber el estado de su compra o tiene un problema con su pedido."
 * Ruta 3.1 — _"Rastrear pedido":_ Descripción: "Cuando el cliente pregunta dónde está su pedido." → Instrucción: Ejecutar función de rastreo de orden.
-* Ruta 3.2 — _"Devolución":_ Descripción: "Cuando el cliente quiere devolver o cambiar un producto." → Instrucción: Explicar el proceso de devolución y derivar a agente humano.
+* Ruta 3.2 — _"Devolución":_ Descripción: "Cuando el cliente quiere devolver o cambiar un producto." → Instrucción: Explicar el proceso de devolución y derivar a un ejecutivo.
 
 #### ¿Cómo navega la IA?
 
@@ -123,6 +123,29 @@ Cada ruta tiene:
 
 ***
 
+### Activar un escenario solo en algunos canales
+
+Un mismo asistente puede atender WhatsApp, Instagram, correo o llamadas, pero no siempre debe comportarse igual en todos. Quizás un escenario solo tiene sentido por email, o el camino de compra es distinto para quien llega desde Instagram.
+
+Para definirlo, edita el escenario y, en **Canales**, elige dónde debe estar disponible: WhatsApp, Web WhatsApp, Instagram, Messenger, Webchat, TikTok, Email o Voz. Si lo dejas vacío, el escenario aplica en todos.
+
+<figure><img src="../.gitbook/assets/es-01-canales.webp" alt="Edición de un escenario con el selector de canales"><figcaption></figcaption></figure>
+
+En los canales donde no está activo, el asistente no ve el escenario: no lo lista, no lo lee y no ofrece sus funciones. En la lista de escenarios, los íconos te indican en qué canales funciona cada uno.
+
+<figure><img src="../.gitbook/assets/es-02-etiqueta.webp" alt="Lista de escenarios con los íconos de los canales donde está activo"><figcaption></figcaption></figure>
+
+También puedes pedírselo a PandAI, por ejemplo: _«Deja el escenario Agendamiento solo para voz»_.
+
+{% hint style="warning" %}
+**Ten en cuenta:**
+
+* Si el escenario está compartido entre varios asistentes, los canales que elijas aplican a todos.
+* La sección **Probar** siempre ve todos los escenarios. Para comprobar una restricción, pruébala en el canal real.
+{% endhint %}
+
+***
+
 ### Reutilizar escenarios en otros asistentes
 
 Una de las grandes ventajas de V3 es que puedes reutilizar escenarios entre asistentes.
@@ -143,4 +166,5 @@ Al agregar un escenario, si eliges uno **existente**, tienes dos opciones:
 * La IA decide qué escenario y qué ruta usar basándose en sus **descripciones** — escríbelas con detalle.
 * Una ruta puede referenciar o "llamar" a rutas de otros escenarios.
 * Los escenarios pueden reutilizarse entre asistentes (como copia o como compartido).
+* Un escenario puede estar activo en todos los canales o solo en los que elijas.
 * La información del negocio que antes iba en bloques de "Información clave" ahora va **dentro de las rutas** donde corresponde.
