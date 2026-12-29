@@ -12,13 +12,13 @@ El **Resumen** reúne todas las métricas de tus citas: cuántas se asistieron, 
 **Para entrar:** en el menú de la izquierda, ve a **Citas** y luego a **Resumen**. Arriba a la derecha eliges la sucursal y el período.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/rs-01-resumen.webp" alt="Resumen de Citas con los indicadores de citas y pacientes"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nv-citas-resumen.webp" alt="Resumen de Citas con los indicadores de citas y pacientes"><figcaption></figcaption></figure>
 
 ***
 
 ## Citas: qué pasó con tu agenda
 
-La primera sección muestra las **citas asistidas**, las **asistidas que agendó la IA**, las personas que **no se presentaron**, las **canceladas** y las agendadas **fuera de horario laboral**. Este último dato es especialmente útil: son pacientes que se agendaron cuando tu recepción estaba cerrada.
+La primera sección muestra las **citas agendadas** y las que **agendó la IA**, cada una con cuántas asistieron, además de las personas que **no se presentaron**, las **canceladas** y las agendadas **fuera de horario laboral**. Este último dato es especialmente útil: son pacientes que se agendaron cuando tu recepción estaba cerrada.
 
 El gráfico **Citas por semana** separa lo que agendó la IA de lo que agendó la clínica. Con el selector de estado eliges qué citas considerar.
 
