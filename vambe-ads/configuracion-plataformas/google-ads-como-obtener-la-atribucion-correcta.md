@@ -140,11 +140,10 @@ Para que la atribución funcione correctamente, **es obligatorio instalar el scr
 ### ¿Dónde encontrar el script?
 
 1. Ingresa a **Vambe Ads**.
-2. Ve a **Workspaces**.
-3. En la parte inferior derecha encontrarás la sección **Seguimiento de tráfico web**.
-4. Haz clic en **Obtener script de seguimiento**.
+2. En el menú de la izquierda, ve a **Integraciones** y luego a **Seguimiento**.
+3. En **Código para tu sitio web**, abre la tarjeta **Seguimiento de Tráfico Web** para obtener el script.
 
-![Obtener script de seguimiento](../.gitbook/assets/image\(81\).png)
+<figure><img src="../.gitbook/assets/nv-ads-seguimiento.webp" alt="Sección Seguimiento de Vambe Ads con la tarjeta Seguimiento de Tráfico Web"><figcaption></figcaption></figure>
 
 Este script contiene un **Tracking ID único** que permite a Vambe:
 
