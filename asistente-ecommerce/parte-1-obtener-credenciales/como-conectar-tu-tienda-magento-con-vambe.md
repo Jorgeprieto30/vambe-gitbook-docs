@@ -22,7 +22,7 @@ Con tu tienda conectada, tu asistente de IA puede:
 * **Consultar el stock en tiempo real**: revisa la disponibilidad al momento de responder. Si tu tienda trabaja con varias bodegas, también puedes activar el stock por sucursal.
 * **Enviar links de compra**: arma el carrito con lo conversado y comparte el link para que el cliente solo tenga que pagar. No necesitas instalar ningún módulo.
 * **Traer los pedidos de tu tienda**: Vambe revisa tu tienda cada hora e importa los pedidos en estado `processing` o `complete`. Al conectar, también trae hasta 1.000 pedidos anteriores.
-* **Recuperar carritos abandonados**: le escribe por WhatsApp a quienes dejaron una compra a medio camino. Esta capacidad se activa de forma opcional.
+* **Recuperar carritos abandonados**: le escribe por WhatsApp a quienes dejaron una compra a medio camino. Tú decides el mensaje, los reintentos y si quieres usarla.
 
 ***
 
@@ -94,16 +94,16 @@ Ingresa estos datos y haz clic en **Siguiente**:
 
 * **URL Base**: la dirección de tu tienda con `https://`, por ejemplo `https://mitienda.com`.
 * **Token de acceso**: el **Access Token** que copiaste en el paso 1.
-* **Código de tienda (Store View)**: complétalo solo si tu Magento tiene más de una tienda. Si tienes una sola, déjalo vacío.
+* **Código de tienda (Store View)**: si tu Magento tiene un solo Store View, déjalo vacío. Si tiene varios, es obligatorio, aunque se trate de una sola tienda con dos idiomas.
 
 <figure><img src="../.gitbook/assets/magento-paso-4-formulario.png" alt="Formulario Conectar Vambe a Magento con los campos URL Base, Token de acceso y Código de tienda" width="400"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-**¿Dónde encuentro el código de tienda?** En Magento, ve a **Stores → All Stores**, haz clic en el nombre de tu tienda en la columna **Store View** y copia el valor del campo **Code**.
+**¿Dónde encuentro el código de tienda?** En Magento, ve a **Stores → All Stores**, haz clic en el nombre de tu tienda en la columna **Store View** y copia el valor del campo **Code**. Los códigos de **Web Site** y de **Store** no sirven para esta conexión.
 {% endhint %}
 
 {% hint style="warning" %}
-**¿Tienes varias tiendas en el mismo Magento?** Crea una conexión para cada una, con el mismo token y el código de cada tienda. Escribe la **URL Base** exactamente igual en todas: si cambia, se pueden duplicar pedidos y mensajes.
+Revisa bien el código antes de continuar: una conexión no se puede cambiar a otra tienda después. Si tienes más de una, sigue los pasos de [Conecta varias tiendas del mismo Magento](como-conectar-tu-tienda-magento-con-vambe.md#conecta-varias-tiendas-del-mismo-magento).
 {% endhint %}
 {% endstep %}
 
@@ -122,6 +122,26 @@ Al conectar, Vambe crea en tu tienda la página `vambe-checkout`, y los links de
 {% endhint %}
 {% endstep %}
 {% endstepper %}
+
+***
+
+## Conecta varias tiendas del mismo Magento
+
+Cada conexión corresponde a una tienda, que en Magento se llama **Store View**, y trae solo los productos, precios, moneda, pedidos y carritos de esa tienda. Si tienes varias, crea una conexión para cada una:
+
+1. Repite los pasos 3 a 5 por cada tienda.
+2. Usa la misma **URL Base** y el mismo **Token de acceso** en todas. Escribe la URL exactamente igual: si cambia, se pueden duplicar pedidos y mensajes.
+3. Cambia solo el **Código de tienda (Store View)**, con el código de la tienda que estás conectando.
+
+Si te equivocaste de tienda o quieres usar otra, crea una conexión nueva con el código correcto.
+
+### Si tu tienda ya estaba conectada
+
+Tu conexión sigue funcionando y no tienes que hacer nada. Si quieres separar la información por tienda, hazlo en este orden:
+
+1. Crea la conexión nueva con el código de la tienda.
+2. Comprueba que funcione con las pruebas del paso 6.
+3. Recién entonces, elimina la conexión antigua.
 
 ***
 
@@ -153,9 +173,13 @@ Si no ves esa opción, escríbenos a **soporte@vambe.ai** para habilitarla en tu
 
 ***
 
-## Activa la recuperación de carritos (opcional)
+## Configura la recuperación de carritos
 
-Con la tienda conectada, puedes crear el flujo que les escribe a los clientes que no terminaron su compra. Ve a **Ecommerce → Recuperación**, haz clic en **Configuración** y selecciona tu tienda Magento. Para que los mensajes salgan, el flujo debe estar activo y su plantilla, aprobada por WhatsApp.
+Con la tienda conectada, te recomendamos crear el flujo que les escribe a los clientes que no terminaron su compra. Así decides qué mensaje reciben y cuántos recordatorios envías. Ve a **Ecommerce → Recuperación**, haz clic en **Configuración** y selecciona tu tienda Magento. Para que tus mensajes salgan, el flujo debe estar activo y su plantilla, aprobada por WhatsApp.
+
+{% hint style="warning" %}
+**Si nunca creaste el flujo, Vambe puede enviar igual una plantilla por defecto.** Si no quieres que tus clientes reciban estos mensajes, crea el flujo y deja apagado el interruptor **Flujo activo**.
+{% endhint %}
 
 Vambe revisa los carritos cada hora, y el primer mensaje sale normalmente entre 1 y 2 horas después del último cambio del carrito. Esa espera inicial es fija en Magento. También se incluye a quienes compran sin crear una cuenta, siempre que hayan dejado su teléfono.
 
@@ -179,7 +203,7 @@ La mayoría de los problemas se resuelve revisando estos puntos:
 
 * **La conexión falla en Magento 2.4.4 o superior**: comprueba que la opción del paso 2 esté en **Yes** y que hayas guardado el cambio.
 * **Aparece «Credenciales inválidas»**: comprueba que copiaste el **Access Token** y no otra de las credenciales, y que la integración esté activa en Magento. Si el token está bien, puede que un firewall, como Cloudflare, esté frenando a Vambe. Escríbenos a **soporte@vambe.ai** y te indicaremos qué debe autorizar tu equipo técnico.
-* **Falta el código de tienda o no existe**: si tu Magento tiene varias tiendas, el código es obligatorio y debe ser igual al del campo **Code**.
+* **Falta el código de tienda o no existe**: si tu Magento tiene varios Store View, el código es obligatorio y debe ser igual al del campo **Code** del Store View, no al de Web Site ni al de Store.
 * **La tienda aparece conectada, pero no llegan pedidos o carritos**: revisa los permisos del token. Lo más simple es usar **All**.
 
 {% hint style="info" %}
