@@ -170,7 +170,7 @@ Cada prueba que haces queda guardada para que puedas retomarla cuando quieras. A
 
 El historial está disponible en la sección **Probar**, en el test de embudo y en el test del asistente. Para abrirlo, haz clic en el ícono de historial que aparece junto a **Selecciona para probar**; desde ahí puedes alternar entre las pestañas **Embudos** y **Asistentes** según lo que quieras revisar.
 
-<figure><img src="../.gitbook/assets/probar-asistente-02-historial-pruebas.webp" alt="Historial de pruebas del asistente con la lista de pruebas guardadas, su fecha y la prueba activa"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nv-historial.webp" alt="Historial de pruebas abierto en la sección Probar" width="480"><figcaption></figcaption></figure>
 
 ### Qué puedes hacer con cada prueba
 

@@ -41,7 +41,7 @@ Una alucinación ocurre cuando el asistente afirma algo que no corresponde a su 
 
 Lo reconocerás por la etiqueta naranja **Alucinación** en la pestaña **Categorías**, dentro de la categoría de tu asistente.
 
-<figure><img src="../.gitbook/assets/ev-01-alucinacion.webp" alt="Lista de tests de un asistente con uno marcado con la etiqueta Alucinación"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nv-test-categorias.webp" alt="Pestaña Categorías con los tests de un asistente"><figcaption></figcaption></figure>
 
 Al abrirlo verás qué dijo el asistente, qué dice su configuración y un botón para ir a la conversación original. Por ejemplo: si el asistente informó un valor distinto del que tiene configurado para una consulta, el test le repite la misma pregunta y falla si vuelve a entregar el valor equivocado.
 
@@ -51,7 +51,7 @@ Al abrirlo verás qué dijo el asistente, qué dice su configuración y un botó
 
 Cada test tiene un **Juez IA**, que lee la respuesta y decide si pasa o falla según una **rúbrica**: una descripción de lo que debe ocurrir para considerarla correcta. Puedes editarla y agregar más criterios con **Agregar criterio**.
 
-<figure><img src="../.gitbook/assets/ev-02-rubrica.webp" alt="Juez IA con la rúbrica que define cuándo el test pasa o falla"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nv-test-juez.webp" alt="Pestaña ¿Cómo se evalúa este test?, con el Juez IA y su rúbrica"><figcaption></figcaption></figure>
 
 Una buena rúbrica describe ambos casos: qué debe hacer el asistente para pasar y qué lo haría fallar. Mientras más concreta sea, más confiable será el resultado.
 
