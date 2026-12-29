@@ -7,23 +7,27 @@ description: >-
 
 # Entrega de llamadas: recibe las llamadas donde te acomode
 
-Cuando un cliente llama a uno de los números comerciales de tu empresa, esa llamada se asigna a un ejecutivo. La **Entrega de llamadas** define en qué dispositivo suena: dentro de Vambe o directamente en el teléfono personal del ejecutivo.
+Cuando un cliente llama a uno de los números comerciales de tu empresa, las [reglas de tu embudo](configura-tus-llamadas-decide-quien-contesta-y-en-que-orden.md) deciden a qué ejecutivo le suena. La **Entrega de llamadas** define en qué dispositivo suena: dentro de Vambe o directamente en el teléfono personal del ejecutivo.
 
-Es una configuración individual, así que cada persona del equipo decide cómo quiere trabajar. Quien pasa el día frente al computador puede atender desde Vambe; quien está en terreno puede recibir las llamadas en su celular sin necesidad de instalar la app móvil.
+Es una configuración individual, así que se ajusta a cómo trabaja cada persona del equipo. Quien pasa el día frente al computador puede atender desde Vambe; quien está en terreno puede recibir las llamadas en su celular sin necesidad de instalar la app móvil.
 
-> **Para entrar:** en Vambe, abre tu **Perfil** y ve a la sección **Entrega de llamadas**. También puedes ir directo a [app.vambeai.com/profile?q=callProfile](https://app.vambeai.com/profile?q=callProfile).
+> **Para entrar:** en el menú de la izquierda, ve a **Ajustes** y luego a **Entrega de llamadas**. También puedes ir directo a [app.vambeai.com/profile?q=callProfile](https://app.vambeai.com/profile?q=callProfile).
+>
+> Quien administra la cuenta también puede definirlo para todo el equipo en **Llamadas › Ajustes › Ejecutivos**, donde ve en una sola tabla si a cada ejecutivo le suenan las llamadas en el computador, en el celular o en ambos.
 
 ***
 
 ## Las dos formas de recibir una llamada
 
-<figure><img src="../.gitbook/assets/entrega-de-llamadas-perfil.png" alt=""><figcaption><p>Sección "Entrega de llamadas" en tu perfil</p></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-entrega-llamadas.webp" alt="Entrega de llamadas en Ajustes, con las opciones En el computador y En tu celular"><figcaption></figcaption></figure>
 
-**Recibir llamadas en la app de Vambe.** La llamada suena en el widget de llamadas dentro de Vambe, en la misma ventana donde trabajas los tickets. Contestas desde el navegador, con el historial del contacto a la vista.
+**En el computador.** La llamada suena en el widget de llamadas dentro de Vambe, en la misma ventana donde trabajas los tickets. Contestas desde el navegador, con el historial del contacto a la vista.
 
-**Recibir llamadas en mi teléfono personal.** Vambe reenvía la llamada entrante a tu número de celular y la contestas como cualquier otra llamada. Al activar esta opción debes ingresar tu **número de teléfono personal** con su código de país.
+**En tu celular.** Vambe reenvía la llamada entrante a tu número de celular y la contestas como cualquier otra llamada. Al activar esta opción debes ingresar tu **número de celular** con su código de país.
 
-Esta segunda opción no requiere la app móvil de Vambe: funciona con la telefonía normal de tu dispositivo.
+Esta segunda opción no requiere la app móvil de Vambe: funciona con la telefonía normal de tu dispositivo. Puedes activar una o ambas; cuando termines, haz clic en **Guardar Cambios**.
+
+Si necesitas dejar de recibir llamadas por un rato, usa **Pausar llamadas** en esa misma pantalla y elige hasta cuándo: 15 minutos, 1 hora, el final del día, el final de la semana, una fecha específica o de forma indefinida. Se reactivan solas cuando termina la pausa.
 
 ***
 
@@ -45,7 +49,7 @@ El resultado: para el cliente la llamada es siempre con el número de la empresa
 
 Si el número comercial que recibe la llamada es un número de **WhatsApp API**, tu propio teléfono debe aceptar las llamadas comerciales de ese número. Es el mismo permiso que WhatsApp le pide a cualquier persona antes de recibir llamadas de una empresa.
 
-Una vez que lo hayas autorizado en tu teléfono, marca la casilla **Habilité los permisos de llamadas comerciales en mi teléfono** para dejarlo registrado en tu perfil.
+Una vez que lo hayas autorizado en tu teléfono, marca la casilla **Activé los permisos de llamadas comerciales en mi celular** para dejarlo registrado en tu perfil.
 
 > ⚠️ Sin ese permiso, las llamadas que lleguen por números de WhatsApp no alcanzarán tu teléfono personal, aunque el reenvío esté activado.
 

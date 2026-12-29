@@ -3,10 +3,10 @@
 Cuando necesitas pedirle datos a un cliente —su nombre, su correo, qué servicio busca— hacerlo con mensajes de texto sueltos funciona, pero es lento y da pie a errores de tipeo o respuestas incompletas. Los Flows de WhatsApp resuelven esto: son formularios nativos que se abren dentro del mismo chat, con campos, botones y pantallas que guian al cliente paso a paso. Puedes pedirle a **PandAI** que los arme por ti o crearlos a mano.
 
 {% hint style="info" %}
-**Para entrar:** en el menú lateral, ve a **Canales → WhatsApp Flows**.
+**Para entrar:** en el menú lateral, ve a **Difundir → WhatsApp Flows**.
 {% endhint %}
 
-<figure><img src="https://502444442-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FCFdmz6HrosBiYP1q1BJ6%2Fuploads%2FF53xiBbfCbDurNV7Yvnj%2Fimage.png?alt=media&#x26;token=9860a816-fe22-49b4-9040-3ff2e29cb50c" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-difundir-flows.webp" alt="WhatsApp Flows dentro del menú Difundir"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 ¿No tienes claro si un Flow es lo que necesitas? Revisa primero [**Reduce mensajes con WhatsApp Flows**](https://academy.vambe.ai/canal/meta-empieza-a-cobrar-por-los-mensajes-de-servicio-de-whatsapp/reduce-mensajes-con-whatsapp-flows) para ver cuándo conviene usarlo.
@@ -16,7 +16,7 @@ Cuando necesitas pedirle datos a un cliente —su nombre, su correo, qué servic
 
 ### Requisitos de compatibilidad
 
-Los WhatsApp Flows no funcionan con cualquier conexión. Requieren un número conectado mediante la plataforma oficial de WhatsApp Business de Meta.
+Los WhatsApp Flows no funcionan con cualquier conexión. Requieren un número conectado mediante la API oficial de WhatsApp Business de Meta.
 
 | Tipo de conexión                        | ¿Compatible con Flows?                                                                                                          |
 | --------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------- |
@@ -42,13 +42,17 @@ Si prefieres no construir el Flow bloque por bloque, PandAI ofrece dos caminos, 
 
 ### Creación manual: paso a paso
 
-Si prefieres armar el Flow tú mismo —o quieres entender qué hay detrás de lo que PandAI genera—, desde **Canales → WhatsApp Flows** haz clic en **+ Crear** para abrir el constructor, dividido en un panel de configuración a la izquierda y una vista previa en vivo dentro de un teléfono a la derecha. Ahí defines tres cosas antes de tocar el contenido del formulario:
+Si prefieres armar el Flow tú mismo —o quieres entender qué hay detrás de lo que PandAI genera—, desde **Difundir → WhatsApp Flows** haz clic en **+ Crear**. El constructor te lleva por tres pasos: **Diseña tu flow**, **Plantilla** y **Asistentes**. Solo el primero es obligatorio; los otros dos te permiten dejarlo listo para enviar sin salir de la misma pantalla.
 
-<figure><img src="https://502444442-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FCFdmz6HrosBiYP1q1BJ6%2Fuploads%2FiRAYBymAA4PEyBZvTFta%2Fimage.png?alt=media&#x26;token=264d42f4-94e1-4da1-9343-1051f3086164" alt=""><figcaption></figcaption></figure>
+#### Paso 1: Diseña tu flow
+
+La pantalla se divide en un panel de configuración a la izquierda y una vista previa en vivo dentro de un teléfono a la derecha. Ahí defines tres cosas antes de tocar el contenido del formulario:
+
+<figure><img src="../.gitbook/assets/fl-01-disena.webp" alt="Paso 1 del constructor: configuración del Flow y vista previa en el teléfono"><figcaption></figcaption></figure>
 
 * **Nombre del flujo** — el nombre interno con el que identificarás este Flow (por ejemplo, «Encuesta satisfacción»).
 * **Categorías** — se agregan con **Agregar categoría**.
-* **Números de WhatsApp** — se agregan con **Agregar número**; define en qué número(s) va a estar disponible este Flow.
+* **Números de WhatsApp** — se agregan con **Agregar número**; define en qué número(s) va a estar disponible este Flow. Desde aquí mismo puedes habilitar los canales que falten. Sin un número, el Flow se guarda como borrador y no se publica en Meta.
 
 Con eso listo, arma el contenido del formulario en **Pantallas**. Cada pantalla ("Pantalla 1", "Pantalla 2"...) tiene:
 
@@ -66,11 +70,25 @@ Dentro de **Construcción**, cada pantalla se arma agregando bloques con el bot�
 | **Lista desplegable**   | Interruptor **Requerido**, **Etiqueta**, pares **Valor** (no visible para el usuario) / **Opción** (visible para el usuario), que se van sumando con **Agregar elemento**                                                                                                                                                         |
 | **Pie de página**       | **Tipo de pie de página** (por ejemplo, Simple), **Etiqueta** del botón, y **Pantalla de destino** —a qué pantalla salta el cliente al tocar ese botón                                                                                                                                                                            |
 
-Al terminar una pantalla, **Agregar pantalla** (al pie del editor) suma la siguiente. El botón **Crear**, arriba a la derecha, publica el Flow.
+Al terminar una pantalla, **Agregar pantalla** (al pie del editor) suma la siguiente. Cuando esté listo, haz clic en **Siguiente**.
 
 {% hint style="info" %}
 El **pie de página** de cada pantalla es lo que define el flujo de navegación: su campo **Pantalla de destino** apunta al **ID de pantalla** que sigue. Así armas Flows de varias pantallas sin lógica adicional.
 {% endhint %}
+
+#### Paso 2 (opcional): Plantilla
+
+Para enviar el Flow a alguien que no te ha escrito en las últimas 24 horas necesitas una plantilla de Meta. En este paso la creas ya asociada al Flow: eliges el **idioma** y la **categoría** (Utilidad o Marketing), escribes el encabezado, el cuerpo y el pie de página, y defines el texto del botón que abre el formulario. Si el Flow ya tiene otras plantillas vinculadas, también las ves aquí.
+
+<figure><img src="../.gitbook/assets/fl-02-plantilla.webp" alt="Paso 2 del constructor: plantilla de Meta asociada al Flow"><figcaption></figcaption></figure>
+
+Si no la necesitas por ahora, haz clic en **Omitir**.
+
+#### Paso 3 (opcional): Asistentes
+
+Elige qué asistentes pueden enviar este Flow por su cuenta y, para cada uno, responde **¿Cuándo debe enviar este WhatsApp Flow?** Por ejemplo: «Si el cliente quiere agendar una cita, envía este Flow». Al hacer clic en **Guardar cambios**, la configuración queda también en los ajustes de cada asistente, dentro de los mensajes interactivos.
+
+<figure><img src="../.gitbook/assets/fl-03-asistentes.webp" alt="Paso 3 del constructor: asistentes que pueden enviar el Flow y cuándo hacerlo"><figcaption></figcaption></figure>
 
 ***
 
@@ -116,6 +134,10 @@ Si vas a enviar el Flow mediante una plantilla de WhatsApp, esa plantilla debe c
 
 Un Flow creado y publicado no se envía solo: hay que indicarle al asistente cuándo debe abrirlo. Si lo generaste con la opción **Condensar una ruta** de PandAI, esta conexión ya quedó hecha; si lo creaste a mano o con **Crear un WhatsApp Flow**, sigue estos pasos.
 
+{% hint style="info" %}
+Si ya elegiste tus asistentes en el **Paso 3** del constructor, los puntos 3 a 6 están resueltos. Verifica solo que el asistente sea V3, que el Flow esté publicado en el número correcto y que la ruta indique cuándo usarlo.
+{% endhint %}
+
 **1. Verifica que el asistente sea V3**
 
 Los WhatsApp Flows solo funcionan con asistentes **V3**. Los asistentes V2 no tienen la función de mensajes interactivos.
@@ -124,7 +146,7 @@ Los WhatsApp Flows solo funcionan con asistentes **V3**. Los asistentes V2 no ti
 
 El Flow debe estar disponible en el **mismo número** desde el cual responde el asistente:
 
-1. Ve a la sección de Flows.
+1. Ve a **Difundir → WhatsApp Flows**.
 2. Abre el Flow que quieres usar.
 3. Revisa o completa sus pantallas y campos.
 4. Publicálo en el número de WhatsApp correspondiente.
@@ -136,7 +158,7 @@ Un Flow publicado solamente en un canal web, Instagram u otro canal **no podrá 
 
 **3. Abre el asistente V3**
 
-1. Ve a **Asistentes**.
+1. Ve a **Construir → Asistentes**.
 2. Abre el asistente V3.
 3. Entra a su configuración o automatizaciones.
 4. Busca **Enviar mensaje interactivo**.
@@ -210,4 +232,4 @@ Algunos escenarios —lógica condicional compleja entre pantallas, o conectar e
 
 ### En resumen
 
-Un Flow se arma con pantallas, y cada pantalla con bloques —encabezado, cuerpo, campos de entrada y un pie de página que decide a dónde salta el cliente. Puedes armarlo tú mismo en el editor, pedírselo a PandAI ya listo, o pedirle a PandAI que directamente convierta una ruta conversacional existente en un Flow y la conecte sola. Sea cual sea el camino, una vez publicado en el número correcto falta un último paso —salvo que uses «Condensar una ruta»—: conectarlo a tu asistente V3 siguiendo esta guía para que sepa cuándo enviarlo.
+Un Flow se arma con pantallas, y cada pantalla con bloques —encabezado, cuerpo, campos de entrada y un pie de página que decide a dónde salta el cliente. Puedes armarlo tú mismo en el editor, pedírselo a PandAI ya listo, o pedirle a PandAI que directamente convierta una ruta conversacional existente en un Flow y la conecte sola. Sea cual sea el camino, asegúrate de que quede publicado en el número correcto y de que tu asistente V3 sepa cuándo enviarlo, ya sea desde el paso **Asistentes** del constructor o desde los mensajes interactivos del propio asistente.

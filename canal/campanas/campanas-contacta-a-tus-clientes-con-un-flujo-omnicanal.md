@@ -10,7 +10,7 @@ Una campaña en Vambe es una secuencia coordinada de intentos de contacto hacia 
 
 Esto cambia la pregunta que puedes responder sobre tus envíos: en vez de cuántos mensajes salieron, pasas a saber qué combinación de canales te trae más respuestas y más conversiones. En esta guía verás cómo armar el flujo, cargar tu audiencia, programar el envío y leer los resultados.
 
-> Para entrar: en el menú de la izquierda, ve a **Canales** y luego a **Campañas**. Para crear una, haz clic en **+ Crear campaña**.
+> Para entrar: en el menú de la izquierda, ve a **Difundir** y luego a **Campañas**. Para crear una, haz clic en **+ Crear campaña**.
 
 ***
 
@@ -57,7 +57,7 @@ Debajo eliges **Nuevo flujo** —o uno que hayas guardado antes— y vas agregan
 * **Correo**, para enviar una plantilla de email.
 * **Llamada IA**, para que un asistente de voz llame al contacto.
 
-Al seleccionar un paso, se configura en el panel de la derecha. En los pasos de mensajería y de llamada defines el **canal** por el que sale el contacto y la **etapa al responder**, es decir, el embudo y la columna donde caerá el ticket si la persona contesta por ahí. Después eliges la plantilla —o la guía de llamada, en el caso de la llamada IA— y nombras las variables que la plantilla necesita.
+Al seleccionar un paso, se configura en el panel de la derecha. En los pasos de mensajería y de llamada defines el **canal** por el que sale el contacto y la **etapa al responder**, es decir, el embudo y la columna donde caerá el ticket si la persona contesta por ahí. Después eliges la plantilla —o el perfil de llamada, en el caso de la llamada IA— y nombras las variables que la plantilla necesita.
 
 <figure><img src="../.gitbook/assets/image (93).png" alt=""><figcaption></figcaption></figure>
 

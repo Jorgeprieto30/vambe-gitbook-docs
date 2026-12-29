@@ -51,7 +51,10 @@
 ## Vambe Llamados
 
 * [Cómo hacer y gestionar llamadas desde Vambe (Vambe Llamados)](vambe-llamados/como-hacer-y-gestionar-llamadas-desde-vambe-vambe-llamados.md)
+* [Configura tus llamadas: decide quién contesta y en qué orden](vambe-llamados/configura-tus-llamadas-decide-quien-contesta-y-en-que-orden.md)
 * [Llamadas con IA](vambe-llamados/llamadas-con-ia.md)
+* [Perfiles de llamada: dale a la IA un objetivo claro en cada llamada](vambe-llamados/perfiles-de-llamada-dale-a-la-ia-un-objetivo-claro-en-cada-llamada.md)
+* [Insights de llamadas IA: entiende dónde se pierden tus llamadas](vambe-llamados/insights-de-llamadas-ia-entiende-donde-se-pierden-tus-llamadas.md)
 * [Voice Scoring](vambe-llamados/voice-scoring.md)
 * [Entrega de llamadas: recibe las llamadas donde te acomode](vambe-llamados/entrega-de-llamadas-recibe-las-llamadas-donde-te-acomode.md)
 * [Cómo agregar un número a Vambe Phone](vambe-llamados/como-agregar-un-numero-a-vambe-phone.md)

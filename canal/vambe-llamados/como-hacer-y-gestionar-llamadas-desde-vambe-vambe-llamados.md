@@ -2,7 +2,7 @@
 
 ## Cómo hacer y gestionar llamadas desde Vambe (Vambe Llamados)
 
-Vambe Llamados te permite gestionar la comunicación por voz con tus clientes directamente desde Vambe. Realiza **llamadas salientes** y recibe **llamadas entrantes**, todo sin salir de Vambe. Además, la plataforma está diseñada para que **múltiples ejecutivos gestionen llamadas de forma simultánea**, permitiéndote ver el historial de llamadas por contacto y analizar el rendimiento de tu equipo desde el panel de analítica.
+Vambe Llamados te permite gestionar la comunicación por voz con tus clientes directamente desde Vambe. Realiza **llamadas salientes** y recibe **llamadas entrantes**, todo sin salir de Vambe. Además, **múltiples ejecutivos pueden gestionar llamadas de forma simultánea**, y puedes ver el historial de llamadas por contacto y analizar el rendimiento de tu equipo desde el panel de analítica.
 
 ***
 
@@ -10,7 +10,7 @@ Vambe Llamados te permite gestionar la comunicación por voz con tus clientes di
 
 > ⚠️ **Vambe Llamados requiere habilitación previa.** Las llamadas se realizan desde un número externo distinto al número de WhatsApp conectado en Vambe. Para activarlo, debes contactar al **equipo de soporte de Vambe** o al **ingeniero a cargo de tu plataforma**.
 
-Lo mismo aplica si quieres **recibir llamadas entrantes** (cuando un cliente te llama de vuelta): también debe configurarse con soporte o con tu ingeniero asignado.
+Una vez habilitado, tú defines quién contesta las **llamadas entrantes** y en qué orden desde **Llamadas › Ajustes**. Revisa [Configura tus llamadas](configura-tus-llamadas-decide-quien-contesta-y-en-que-orden.md).
 
 ***
 
@@ -19,15 +19,14 @@ Lo mismo aplica si quieres **recibir llamadas entrantes** (cuando un cliente te 
 Una vez que Vambe Llamados está habilitado en tu cuenta:
 
 1. **Abre el ticket** del cliente al que quieres llamar.
-2.  En la parte superior derecha del ticket, haz clic en el **ícono de teléfono**.
+2. En la parte superior derecha del ticket, haz clic en el **ícono de teléfono**.
+3. En el panel que se abre, elige en **Desde** el número con el que quieres llamar, si tienes más de uno.
+4. En **Quién llama**, deja seleccionado **Yo**. Si prefieres que llame la IA, elige **IA** y luego un [perfil de llamada](perfiles-de-llamada-dale-a-la-ia-un-objetivo-claro-en-cada-llamada.md).
+5. En **Canal**, revisa la conversación a la que quedará asociada la llamada y haz clic en **Llamar**.
 
-    <figure><img src="https://502444442-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FCFdmz6HrosBiYP1q1BJ6%2Fuploads%2FK30bWLaxEX5b8QFsZOXj%2Fimage.png?alt=media&#x26;token=67630c5e-e8ed-48fa-94b7-3eaa137a6d59" alt=""><figcaption></figcaption></figure>
-3. Se abrirá el panel de **Opciones de Llamada**, donde podrás elegir desde qué número realizar la llamada (si tienes más de uno conectado).
-4. Selecciona el número y la llamada comenzará.
+> 💡 Solo aparecen los números a los que tienes acceso. El acceso se define en **Llamadas › Ajustes › Ejecutivos**.
 
-> 💡 Si necesitas agregar un número adicional desde el cual llamar, haz clic en **+ Agregar número** dentro del panel de Opciones de Llamada.
-
-<figure><img src="https://502444442-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FCFdmz6HrosBiYP1q1BJ6%2Fuploads%2FJAovS9NekwFw0ZRK6Ai3%2Fimage.png?alt=media&#x26;token=413eccec-18e0-4f41-a65b-1d5b56414db7" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-llamar-panel.webp" alt="Panel para llamar desde un ticket, con el número de origen, quién llama y el canal"><figcaption></figcaption></figure>
 
 #### Llamadas por WhatsApp y el permiso del cliente
 
@@ -41,15 +40,16 @@ Si eliges un número de WhatsApp y el contacto todavía no ha dado su autorizaci
 
 Una vez iniciada la llamada, aparecerá una **barra de llamada en la parte inferior de la pantalla** con los siguientes controles:
 
-<figure><img src="https://502444442-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FCFdmz6HrosBiYP1q1BJ6%2Fuploads%2FgbVD7CjhUsewipO1WeXb%2Fimage.png?alt=media&#x26;token=eef74103-98ba-4887-89dd-dabb5e81be4d" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (66).png" alt=""><figcaption></figcaption></figure>
 
-| Control           | Función                                                                                                 |
-| ----------------- | ------------------------------------------------------------------------------------------------------- |
-| 💬 **Chat**       | Ver la conversación del ticket mientras hablas                                                          |
-| ⌨️ **Teclado**    | Abrir el teclado numérico para marcar extensiones o responder menús de voz                              |
-| 🎙️ **Micrófono** | Silenciar / activar tu micrófono                                                                        |
-| 📵 **Colgar**     | Finalizar la llamada                                                                                    |
-| ⠿ **Mover**       | Arrastrar la barra de llamada a cualquier parte de la plataforma para seguir trabajando mientras hablas |
+| Control           | Función                                                                                                                                                                                         |
+| ----------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 💬 **Chat**       | Ver la conversación del ticket mientras hablas                                                                                                                                                  |
+| ⌨️ **Teclado**    | Abrir el teclado numérico para marcar extensiones o responder menús de voz                                                                                                                      |
+| 🎙️ **Micrófono** | Silenciar / activar tu micrófono                                                                                                                                                                |
+| 📵 **Colgar**     | Finalizar la llamada                                                                                                                                                                            |
+| ⠿ **Mover**       | Arrastrar la barra de llamada a cualquier parte de la pantalla para seguir trabajando mientras hablas                                                                                           |
+| ↪️ **Derivar**    | Pasar la llamada en curso a un grupo de ejecutivos, como Ventas o Soporte. Los grupos se crean en [Derivación entre ejecutivos](configura-tus-llamadas-decide-quien-contesta-y-en-que-orden.md) |
 
 ***
 
@@ -58,10 +58,16 @@ Una vez iniciada la llamada, aparecerá una **barra de llamada en la parte infer
 Para revisar todas las llamadas que has tenido con un cliente específico:
 
 1. Abre el ticket del contacto.
-2. En el panel lateral derecho, haz clic en el **ícono de teléfono** (pestaña de llamadas).
+2. En la barra de íconos de la derecha, haz clic en el último, con forma de cuadrícula, y elige **Llamadas**.
 3. Ahí verás el historial completo de llamadas con ese contacto: fecha, duración y resultado.
 
-<figure><img src="https://502444442-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FCFdmz6HrosBiYP1q1BJ6%2Fuploads%2FhzX7eWkPcNEBz94T2FLC%2Fimage.png?alt=media&#x26;token=ea806d9e-bf4b-48c4-9ff6-5a5ebf47bfd0" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-ticket-llamadas.webp" alt="Barra lateral del ticket con el menú Agregar tab y la opción Llamadas"><figcaption></figcaption></figure>
+
+#### Ver todas las llamadas de tu cuenta
+
+En **Llamadas → Historial** encuentras las llamadas de todos tus contactos en una sola tabla: el cliente, si fue entrante o saliente, su estado, quién la atendió, quién cortó, la duración y la fecha. Arriba verás el total de llamadas, las contestadas, la duración total y la duración promedio, según los filtros que apliques. Desde aquí también puedes hacer clic en **Llamar** para iniciar una llamada o en **Crear campaña**.
+
+<figure><img src="../.gitbook/assets/nd-ll-historial.webp" alt="Historial de llamadas con el resumen y la tabla de todas las llamadas de la cuenta"><figcaption></figcaption></figure>
 
 ***
 
@@ -71,54 +77,39 @@ Vambe cuenta con un panel completo para monitorear y analizar el rendimiento de 
 
 **¿Dónde encontrarlo?**
 
-Ve al menú lateral izquierdo → **Analítica** → **Calls**.
+Ve al menú lateral izquierdo → **Llamadas** → **Métricas**. Encontrarás las pestañas **Llamadas** y **Ejecutivos** y, si usas llamadas con IA, también [**IA**](insights-de-llamadas-ia-entiende-donde-se-pierden-tus-llamadas.md).
 
-Puedes filtrar los datos por **rango de fechas** y por **frecuencia** (Diario, Semanal, etc.).
+Elige el **período** que quieres analizar con el selector de fechas.
 
-<figure><img src="https://502444442-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FCFdmz6HrosBiYP1q1BJ6%2Fuploads%2FiKmctdHK0GzLpd0lzivD%2Fimage.png?alt=media&#x26;token=f466e37c-d874-478e-86f7-b1c35fe1b454" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-llamadas-metricas.webp" alt="Métricas de llamadas"><figcaption></figcaption></figure>
 
 ***
 
-**Pestaña Resumen**
+**Pestaña Llamadas**
 
-Muestra las métricas globales del período seleccionado:
+Muestra el volumen y la efectividad de las llamadas de todos tus teléfonos en el período que elijas:
 
-| Métrica                    | Descripción                                                     |
-| -------------------------- | --------------------------------------------------------------- |
-| **Tasa de contacto**       | Porcentaje de llamadas en las que se logró contactar al cliente |
-| **Total de ejecutivos**    | Número de ejecutivos registrados en el sistema                  |
-| **Llamadas sin contestar** | Oportunidades perdidas (el cliente no respondió)                |
-| **Llamadas contestadas**   | Conexiones exitosas                                             |
-| **Duración promedio**      | Tiempo promedio de cada llamada                                 |
+| Gráfico                       | Qué te muestra                                                                                                                                  |
+| ----------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------- |
+| **Total de llamadas**         | Cuántas llamadas hubo y cómo evolucionaron día a día.                                                                                           |
+| **Duración de las llamadas**  | La duración mediana y qué porcentaje de las llamadas contestadas seguía en curso a medida que avanzaba el tiempo.                               |
+| **Resultado de las llamadas** | Cuántas fueron **Contestadas**, **No contestadas** o **Fallidas**, y cuántas siguen **En curso**.                                               |
+| **Llamadas por día y hora**   | Qué porcentaje de las llamadas se contestó en cada bloque de dos horas, ideal para decidir en qué horario conviene llamar o reforzar el equipo. |
 
-Además encontrarás dos gráficos principales:
-
-**Tendencias de volumen de llamadas:** Muestra el volumen diario de llamadas y la tasa de respuesta a lo largo del tiempo. Útil para identificar días de mayor actividad.
-
-**Distribución de resultados de llamadas:** Gráfico circular que desglosa los resultados por tipo (satisfecho, insatisfecho, sin calificación).
-
-**Distribución de llamadas por hora:** Mapa de calor que muestra la intensidad de llamadas a lo largo del día, hora por hora. Incluye la hora pico, el total del período y la duración promedio por llamada. Ideal para identificar los mejores horarios para llamar.
+Con **Ver llamadas** pasas del gráfico al detalle, y con **Analizar con PandAI** le pides que interprete los resultados por ti.
 
 ***
 
 **Pestaña Ejecutivos**
 
-Muestra la **tabla de rendimiento por ejecutivo**, ordenada por métricas clave:
+Mide la calidad de las llamadas y el desempeño comercial de tu equipo. Puedes ver a todos o filtrar por un ejecutivo, y tiene dos vistas:
 
-| Columna                | Descripción                                                                        |
-| ---------------------- | ---------------------------------------------------------------------------------- |
-| **Rango**              | Posición del ejecutivo según su volumen de llamadas                                |
-| **Total de llamadas**  | Llamadas realizadas en el período                                                  |
-| **Tasa de conversión** | Porcentaje de llamadas que resultaron en un resultado exitoso                      |
-| **Rendimiento**        | Clasificación automática: Bueno / Promedio / Debajo del promedio / Necesita mejora |
+* **General:** muestra las llamadas totales, las llamadas evaluadas y el **puntaje general**, de 1 a 5, según tus **rúbricas**, es decir, los criterios con los que se evalúa cada llamada. Incluye un ranking por rúbrica, por ejecutivo y por embudo, mapas de calor con la cantidad de llamadas y el rendimiento por día y hora, y un **feedback semanal**.
+* **Analítica:** compara a tus ejecutivos por los tickets con llamadas que cerraron, ganaron y perdieron, con su tasa de éxito, y por la duración de sus llamadas.
 
-Haz clic en **Ver detalles** de cualquier ejecutivo para ver su panel individual con:
+<figure><img src="../.gitbook/assets/nd-metricas-ejecutivos.webp" alt="Métricas de ejecutivos con el puntaje general, el ranking por rúbricas y los mapas de calor"><figcaption></figcaption></figure>
 
-* Total de llamadas, llamadas contestadas, sin contestar y duración promedio.
-* Tiempo total de conversación.
-* **Rendimiento:** contactos alcanzados, llamadas por contacto, resultados exitosos y tasa de conversión.
-* **Eficiencia:** tasa de respuesta, llamadas perdidas y promedio de llamadas por día.
-* Pestañas de **Actividad** e **Historial de llamadas** del ejecutivo.
+Con **Mis rúbricas** revisas tus criterios de evaluación y con **Mejorar con PandAI** le pides ideas para subir el puntaje de tu equipo.
 
 ***
 
@@ -127,7 +118,7 @@ Haz clic en **Ver detalles** de cualquier ejecutivo para ver su panel individual
 * Vambe Llamados permite realizar llamadas salientes directamente desde cualquier ticket.
 * Requiere habilitación previa por parte del equipo de soporte o el ingeniero de tu cuenta.
 * Durante la llamada puedes silenciar, marcar extensiones y seguir navegando en Vambe.
-* El historial de llamadas por contacto está disponible en el panel lateral derecho del ticket.
-* La analítica de Llamadas (en **Analítica → Calls**) muestra métricas globales, distribución por hora y rendimiento por ejecutivo.
-* Para recibir llamadas entrantes también se requiere configuración previa con soporte.
+* El historial de llamadas por contacto está en la barra lateral del ticket, y el de toda la cuenta, en **Llamadas → Historial**.
+* La analítica de Llamadas (en **Llamadas → Métricas**) muestra el volumen, la duración, los resultados, los mejores horarios y el desempeño de cada ejecutivo.
+* Quién contesta las llamadas entrantes se define en **Llamadas › Ajustes › Derivación**, con reglas por embudo.
 * Si eliges un número de WhatsApp para llamar, Vambe gestiona automáticamente el permiso de llamada del cliente cuando aún no lo ha otorgado.
