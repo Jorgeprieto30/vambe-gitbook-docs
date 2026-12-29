@@ -10,7 +10,7 @@ Una campaña en Vambe es una secuencia coordinada de intentos de contacto hacia 
 
 Esto cambia la pregunta que puedes responder sobre tus envíos: en vez de cuántos mensajes salieron, pasas a saber qué combinación de canales te trae más respuestas y más conversiones. En esta guía verás cómo armar el flujo, cargar tu audiencia, programar el envío y leer los resultados.
 
-> Para entrar: en el menú de la izquierda, ve a **Difundir** y luego a **Campañas**. Para crear una, haz clic en **+ Crear campaña**.
+> Para entrar: en el menú de la izquierda, ve a **Difundir** y luego a **Campañas**. Para crear una, haz clic en **+ Crear campaña** y elige **Campaña única**.
 
 ***
 
@@ -41,9 +41,10 @@ Puedes elegir entre estos objetivos:
 * **Orden creada**, para campañas de ecommerce en las que quieres medir compras.
 * **Cita reservada** o **Cita confirmada**, para campañas de agendamiento.
 * **Eventos personalizados** que tenga configurados tu organización.
+* **Se comunicó**, cuando basta con que la persona te escriba.
 * **Sin objetivo**, cuando lo que buscas es simplemente que la persona te responda.
 
-<figure><img src="../.gitbook/assets/image (92).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nv-camp-objetivo.webp" alt="Creación de una campaña con el selector de objetivo abierto"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Elige el objetivo pensando en qué te gustaría poder afirmar al final de la campaña. Si tu objetivo es una orden creada, el panel de resultados te mostrará cuántas personas compraron y por qué monto; si es «Sin objetivo», te mostrará cuántas respondieron.
@@ -51,15 +52,15 @@ Elige el objetivo pensando en qué te gustaría poder afirmar al final de la cam
 
 ### Los pasos de contacto
 
-Debajo eliges **Nuevo flujo** —o uno que hayas guardado antes— y vas agregando pasos. Los pasos se ejecutan en orden, de arriba hacia abajo, y tienes tres tipos disponibles:
+Debajo, en **Pasos**, vas agregando los intentos de contacto. Los pasos se ejecutan en orden, de arriba hacia abajo, y tienes tres tipos disponibles:
 
-* **Plantilla mensajería**, para enviar una plantilla por WhatsApp u otro canal de mensajería.
+* **Mensajería**, para enviar una plantilla por WhatsApp u otro canal de mensajería.
 * **Correo**, para enviar una plantilla de email.
 * **Llamada IA**, para que un asistente de voz llame al contacto.
 
 Al seleccionar un paso, se configura en el panel de la derecha. En los pasos de mensajería y de llamada defines el **canal** por el que sale el contacto y la **etapa al responder**, es decir, el embudo y la columna donde caerá el ticket si la persona contesta por ahí. Después eliges la plantilla —o el perfil de llamada, en el caso de la llamada IA— y nombras las variables que la plantilla necesita.
 
-<figure><img src="../.gitbook/assets/image (93).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nv-camp-pasos.webp" alt="Flujo de una campaña con un paso de mensajería, un día de espera y un paso de correo"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 Cuando tu flujo tiene varios pasos por distintos canales, lo más simple es apuntar todos a la misma etapa: así, responda por donde responda, el cliente entra al mismo lugar de tu embudo.
@@ -69,9 +70,7 @@ Entre un paso y el siguiente defines cuánto esperar antes de volver a intentarl
 
 Los pasos de correo y de llamada IA están disponibles según los canales que tengas habilitados en tu cuenta.
 
-### Guarda el flujo y confirma
-
-Antes de continuar, ponle un **nombre al flujo**. Los flujos quedan guardados como workflows, así que un flujo que te funcionó lo puedes reutilizar en la próxima campaña sin volver a armarlo paso a paso.
+### Confirma el flujo
 
 Al pasar a la audiencia, Vambe te confirma tres cosas: el flujo queda fijo y para cambiarlo tendrás que crear otra campaña, la audiencia se validará contra esos pasos, y todavía no se envía nada.
 
@@ -127,7 +126,9 @@ Antes de confirmar, Vambe te muestra un resumen del costo estimado del envío de
 
 En el listado de campañas ves de un vistazo el estado de cada una: los pasos que la componen, cómo se construyó la audiencia, el proceso del envío —cuántos quedan pendientes, encolados, en curso y finalizados—, cuándo ocurrirá el próximo envío y el costo aproximado acumulado, que se actualiza todas las noches.
 
-Al entrar a una campaña enviada encuentras tres pestañas.
+<figure><img src="../.gitbook/assets/nv-camp-lista.webp" alt="Listado de campañas con sus pasos, audiencia, proceso de envío, conversión y costo"><figcaption></figcaption></figure>
+
+Haz clic en **Analíticas** para entrar a una campaña. Encontrarás cuatro pestañas.
 
 ### Resumen
 
@@ -135,13 +136,11 @@ Muestra el desempeño general contra el objetivo que definiste, dentro de una **
 
 Ahí encuentras cuántas personas convirtieron y cuánto demoraron en hacerlo, cuántas respondieron, y el alcance del envío separado entre alcanzados, parciales —a quienes se pudo contactar por algunos medios pero no por otros— y no alcanzados.
 
-<figure><img src="../.gitbook/assets/image (95).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nv-camp-resumen.webp" alt="Resumen de una campaña con respuestas, alcance y resultado de cada paso"><figcaption></figcaption></figure>
 
 Más abajo, el bloque **Qué pasó entre un envío y el siguiente** es el que te dice si cada paso vale la pena: te muestra qué porcentaje respondió después del primer paso, cuánto sumó el segundo sobre lo que quedaba, y así sucesivamente.
 
-<figure><img src="../.gitbook/assets/image (96).png" alt=""><figcaption></figcaption></figure>
-
-### Progreso por paso
+### Métricas de envío
 
 Entrega el detalle de cada nodo del flujo: la vista previa del mensaje, el canal por el que salió y la distribución por estado: enviado, omitido, falló, en curso y pendiente.
 
@@ -150,6 +149,10 @@ Es normal que el primer paso tenga muchos más envíos que el segundo, y aquí e
 ### Destinatarios
 
 El listado persona por persona, con su estado, el grupo en que salió, la fecha de envío y el resultado. Puedes buscar por nombre, teléfono o email, filtrar, descargar la tabla y abrir la conversación de cualquier destinatario para ver caso a caso qué ocurrió.
+
+### Grupos
+
+Si enviaste en grupos, compara la conversión, el alcance y las respuestas de cada uno.
 
 ***
 

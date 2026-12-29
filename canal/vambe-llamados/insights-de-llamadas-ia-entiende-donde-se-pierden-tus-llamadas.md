@@ -12,7 +12,7 @@ Saber cuántas llamadas se contestan y cuántas convierten no alcanza para mejor
 **Para entrar:** en el menú de la izquierda, ve a **Llamadas**, luego a **Métricas** y abre la pestaña **IA**. Está disponible en las cuentas con llamadas IA.
 {% endhint %}
 
-<figure><img src="../.gitbook/assets/in-01-general.webp" alt="Vista general de los insights de llamadas IA con el embudo por etapa"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nv-insights.webp" alt="Vista general de los insights de llamadas IA con el embudo por etapa"><figcaption></figcaption></figure>
 
 ***
 
@@ -36,11 +36,11 @@ Haz clic en cualquier barra para abrir el listado de esas llamadas y entrar a ca
 
 ***
 
-## Tu mayor caída y sus causas
+## Dónde se pierden más llamadas y por qué
 
-La tarjeta **Tu mayor caída** señala la etapa donde más llamadas se pierden y explica por qué. Por ejemplo, puede mostrarte que muchas personas cortan antes de oír el motivo porque no eran la persona buscada, porque no era un buen momento o porque no querían hablar con una IA.
+La tarjeta **Dónde se pierden más llamadas** señala la etapa donde más llamadas se pierden y explica por qué. Por ejemplo, puede mostrarte que muchas personas cortan antes de oír el motivo porque no eran la persona buscada, porque no era un buen momento o porque no querían hablar con una IA.
 
-<figure><img src="../.gitbook/assets/in-03-caida.webp" alt="Tarjeta Tu mayor caída con las causas y los botones Escuchar ejemplos y Mejorar con PandAI"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nv-insights-caida.webp" alt="Tarjeta Dónde se pierden más llamadas, con las causas y los botones Escuchar ejemplos y Mejorar con PandAI"><figcaption></figcaption></figure>
 
 Usa **Escuchar ejemplos** para abrir las llamadas detrás de ese número. Oír un par suele bastar para entender qué está fallando.
 
@@ -50,7 +50,7 @@ Usa **Escuchar ejemplos** para abrir las llamadas detrás de ese número. Oír u
 
 Al hacer clic en **Mejorar con PandAI**, PandAI analiza las causas y propone el cambio que más llamadas recuperaría. Te muestra qué dice hoy el perfil, qué propone en su lugar y cuántas llamadas cubre ese ajuste. Tú decides si aplicarlo, ver más detalle o revisar otra causa.
 
-<figure><img src="../.gitbook/assets/in-04-pandai.webp" alt="PandAI propone decir el motivo en la primera frase y muestra cuántas llamadas cubre el cambio"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nv-insights-pandai.webp" alt="PandAI propone decir el motivo en la primera frase y muestra cuántas llamadas cubre el cambio" width="360"><figcaption></figcaption></figure>
 
 ***
 
