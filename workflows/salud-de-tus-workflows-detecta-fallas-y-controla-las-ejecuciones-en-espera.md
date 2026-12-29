@@ -12,7 +12,7 @@ Un workflow puede trabajar sobre cientos de contactos sin que nadie lo mire, por
 **Para entrar:** en el menú de la izquierda, ve a **Construir → Workflows** y luego a **Flows**. El estado de salud aparece en la tarjeta de cada workflow.
 {% endhint %}
 
-<figure><img src=".gitbook/assets/wf-01-tarjeta.webp" alt="Tarjeta de un workflow con su estado de salud y sus ejecuciones"><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/nv-wf-salud.webp" alt="Tarjeta de un workflow con su estado de salud y sus ejecuciones" width="460"><figcaption></figcaption></figure>
 
 ***
 
@@ -29,15 +29,15 @@ El estado se calcula con las ejecuciones de los últimos 7 días:
 | **Bajo volumen**       | Menos de 20 ejecuciones.                                                           |
 | **Sin actividad**      | Ninguna ejecución.                                                                 |
 
-Usa el filtro por estado para encontrar rápido los que necesitas revisar.
+Haz clic en **Filtrar** y usa la opción **Salud** para encontrar rápido los que necesitas revisar.
+
+<figure><img src=".gitbook/assets/nv-wf-filtro.webp" alt="Filtro Salud con los estados Roto, Con problemas, Dejó de ejecutarse, Bajo volumen, Sin actividad y Sano" width="360"><figcaption></figcaption></figure>
 
 ***
 
 ## Flujos que requieren atención
 
 Esta sección reúne los workflows rotos, con problemas o que dejaron de ejecutarse. Para cada uno muestra los errores principales, cuántas ejecuciones afectó cada uno y una acción recomendada, como vincular el contacto al CRM antes de un paso o revisar la configuración de una función.
-
-<figure><img src=".gitbook/assets/wf-02-atencion.webp" alt="Panel Flujos que requieren atención con los errores y las acciones recomendadas"><figcaption></figcaption></figure>
 
 Haz clic en **Revisar** para ir directo al workflow. Prioriza los que están rotos y, dentro de ellos, los que acumulan más ejecuciones con error.
 
