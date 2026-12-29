@@ -39,11 +39,12 @@ https://academy.vambe.ai/asistentes-de-agendamiento/google-calendar-y-outlook-ca
 
 #### El poder de los calendarios con Vambe
 
-Al conectar Google u Outlook Calendar con Vambe, se habilitan tres funciones clave:
+Al conectar Google u Outlook Calendar con Vambe y agregar el [bloque de Calendario](google-calendar-y-outlook-calendar/bloque-de-calendario-agenda-reuniones-con-google-calendar-y-outlook.md) a tu asistente, puede:
 
 * **Obtener disponibilidad**: detectar espacios libres reales en los calendarios
 * **Crear evento**: agendar reuniones automáticamente
 * **Cancelar evento**: eliminar citas cuando el cliente lo solicita
+* **Reagendar evento**: mover la misma reunión, con su enlace e invitados
 
 Esta integración permite coordinar agendas de **múltiples miembros del equipo**, evitando cruces de horarios y errores manuales.
 
@@ -73,9 +74,9 @@ Si un Ejecutivo no tiene disponibilidad pero otro sí, la IA gestiona correctame
 
 Puedes definir cómo se asignan las reuniones:
 
-* Asignación aleatoria entre Ejecutivos disponibles
-* Criterio personalizado con IA, según reglas del negocio (por sucursal, tipo de cliente, etc.)
-* Asignación por Ejecutivo específico, usando etiquetas o historial del cliente
+* **Cualquiera que esté libre:** se reparte entre los Ejecutivos con el horario disponible
+* **Depende del tema:** describes qué atiende cada Ejecutivo y la IA elige según la conversación
+* **El ejecutivo del contacto:** se agenda con el Ejecutivo responsable del contacto
 
 Además, Vambe genera automáticamente la descripción del evento basada en la conversación y mensajes de confirmación enviados por WhatsApp.
 {% endstep %}
@@ -159,4 +160,4 @@ Flujos y mensajes para clientes que ya tienen una cita (confirmaciones, recordat
 
 Comienza por la Parte 1, donde aprenderás cómo obtener las credenciales necesarias según el tipo de agendamiento que utilizarás.
 
-<table data-view="cards"><thead><tr><th></th><th data-hidden data-card-cover data-type="image">Cover image</th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>Parte 1: Obtener credenciales</td><td><a href="https://1514718626-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FhQjV55x4bDSryBoT4FYC%2Fuploads%2Fe9O74LyPJRhaab7U7W0V%2Fcredenciales.png?alt=media&#x26;token=f24d8264-d944-4802-94bc-dc559bf35c9d">https://1514718626-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FhQjV55x4bDSryBoT4FYC%2Fuploads%2Fe9O74LyPJRhaab7U7W0V%2Fcredenciales.png?alt=media&#x26;token=f24d8264-d944-4802-94bc-dc559bf35c9d</a></td><td></td></tr></tbody></table>
+<table data-view="cards"><thead><tr><th></th><th data-hidden data-card-cover data-type="image">Cover image</th><th data-hidden data-card-target data-type="content-ref"></th></tr></thead><tbody><tr><td>Parte 1: Obtener credenciales</td><td><a href=".gitbook/assets/credenciales.png">credenciales.png</a></td><td></td></tr></tbody></table>

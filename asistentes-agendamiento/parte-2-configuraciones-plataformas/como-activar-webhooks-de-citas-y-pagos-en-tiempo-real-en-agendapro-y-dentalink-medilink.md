@@ -2,7 +2,7 @@
 
 En este artículo aprenderás a activar los webhooks que le permiten a Vambe recibir las citas y los pagos de AgendaPro, Dentalink o Medilink en tiempo real, apenas se crean o cambian de estado.
 
-Al activarlos, cada vez que se cree, confirme, reagende o cancele una cita, o se registre un pago asociado, Vambe recibe el evento de inmediato. Esto mantiene siempre actualizada la información de tus citas y pagos, y permite que tus workflows en Vambe se activen en el momento exacto en que ocurre el cambio.
+Al activarlos, cada vez que se cree, confirme, reagende o cancele una cita, o se registre un pago asociado, Vambe recibe el evento de inmediato. Esto mantiene siempre actualizada la información de tus citas y pagos, incluida la [vista de Citas](../parte-4-confirmaciones-y-recordatorios/vista-de-citas-la-agenda-completa-de-tu-clinica-en-vambe.md), y permite que tus workflows en Vambe se activen en el momento exacto en que ocurre el cambio.
 
 {% hint style="info" %}
 Esta configuración es distinta de las credenciales de la integración y de los webhooks de confirmaciones y recordatorios por WhatsApp. Aquí le indicas a AgendaPro, Dentalink o Medilink hacia dónde deben avisar cuando cambia una cita o un pago.
@@ -21,15 +21,17 @@ Este primer paso es igual sin importar la plataforma que utilices.
 
 {% stepper %}
 {% step %}
-#### Ubicar la URL en Ajustes
+#### Ubicar la URL en Vambe
 
 1. Ingresa a Vambe.
-2. En el menú inferior izquierdo, haz clic en **Ajustes**.
+2. En la parte inferior del menú izquierdo, haz clic en **Conexiones**.
 3. Entra a **Integraciones** y selecciona la tarjeta de **AgendaPro**, **Dentalink** o **Medilink**, según corresponda.
 4. Desplázate hasta la sección **Webhooks**.
 5. Copia la URL que corresponde a la cuenta o token que quieres activar.
 
-![](https://1514718626-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FhQjV55x4bDSryBoT4FYC%2Fuploads%2FLo2COIpl0NibRX1Aitul%2Fvambe-webhooks-section.png?alt=media)
+También puedes hacerlo desde **Citas**: si falta activar el webhook, Vambe te avisa ahí mismo y te muestra la URL de cada cuenta junto con los pasos para tu software.
+
+<figure><img src="../.gitbook/assets/ci-04-webhook.webp" alt="Ventana Activa el webhook con la URL de la cuenta para copiar y los pasos a seguir"><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
 Si tienes más de una cuenta o token conectado, cada uno tiene su propia URL. Repite esta configuración una vez por cada uno.
@@ -52,7 +54,7 @@ Con la URL copiada, sigue la guía según la plataforma que utilices.
 * Inicia sesión en tu cuenta de **AgendaPro**.
 * En la esquina superior derecha, haz clic en el ícono de ajustes y selecciona **Configuraciones**.
 
-![](https://1514718626-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FhQjV55x4bDSryBoT4FYC%2Fuploads%2Fn5OKhXUy8Wo5YTopLODw%2Fagendapro-configuraciones-menu.png?alt=media)
+![](../.gitbook/assets/agendapro-configuraciones-menu.png)
 {% endstep %}
 
 {% step %}
@@ -60,7 +62,7 @@ Con la URL copiada, sigue la guía según la plataforma que utilices.
 
 * En el menú lateral izquierdo, dentro de **Opciones avanzadas**, haz clic en **Integraciones**.
 
-![](https://1514718626-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FhQjV55x4bDSryBoT4FYC%2Fuploads%2FfALbMWeVETt0i13C9C1p%2Fagendapro-integraciones-sidebar.png?alt=media)
+![](../.gitbook/assets/agendapro-integraciones-sidebar.png)
 {% endstep %}
 
 {% step %}
@@ -77,7 +79,7 @@ El modal que se abre depende de la versión de tu cuenta de AgendaPro. Sigue las
 * Verifica que el interruptor **Activo** esté encendido.
 * Haz clic en **Guardar**.
 
-![](https://1514718626-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FhQjV55x4bDSryBoT4FYC%2Fuploads%2FNZl3BooLvfWv51OI3DH4%2Fagendapro-webhook-modal.png?alt=media)
+![](../.gitbook/assets/agendapro-webhook-modal.png)
 
 **AgendaPro V3**
 
@@ -104,7 +106,7 @@ En AgendaPro V3 es importante marcar ambos eventos: **booking.created** y **book
 * En la parte superior derecha, haz clic en **Administrador**.
 * Selecciona la opción **Configuración Webhook**.
 
-![](https://1514718626-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FhQjV55x4bDSryBoT4FYC%2Fuploads%2F4WCEdeTdZ0OWRRrMlq3i%2Fdentalink-administrador-menu.png?alt=media)
+![](../.gitbook/assets/dentalink-administrador-menu.png)
 {% endstep %}
 
 {% step %}
@@ -112,7 +114,7 @@ En AgendaPro V3 es importante marcar ambos eventos: **booking.created** y **book
 
 * Haz clic en el botón verde **+ Agregar proveedor**.
 
-![](https://1514718626-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FhQjV55x4bDSryBoT4FYC%2Fuploads%2FDH4kVNLbwzcJfmSWlWFN%2Fdentalink-agregar-proveedor.png?alt=media)
+![](../.gitbook/assets/dentalink-agregar-proveedor.png)
 {% endstep %}
 
 {% step %}
@@ -122,7 +124,7 @@ En AgendaPro V3 es importante marcar ambos eventos: **booking.created** y **book
 * En **Ingrese la URL del callback**, pega la URL que copiaste desde Vambe.
 * Haz clic en **Guardar**.
 
-![](https://1514718626-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FhQjV55x4bDSryBoT4FYC%2Fuploads%2FVrFJ5DrKxDqsDGZ5axFl%2Fdentalink-crear-proveedor-modal.png?alt=media)
+![](../.gitbook/assets/dentalink-crear-proveedor-modal.png)
 {% endstep %}
 
 {% step %}

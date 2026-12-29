@@ -17,20 +17,16 @@ Esta integración requiere dos pasos: primero, un **administrador de la organiza
 
 Este paso lo realiza **una sola vez** el administrador de Microsoft 365 de la empresa.
 
-1. En Vambe, ve al menú lateral izquierdo y haz clic en **Ajustes**.
-2.  Ingresa a **Integraciones** y busca la tarjeta **Outlook Calendar** dentro de la sección **Citas**.\
+1. En Vambe, ve al menú lateral izquierdo y haz clic en **Conexiones**.
+2.  Ingresa a **Integraciones**, haz clic en **+ Conectar nuevo** y, en la categoría **Agendamiento**, elige **Outlook Calendar**.\
     <br>
 
-    <figure><img src="../.gitbook/assets/image (15).png" alt=""><figcaption></figcaption></figure>
-
-
+    <figure><img src="../.gitbook/assets/nd-conectar-agendamiento.webp" alt="Ventana Conectar integración con la categoría Agendamiento"><figcaption></figcaption></figure>
 3. Al abrir la integración, verás la sección **Cuenta de Organización** con el texto: _"Conéctate usando la cuenta Microsoft 365 de tu empresa. Esto utiliza el tenant de tu organización para la autenticación."_
 4.  Haz clic en **Conectar Cuenta de Organización**.\
     <br>
 
-    <figure><img src="../.gitbook/assets/image (16).png" alt=""><figcaption></figcaption></figure>
-
-
+    <figure><img src="../.gitbook/assets/nd-outlook-organizacion.webp" alt="Panel de Outlook Calendar con el botón Conectar Cuenta de Organización"><figcaption></figcaption></figure>
 5. Se abrirá una ventana de Microsoft. Inicia sesión con la **cuenta de administrador** de tu organización y acepta los permisos solicitados.
 
 {% hint style="danger" %}
@@ -45,11 +41,11 @@ Una vez completado este paso, la organización quedará autorizada y podrás agr
 
 Con la organización ya autorizada, cada vendedor debe agregar su propia cuenta. Este proceso lo realiza cada persona con su propio correo corporativo.
 
-1. En Vambe, ve a **Ajustes → Integraciones → Outlook Calendar**.
+1. En Vambe, ve a **Conexiones → Integraciones → Outlook Calendar** y haz clic en **+ Conectar**.
 2.  Haz clic en **+ Agregar Cuenta**.\
     <br>
 
-    <figure><img src="../.gitbook/assets/image (17).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../.gitbook/assets/nd-outlook-agregar.webp" alt="Panel de Outlook Calendar con el botón Agregar Cuenta"><figcaption></figcaption></figure>
 3. Se abrirá una ventana de Microsoft. Inicia sesión con **tu cuenta corporativa** y autoriza el acceso.
 4. Al completar el proceso, tu calendario quedará vinculado y aparecerá listado en la integración.
 
@@ -63,8 +59,8 @@ Con la organización ya autorizada, cada vendedor debe agregar su propia cuenta.
 
 * El asistente de IA consulta en tiempo real tu calendario de Outlook para conocer tu disponibilidad.
 * Solo propone horarios en los que estás libre, respetando los **horarios de trabajo** que tengas configurados en tu calendario de Microsoft.
-* Si quieres restringir los horarios disponibles (por ejemplo, solo de lunes a miércoles después de las 15:00), puedes indicárselo al asistente a través de sus instrucciones.
-* Si hay varios vendedores conectados, el asistente puede revisar cada calendario de forma independiente y asignar la reunión según criterios configurables (por disponibilidad, por turno rotativo, por especialidad, etc.).
+* En el [bloque de Calendario](bloque-de-calendario-agenda-reuniones-con-google-calendar-y-outlook.md) de tu asistente defines los tipos de reunión, el horario en que se puede agendar y quién atiende.
+* Si hay varios vendedores conectados, el asistente revisa cada calendario y asigna la reunión a cualquiera que esté libre, según el tema o al ejecutivo del contacto.
 
 ***
 
@@ -76,4 +72,4 @@ Con la organización ya autorizada, cada vendedor debe agregar su propia cuenta.
 
 **¿Qué pasa si el administrador cambia o se va de la empresa?** La habilitación de administrador queda registrada a nivel de organización en Microsoft. No es necesario repetirla si cambia el administrador, salvo que se revoquen los permisos manualmente desde el portal de Microsoft.
 
-**¿Puedo ver qué vendedores ya conectaron su calendario?** Sí. Desde la vista interna de Vambe es posible ver los tokens generados y a qué usuario corresponde cada uno.
+**¿Puedo ver qué vendedores ya conectaron su calendario?** Sí. En **Conexiones → Integraciones → Outlook Calendar** aparece el listado de cuentas conectadas.

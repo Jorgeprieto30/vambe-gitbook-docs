@@ -6,9 +6,13 @@ Monitorea en tiempo real el impacto de tus confirmaciones y recordatorios autom�
 
 ### ¿Dónde encontrarlo?
 
-Ve al menú lateral izquierdo → **Agenda** → **Seguimiento**.
+Ve al menú lateral izquierdo → **Citas** → **Seguimiento**.
 
-<figure><img src="../.gitbook/assets/image (9).png" alt="" width="345"><figcaption></figcaption></figure>
+{% hint style="info" %}
+Esta sección muestra el detalle de los **mensajes** enviados. Para ver las métricas de las **citas** (asistencia, inasistencia, reagendamiento y rendimiento por profesional), revisa el [Resumen de Citas](resumen-de-citas-mide-el-resultado-de-tu-agenda.md).
+{% endhint %}
+
+<figure><img src="../.gitbook/assets/nd-citas-seguimiento.webp" alt="Menú Citas con la opción Seguimiento" width="345"><figcaption></figcaption></figure>
 
 ***
 

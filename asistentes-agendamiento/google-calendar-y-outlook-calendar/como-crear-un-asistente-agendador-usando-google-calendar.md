@@ -1,197 +1,127 @@
+---
+description: >-
+  Arma un asistente que ofrece horarios, crea la reunión en tu calendario y
+  mueve al cliente a la etapa Agendados.
+---
+
 # Cómo crear un asistente agendador usando Google Calendar y Outlook calendar
 
-## Cómo crear un asistente agendador usando Google Calendar y Outlook calendar
+En este artículo aprenderás a configurar un **asistente agendador con tu propio calendario**, ideal cuando quieres que las reuniones queden directamente en Google Calendar u Outlook, sin depender de un software de agendamiento.
 
-En este artículo aprenderás a configurar un **asistente agendador utilizando Google Calendar**, ideal para los casos en que deseas **agendar directamente una cita en Google Calendar**, sin depender de una plataforma externa de agendamiento.
-
-{% hint style="info" %}
-Si usas **Outlook calendar** debes seguir las mismas instrucciones pero seleccionando **Outlook calendar**
-{% endhint %}
-
-Este flujo es especialmente útil cuando:
-
-* Quieres agendar reuniones internas o externas directamente en Google Calendar.
-* Buscas un flujo más simple y directo de agendamiento.
-
-***
-
-### Consideraciones importantes antes de comenzar
-
-Antes de continuar, asegúrate de cumplir con lo siguiente:
-
-* ✅ Tener **Google Calendar conectado** correctamente en Vambe.
-
-> Si aún no lo has hecho, revisa el artículo: **Cómo conectar Google Calendar en Vambe**.
-
-* ✅ Haber creado previamente:
-  * Las [**etapas del embudo**](https://academy.vambe.ai/asistentes-agendamiento/parte-3-crear-plataforma-agendamiento/paso-0-crear-las-etapas).
-  * El [**asistente inicial**](https://academy.vambe.ai/asistentes-agendamiento/parte-3-crear-plataforma-agendamiento/paso-1-como-crear-tu-primer-asistente-de-agendamiento) (Información y dudas generales).
-  * El [**asistente de agendamiento base**](https://academy.vambe.ai/asistentes-agendamiento/parte-3-crear-plataforma-agendamiento/paso-2-asistente-agendador) (Paso 2).
-  * El **asistente de Agendados** (Paso 3).
+La configuración se reparte en dos bloques: el [bloque de Calendario](bloque-de-calendario-agenda-reuniones-con-google-calendar-y-outlook.md) define quién atiende, cuánto dura la reunión y en qué horario; y el bloque **Pasos a seguir** le dice al asistente en qué momento de la conversación usar esa información.
 
 {% hint style="info" %}
-La única diferencia entre este asistente y un asistente agendador tradicional (AgendaPro, Reservo, Dentalink, etc.) es que **NO se utiliza el bloque de aplicaciones de reserva**.\
-Todo lo demás (estructura general, bloques compartidos, etapas) se mantiene igual.
+Los pasos son los mismos para **Google Calendar** y **Outlook**: solo cambia el calendario que eliges dentro del bloque.
 {% endhint %}
 
-Para revisar la configuración completa del asistente agendador estándar: 👉 [**Paso 2: Cómo crear el asistente agendador**](https://academy.vambe.ai/asistentes-agendamiento/parte-3-crear-plataforma-agendamiento/paso-2-asistente-agendador)
+***
+
+### Antes de comenzar
+
+* **Tu calendario conectado en Vambe.** Si aún no lo haces, sigue la guía de [Google Calendar](como-iniciar-sesion-y-vincular-google-calendar-en-vambe.md) o la de [Outlook](conectar-tu-calendario-de-outlook-a-vambe.md).
+* **La base de tu flujo de agendamiento:**
+  * Las [etapas del embudo](../parte-3-crear-plataforma-agendamiento/paso-0-crear-las-etapas.md).
+  * El [asistente inicial](../parte-3-crear-plataforma-agendamiento/paso-1-como-crear-tu-primer-asistente-de-agendamiento.md), que resuelve las dudas generales.
+  * El [asistente agendador](../parte-3-crear-plataforma-agendamiento/paso-2-asistente-agendador.md), donde harás los cambios de esta guía.
+  * El [asistente de Agendados](../parte-3-crear-plataforma-agendamiento/paso-3-crear-el-asistente-agendados.md).
+
+{% hint style="info" %}
+La diferencia con un agendador conectado a AgendaPro, Reservo o Dentalink es que aquí usas el bloque **Calendario** en lugar de **Aplicaciones de reserva**. El resto de la estructura se mantiene igual.
+{% endhint %}
 
 ***
 
-### Qué veremos en este artículo
+### Configura tu asistente
 
-En este artículo **solo nos enfocaremos en el bloque “Pasos a seguir”** del asistente agendador usando Google Calendar, ya que es la única parte que cambia.
-
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/eOxOMuXvSgF6ucXwemvg/image\(7\).png)
-
-***
+En el menú de la izquierda, ve a **Construir → Asistentes** y haz clic en **Editar** en tu asistente agendador.
 
 {% stepper %}
 {% step %}
-#### Buscar disponibilidad en Google Calendar
+#### Agrega el bloque Calendario
 
-El primer paso del asistente será buscar disponibilidad y mostrar opciones al cliente.
+En la columna **Bloques de tu asistente**, haz clic en **+ Agregar otro bloque** y elige **Calendario**, dentro de los bloques de información.
 
-Instrucción sugerida:
-
-> Buscar disponibilidad y entregar al cliente 5 fechas disponibles para que pueda escoger.
-
-Configuración de la función
-
-1. Haz clic en **Agregar función**.
-
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/dTCGt1BGeFjrC0eLXQ4U/image\(9\).png)
-
-2. Baja hasta la sección **Google Calendar**.
-
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/vdRUppRuP7hpGWhPdvgE/image\(10\).png)
-
-3. Crea una nueva función de tipo **Disponibilidad**.
-
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/CGBQelbAUMUAyMivyvP5/image\(11\).png)
-
-4. Configura:
-   * **Cuenta de Google** (correo conectado).
-   * **Calendario** que se usará para buscar disponibilidad.
-   * Selecciona el tipo de asignación: Aleatoria, Según criterio de IA, Según agente.
-   * (Opcional) **Asignación por agente**.
-
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/Qz0auqVxFzJ58QEvRtan/image\(12\).png)
-
-5. Define la duración de la cita:
-   * Duración fija (recomendado), o
-   * Dejar que la IA decida _(no recomendado si no está bien definido)_.
-
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/BLwMpwiuUy8qjq8Ib4Qv/image\(13\).png)
-
-⚠️ Esta configuración deberá repetirse exactamente igual más adelante al crear el evento.
-
-Una vez creada la función se verá de la siguiente forma:
-
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/Xgy75NLsHygBgtZBEzK8/image\(15\).png)
+<figure><img src="../.gitbook/assets/nd-gc-bloque-menu.webp" alt="Lista de bloques del asistente con la opción Calendario" width="300"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
-#### Solicitar datos al cliente
+#### Crea tu tipo de reunión
 
-Una vez que el cliente selecciona una fecha, el asistente debe pedir los datos necesarios para crear el evento.
+Elige **Google Calendar** u **Outlook** y completa los datos de la reunión: el título, la duración, si es online o presencial y quién atiende. En **Cuándo** explicas en qué momento debe ofrecerla el asistente.
 
-Recomendación mínima de datos:
+<figure><img src="../.gitbook/assets/nd-gc-bloque.webp" alt="Bloque Calendario con un tipo de reunión llamado Asesoría inicial, de 30 minutos y online"><figcaption></figcaption></figure>
 
-* Correo electrónico ( **obligatorio**).
-* Nombre del cliente.
-* Teléfono de contacto.
-* Dirección (si aplica).
+Al guardar, Vambe crea las funciones que tu asistente necesita para ver la disponibilidad, agendar, reagendar y cancelar. Todas comparten los mismos calendarios y la misma duración, así que los horarios que ofrece el asistente coinciden con los que puede agendar.
 
-📌 El correo es indispensable para poder crear correctamente el evento en Google Calendar.
-
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/RFSkM2lwhKFWEtGYNeaU/image\(16\).png)
+Para conocer cada opción, como el reparto entre varias personas, el horario de atención o los recordatorios, revisa la guía del [bloque de Calendario](bloque-de-calendario-agenda-reuniones-con-google-calendar-y-outlook.md).
 {% endstep %}
 
 {% step %}
-#### Crear el evento en Google Calendar
+#### Escribe los pasos de la conversación
 
-Cuando el cliente ya eligió fecha y entregó sus datos, se debe crear la cita.
+Abre el bloque **Pasos a seguir** y ordena la conversación en estos momentos:
 
-Instrucción sugerida:
+1. **Preguntar la preferencia:** qué días y horarios le acomodan al cliente.
+2. **Buscar disponibilidad:** ofrecerle algunas opciones, por ejemplo 5 horarios, para que elija.
+3. **Pedir los datos y agendar:** solicitar el nombre y el correo, y crear la reunión. Puedes sumar otros datos, como el teléfono o la dirección.
+4. **Mover al cliente de etapa:** pasarlo a **Agendados** cuando la reunión ya esté creada.
 
-> Crear la cita en Google Calendar con los datos entregados por el cliente.
+<figure><img src="../.gitbook/assets/nd-gc-pasos.webp" alt="Pasos a seguir de un asistente agendador con las funciones de disponibilidad, agendar y cambiar etapa"><figcaption></figcaption></figure>
 
-Configuración de la función “Crear evento”
-
-1. Haz clic en **Agregar función**.
-
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/dTCGt1BGeFjrC0eLXQ4U/image\(9\).png)
-
-2. Selecciona **Google Calendar**.
-
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/vdRUppRuP7hpGWhPdvgE/image\(10\).png)
-
-3. Crea una nueva función de tipo **Crear Evento**.
-
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/nMBEFeuDB9CrDtPA7kzX/image\(18\).png)
-
-4. Configura:
-   * Calendario donde se creará el evento.
-   * (Opcional) Agente asignado.
-
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/nrqS1MnWiWsRR1zY7YWd/image\(19\).png)
-
-5. Define:
-   * **Nombre del evento**.
-   * **Descripción del evento**.
-
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/bumQ7J6YjJ19wvh8g8Bn/image\(21\).png)
-
-6. Configuraciones adicionales:
-   * Activar creación automática de descripción.
-   * Activar enlace de **Google Meet** (si corresponde).
-   * Notificaciones al cliente: si se notifica, cuánto tiempo antes, mensaje de confirmación.
-
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/PCGb6jF3OLt29GCUP70G/image\(22\).png) ![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/lLShhmEpt01zRT4T874P/image\(23\).png)
-
-7. Define **cuándo se ejecuta la función**:
-   * Cuando el cliente selecciona fecha y ha entregado todos los datos requeridos.
-8. Define duración del evento:
-   * Debe ser **idéntica** a la configurada en la búsqueda de disponibilidad.
-
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/i8tTvVBtU6XKldlACxCn/image\(24\).png)
-
-⚠️ Muy importante: Las configuraciones de **disponibilidad y creación del evento deben ser exactamente iguales** (criterio, calendario, duración, asignación).
-
-Una vez creada la función se verá de la siguiente forma:
-
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/3DtpExTb3XMTBnsU7TLz/image\(25\).png)
+{% hint style="warning" %}
+El correo del cliente es indispensable: con él se envía la invitación de la reunión.
+{% endhint %}
 {% endstep %}
 
 {% step %}
-#### Enviar al cliente a la etapa Agendados
+#### Asocia las funciones a cada paso
 
-Una vez creada la cita exitosamente, debes ejecutar la función **Cambiar de etapa a Agendados**. Recuerda colocar la función ‘Cambio de etapa’.
+En el paso donde corresponda, haz clic en **+ Agregar función** y baja hasta **Google Calendar**, en la sección **Agendamiento**. Ahí encontrarás las funciones que creó tu bloque: llevan el nombre de la reunión, terminan en **Calendario** y muestran un ícono verde de calendario.
 
-Esto permite que el cliente:
+<figure><img src="../.gitbook/assets/nd-gc-funciones.webp" alt="Panel Funciones con las funciones Disponibilidad y Agendar creadas por el bloque Calendario" width="460"><figcaption></figcaption></figure>
 
-* Reciba recordatorios.
-* Pueda reagendar o cancelar.
-* Consulte información de su cita desde el asistente correspondiente.
+* En el paso 2, agrega la función de **Disponibilidad**.
+* En el paso 3, agrega la función **Agendar**.
+* En el paso 4, agrega una función de **Cambio de Etapa** hacia **Agendados**.
 
-![](https://content.gitbook.com/content/hQjV55x4bDSryBoT4FYC/blobs/0D2Sv8eWs7wOJSusvOna/image\(27\).png)
+El último paso es el que activa lo que ocurre después: en la etapa Agendados, el cliente puede consultar su cita, reagendarla o cancelarla con el asistente correspondiente.
+{% endstep %}
+
+{% step %}
+#### Guarda y prueba
+
+Haz clic en **Guardar** y conversa con tu asistente en **Construir → Probar** antes de usarlo con tus clientes. Confirma que los horarios que ofrece están realmente libres y que la reunión aparece en el calendario correcto.
 {% endstep %}
 {% endstepper %}
 
 ***
 
-### Resumen final
+### Si tu asistente usa funciones sueltas
 
-* Este asistente **agenda directamente en Google Calendar**.
-* No utiliza el bloque de aplicaciones de reserva.
-* El foco está en:
-  * Buscar disponibilidad.
-  * Crear evento.
-  * Enviar al cliente a la etapa Agendados.
-* El resto de la estructura del asistente se mantiene igual que en el asistente agendador estándar.
+Algunos asistentes trabajan con funciones de Google Calendar que no pertenecen a un bloque. Puedes seguir usándolas y ajustarlas desde el ícono de configuración (⚙️) que aparece junto a cada una. La columna izquierda te muestra qué hace la función: **Obtener disponibilidad**, **Crear evento**, **Cancelar evento**, **Reagendar evento** o **Buscar reunión**.
 
-Para continuar, revisa:
+**Calendarios.** En **Método de selección** defines cómo se elige a quién le toca: **Selección aleatoria de opciones disponibles**, **IA aplica criterio personalizado** o **Asignación según ejecutivo**. Más abajo agregas las cuentas y los calendarios que participan.
 
-* **Paso 1: Crear tu primer asistente de agendamiento**
-* **Paso 3: Crear el asistente de Agendados**
+<figure><img src="../.gitbook/assets/nd-gc-disponibilidad.webp" alt="Función Obtener disponibilidad con el método de selección y los calendarios que participan"><figcaption></figcaption></figure>
+
+**Duración y horario.** Define cuántos minutos dura la cita, el margen después de cada reunión y los días en que se puede agendar.
+
+<figure><img src="../.gitbook/assets/nd-gc-duracion.webp" alt="Configuración de la duración del evento, el margen y el horario de atención"><figcaption></figcaption></figure>
+
+**Datos del evento.** En **Crear evento** completas el nombre, la ubicación y la descripción, que la IA puede redactar por ti. También puedes sumar invitados fijos y el enlace de Google Meet.
+
+<figure><img src="../.gitbook/assets/nd-gc-evento.webp" alt="Función Crear evento con el nombre, la ubicación, la descripción y los invitados fijos"><figcaption></figcaption></figure>
+
+**Mensajes y momento de ejecución.** Elige el canal, activa los avisos y la confirmación, y explica cuándo debe ejecutarse la función, por ejemplo: «Cuando el cliente ya acordó un horario y entregó su correo».
+
+<figure><img src="../.gitbook/assets/nd-gc-mensajes.webp" alt="Mensajes al cliente, condición para ejecutar la función y duración del evento"><figcaption></figcaption></figure>
+
+{% hint style="warning" %}
+Con funciones sueltas, la disponibilidad y la creación del evento deben tener **exactamente la misma configuración**: calendarios, método de selección y duración. Si no coinciden, el asistente podría ofrecer horarios que luego no puede agendar. Al usar el bloque Calendario, esto se mantiene igual por ti.
+{% endhint %}
+
+***
+
+### En resumen
+
+El bloque **Calendario** se encarga de los horarios y las reuniones, y **Pasos a seguir** guía la conversación: preguntar la preferencia, ofrecer opciones, pedir los datos, agendar y mover al cliente a Agendados. Cuando tu agendador funcione como esperas, continúa con el [asistente de Agendados](../parte-3-crear-plataforma-agendamiento/paso-3-crear-el-asistente-agendados.md).
