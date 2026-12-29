@@ -21,120 +21,109 @@ Vambe permite integrarse nativamente con los CRMs más importantes del mercado p
 A continuación, te explicamos paso a paso cómo realizar la conexión y la configuración avanzada de sincronización.
 
 {% hint style="info" %}
-Si tienes dudas que puedo conectar con mi CRM, puedes revisarlo aquí
+Los nombres de algunos campos cambian según tu CRM. Las capturas de esta guía son de HubSpot.
 {% endhint %}
 
 ***
 
 #### 1. Conexión Inicial
 
-1. En el menú lateral izquierdo, ve a la sección **CRM**.
-2. Despliega el menú de **Ajustes** y selecciona **Integraciones**.
-3. Verás el listado de CRMs disponibles. Haz clic en Conectar en la tarjeta de tu CRM (ej: Pipedrive, HubSpot, etc.).
+1. En el menú lateral izquierdo, haz clic en **Conexiones**.
+2. Selecciona **Integraciones**.
+3. Haz clic en **+ Conectar nuevo**, abre la categoría **CRM**, elige el tuyo (por ejemplo, Pipedrive o HubSpot) y haz clic en **Conectar**.
 
 {% hint style="info" %}
 ¿Vas a conectar **Odoo CRM**? A diferencia de otros CRMs, Odoo requiere que generes una Llave de API manualmente antes de este paso. Revisa primero [cómo obtener las credenciales de Odoo CRM](como-obtener-las-credenciales-de-odoo-crm.md).
 {% endhint %}
 
 4. Sigue los pasos de autenticación de tu plataforma externa.
-5. Una vez conectado, volverás a Vambe. Si no ves la integración activa inmediatamente, **actualiza la página.**
-6. Haz clic en el icono de Lápiz (Editar) para entrar al panel de configuración.
+5. Una vez conectado, volverás a Vambe. Si no ves la integración activa de inmediato, **actualiza la página**.
+6. En **Integraciones**, haz clic en la tarjeta de tu CRM. En la cuenta conectada, abre el menú **⋮** y elige **Ver detalles** para entrar al panel de configuración.
 
-<figure><img src="https://310161448-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FRUgcMYDLALCYrWDqh6tC%2Fuploads%2FMa2WOFQGyb9aHllO5vDX%2Fimage.png?alt=media&#x26;token=0b5c9518-690d-47d0-9ba9-d7cf2a2e2efc" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-crm-cuentas.webp" alt="Cuentas conectadas de HubSpot con el menú de tres puntos y la opción Ver detalles"><figcaption></figcaption></figure>
 
-***
+<figure><img src="../.gitbook/assets/nd-conectar-crm.webp" alt="Ventana Conectar integración con la categoría CRM"><figcaption></figcaption></figure>
 
-#### 2. Sincronización General
+**Si tu CRM requiere reconexión**
 
-En la primera pestaña **Sincronizar**, encontrarás tres opciones clave que permiten a Vambe "leer" la estructura de tu CRM:
+Una integración puede desconectarse, por ejemplo, si cambian los permisos en tu CRM. Lo verás en **Integraciones**, donde la tarjeta indica cuántas cuentas **requieren reconexión**. Haz clic en la tarjeta para ver **Tus cuentas**: la que está desconectada aparece con un ícono rojo. Luego haz clic en **+ Conectar** y autoriza de nuevo con la misma cuenta de tu CRM. No necesitas crear una conexión distinta: al reconectar la misma, conservas su configuración.
 
-* **Sincronizar Campos**: Detecta automáticamente los campos personalizados de tu CRM para que puedas usarlos en Vambe.
-* **Sincronizar Agentes**: Importa los usuarios de tu CRM para asignar dueños a los contactos.
-* **Sincronizar Etiquetas**: Trae las etiquetas existentes en tu CRM.
-
-<figure><img src="https://310161448-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FRUgcMYDLALCYrWDqh6tC%2Fuploads%2FJKpqXHiNc3Mb8SQU7hkz%2Fimage.png?alt=media&#x26;token=1c7dabc5-1eb2-4b10-8358-f8dc386dbefd" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-crm-reconexion.webp" alt="Cuenta de Pipedrive desconectada y botón Conectar para volver a autorizarla"><figcaption></figcaption></figure>
 
 ***
 
-#### 3. Atributos de Contacto (Reglas de Envío)
+#### 2. Trae los datos de tu CRM
 
-Esta sección es crítica. Aquí defines los **requisitos mínimos** para que un contacto se envíe al CRM.
+La primera vez que abras los detalles de tu cuenta, haz clic en **Sincronizar tus datos**. Vambe lee la estructura de tu CRM y trae sus **campos de contacto**, **tipos de ticket**, **etiquetas** y **ejecutivos**, que son la base para todo lo que configurarás después.
 
-* **¿Cómo funciona?** Seleccionas un embudo y defines qué campos son obligatorios (ej: RUT, Email).
-* **La Regla:** Si el contacto **NO tiene este dato** (ni la IA ni el humano lo rellenaron), Vambe **NO enviará** el contacto al CRM para evitar ensuciar tu base de datos con leads vacíos.
+<figure><img src="../.gitbook/assets/nd-crm-sincronizar.webp" alt="Detalle de la cuenta de HubSpot con el botón Sincronizar tus datos"><figcaption></figcaption></figure>
 
-1. Activa el interruptor del embudo que deseas configurar.
-2. Haz clic en el botón **(+)** y selecciona el campo obligatorio (ej: Email).
-
-<figure><img src="https://310161448-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FRUgcMYDLALCYrWDqh6tC%2Fuploads%2FGbQcXq5SJDeAcx5zkt9M%2Fimage.png?alt=media&#x26;token=cc7a00ad-e981-481c-8e3e-ca97ce309057" alt="" width="563"><figcaption></figcaption></figure>
+El panel se organiza en secciones, a la izquierda: **Contacto**, **Ticket**, **Ejecutivo**, **Origen de clientes (UTM)** y **Ajustes**. Algunos CRMs, como Pipedrive, suman la sección **Etiqueta**. Recuerda hacer clic en **Guardar cambios** al terminar cada una.
 
 ***
 
-#### 4. Configuración de Contacto
+#### 3. Contacto: a quién se envía y cómo se reconoce
 
-Aquí definimos cómo busca, importa y actualiza Vambe la información.
+En **Contacto → Creación en el CRM** respondes dos preguntas.
 
-**A. Configuración de Búsqueda**
+<figure><img src="../.gitbook/assets/nd-crm-contacto.webp" alt="Sección Contacto con los embudos conectados, las condiciones para crear el contacto y los campos de búsqueda"><figcaption></figcaption></figure>
 
-Define el criterio único para evitar duplicados. Vambe buscará en tu CRM si el contacto ya existe usando estos campos (ej: Email o Teléfono). Si lo encuentra, lo actualiza; si no, lo crea.
+**1. ¿Qué embudos se conectan con tu CRM?**
 
-<figure><img src="https://310161448-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FRUgcMYDLALCYrWDqh6tC%2Fuploads%2FFzy2JSzvHOiqVTIeR4c7%2Fimage.png?alt=media&#x26;token=ce72b940-3a38-4208-b174-84639f54d91c" alt="" width="563"><figcaption></figcaption></figure>
+Elige un embudo y haz clic en **+ Agregar embudo**. Solo se vinculan las conversaciones de los embudos que agregues aquí. Al desplegar cada uno, defines dos cosas:
 
-**B. Configuración de Importación**
+* **Condiciones para crear el contacto:** los datos que Vambe debe tener antes de crear a la persona en tu CRM, por ejemplo el Email. Mientras falte alguno, el contacto no se crea, y así evitas llenar tu base de datos con registros incompletos. Suma más requisitos con **Agregar condición**.
+* **No crear nuevos contactos:** márcala si solo quieres vincular a personas que ya existen en tu CRM. Si Vambe no encuentra el contacto, no crea un registro nuevo.
 
-Define qué datos debe traer **Vambe desde el CRM hacia adentro**. Puedes activar:
+**2. ¿Con qué dato lo reconocemos?**
 
-* Sincronizar asignación de agentes.
-* Sincronizar etiquetas.
-* Sincronizar campos de contacto.
-* Sincronizar Último Negocio: Importante para traer el contexto de ventas anteriores.
+Los **campos de búsqueda** evitan duplicados: Vambe los revisa en orden y, con que uno coincida, sabe que es la misma persona. Puedes usar hasta tres, como Email y Teléfono, y arrastrarlos para cambiar su prioridad.
 
-<figure><img src="https://310161448-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FRUgcMYDLALCYrWDqh6tC%2Fuploads%2FfONGSvtV3AFtttKYbo5u%2Fimage.png?alt=media&#x26;token=5e7ad941-48aa-4e88-87b5-57516096516d" alt=""><figcaption></figcaption></figure>
+**Los datos que ves en la ficha**
 
-**C. Webhooks (Bidireccionalidad)**
+En la pestaña **Campos del contacto** eliges qué campos de tu CRM se muestran en la ficha del contacto en Vambe, como el nombre, el email o el RUT. Suma otros con **+ Agregar campo**, ocúltalos o déjalos visibles, y arrástralos para cambiar el orden en que aparecen. El cambio de orden se guarda al instante.
 
-Activa esta opción para que, cuando algo cambie en tu CRM (ej: cambias una etapa en Pipedrive), se actualice automáticamente en Vambe en tiempo real.
-
-<figure><img src="https://310161448-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FRUgcMYDLALCYrWDqh6tC%2Fuploads%2FzZa1xwC8zUoLvaICA0wJ%2Fimage.png?alt=media&#x26;token=b2b4ee12-67fd-4756-ae8b-77f28d224ad8" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-crm-campos.webp" alt="Pestaña Campos del contacto con los campos del CRM visibles en Vambe"><figcaption></figcaption></figure>
 
 ***
 
-#### 5. Mapeo de Campos
+#### 4. Ticket: los datos de cada negocio
 
-Es momento de conectar los cables. Debes decir qué campo de Vambe corresponde a qué campo de tu CRM.
+En **Ticket → Tipos de ticket**, elige un tipo a la izquierda y verás a la derecha sus **datos sincronizados**, es decir, las propiedades del negocio que Vambe trae desde tu CRM, como el monto, el producto de interés o la dirección de despacho. Con **+ Agregar dato a sincronizar** sumas otra propiedad, y con **Sincronizar** actualizas la lista si hiciste cambios en tu CRM.
 
-* **Campos de Contacto:** Asocia datos personales (Nombre, Rut, Email).
-
-<figure><img src="https://310161448-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FRUgcMYDLALCYrWDqh6tC%2Fuploads%2Fgi5xHrI6UBNOllJIjvR8%2Fimage.png?alt=media&#x26;token=d4935004-df4a-4e95-bd4d-07f722d631f3" alt=""><figcaption></figcaption></figure>
-
-* **Atributos del Deal (Trato/Ticket):** Asocia datos de la venta (Monto, Producto de interés, Dirección de despacho). Esto es vital para que el negocio se cree con información valiosa en tu CRM.
-
-<figure><img src="https://310161448-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FRUgcMYDLALCYrWDqh6tC%2Fuploads%2F66FS8JoXwJVAyNvPye1T%2Fimage.png?alt=media&#x26;token=e5c2dbe4-e2f9-41e7-bf56-3658e7889afe" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-crm-tipos-ticket.webp" alt="Sección Ticket con los tipos de ticket y los datos sincronizados del tipo Venta"><figcaption></figcaption></figure>
 
 ***
 
-#### 6. UTMs (Rastreo de Marketing)
+#### 5. Ejecutivo: vincula a tu equipo
 
-Si realizas publicidad digital, puedes mapear los parámetros UTM (Source, Medium, Campaign) para que se envíen al CRM y puedas medir el ROI de tus campañas. Selecciona el valor UTM (ej: `utm_source`) y asócialo al campo correspondiente en tu CRM.
+En **Ejecutivo** se vinculan los usuarios de tu CRM con los ejecutivos de Vambe, para que cada contacto y negocio quede a nombre de la persona correcta. En **Ejecutivos vinculados** ves quiénes ya están conectados y, en **Sincronizaciones anteriores**, el resultado de cada sincronización: a quiénes se invitó, a quiénes se creó y a quiénes se omitió. Si se sumó alguien a tu CRM, haz clic en **Volver a sincronizar**.
 
-<figure><img src="https://310161448-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FRUgcMYDLALCYrWDqh6tC%2Fuploads%2FR6Dv7YjDtLZcT9TBeeSd%2Fimage.png?alt=media&#x26;token=e2e2fa5e-5861-4755-bb55-1fe4c0522890" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-crm-ejecutivos.webp" alt="Sección Ejecutivo con el historial de sincronizaciones y el botón Volver a sincronizar"><figcaption></figcaption></figure>
 
 ***
 
-#### 7. Etapas (El disparador)
+#### 6. Origen de clientes (UTM)
 
-Esta es la configuración más importante para la automatización. Aquí decides **cuándo y dónde** se envía el lead.
+Si haces publicidad digital, aquí conectas tus parámetros UTM con el CRM para saber de qué anuncio o campaña llegó cada cliente y medir el retorno de tu inversión. Haz clic en **+ Agregar mapeo**, elige la categoría UTM (por ejemplo, **Medio** o **Campaña**) y asóciala al campo de tu CRM donde quieres guardarla.
 
-Debes configurar la siguiente lógica:
+<figure><img src="../.gitbook/assets/nd-crm-utm.webp" alt="Sección Origen de clientes con los mapeos de UTM configurados y el botón Agregar mapeo"><figcaption></figcaption></figure>
 
-1. **Etapa Vambe**: Selecciona la etapa de tu embudo en Vambe que servirá de "gatillo" (ej: Cuando entre a "Cotización Enviada").
-2. **Pipeline CRM**: Selecciona a qué embudo de tu CRM irá.
-3. **Etapa CRM**: Selecciona en qué etapa exacta caerá en tu CRM.
-4. **Crear Trato (Switch):**
-   * **Activado**: Crea el Contacto + el Negocio (Deal/Oportunidad).
-   * **Desactivado**: Solo crea o actualiza el Contacto (sin crear oportunidad de venta).
+***
 
-<figure><img src="https://310161448-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FRUgcMYDLALCYrWDqh6tC%2Fuploads%2F8VyZcnqKugkufRw3imtt%2Fimage.png?alt=media&#x26;token=60b74a80-c72d-4c43-9915-4e40b211ed71" alt=""><figcaption></figcaption></figure>
+#### 7. Mapeo de etapas (el disparador)
+
+Esta es la configuración más importante para la automatización, porque decide **cuándo y dónde** aparece cada lead en tu CRM. La encuentras en **Ticket → Mapeo de etapas**. Cada fila es una regla: cuando un lead llega a esa etapa en Vambe, su negocio se mueve a la etapa elegida en tu CRM.
+
+<figure><img src="../.gitbook/assets/nd-crm-etapas.webp" alt="Mapeo de etapas entre los embudos de Vambe y los pipelines del CRM, con el interruptor Crear Trato"><figcaption></figcaption></figure>
+
+Haz clic en **Agregar mapeo** para crear una regla. En cada fila completas:
+
+1. **Embudo Vambe** y **Etapa Vambe**: la etapa que activa la regla, por ejemplo cuando el ticket entra a «Cotización enviada».
+2. **Pipeline CRM** y **Etapa CRM**: dónde quedará el negocio en tu CRM.
+3. **Crear Trato**:
+   * **Activado**: crea el contacto y también el negocio (deal u oportunidad), si aún no existe.
+   * **Desactivado**: solo crea o actualiza el contacto, sin crear una oportunidad de venta.
 
 **Salesforce: flujo de leads con conversión a contacto y oportunidad**
 
@@ -143,20 +132,16 @@ En Salesforce, un contacto puede entrar como **Lead** y, cuando está listo para
 Cuando la conversión ocurre, Vambe marca el lead en un estado terminal de Salesforce y crea el contacto con su oportunidad. Así tu equipo comercial recibe la oportunidad en el momento exacto en que el prospecto avanzó lo suficiente en tu embudo.
 
 {% hint style="info" %}
-**Para entrar:** en el menú lateral izquierdo, ve a **CRM**, abre la integración de Salesforce con el icono de Lápiz y selecciona **Crear en el CRM**. Luego, en la pestaña **Cuáles se crean**, haz clic en el botón **Flujo cliente** (arriba a la derecha).
+**Para entrar:** en el menú lateral izquierdo, ve a **Conexiones → Integraciones**, abre los detalles de tu cuenta de Salesforce (**⋮ → Ver detalles**) y ve a **Ajustes → Conexión**. Ahí encontrarás **Configuración de flujo**.
 {% endhint %}
 
 **Paso 1: elige el flujo y el estado de conversión**
 
-En el panel **Flujo cliente** selecciona **Flujo de leads**. Debajo encontrarás el campo **Conversión del Lead**, donde eliges el estado que recibirá el lead cuando una etapa con **Crear Trato** lo convierta en Contacto con su Oportunidad. Por ejemplo, **Closed - Converted**. Luego haz clic en **Guardar**.
-
-<figure><img src="../.gitbook/assets/image (1) (2).png" alt=""><figcaption></figcaption></figure>
+En **Configuración de flujo** selecciona **Flujo de leads** y elige el estado que recibirá el lead cuando una etapa con **Crear Trato** lo convierta en Contacto con su Oportunidad. Por ejemplo, **Closed - Converted**. Luego haz clic en **Guardar cambios**.
 
 **Paso 2: mapea tus etapas**
 
-Ve a la sección **Etapas** y asocia cada etapa de tu embudo en Vambe con una etapa de Salesforce. Las etapas que mantienes como lead se asocian al pipeline **Lead (estado)**, y la etapa donde quieres que ocurra la conversión se asocia a una etapa que no sea de lead, con **Crear Trato** activado.
-
-<figure><img src="../.gitbook/assets/image (2) (2).png" alt=""><figcaption></figcaption></figure>
+Ve a **Ticket → Mapeo de etapas** y asocia cada etapa de tu embudo en Vambe con una etapa de Salesforce. Las etapas que mantienes como lead se asocian al pipeline **Lead (estado)**, y la etapa donde quieres que ocurra la conversión se asocia a una etapa que no sea de lead, con **Crear Trato** activado.
 
 Por ejemplo:
 
@@ -173,7 +158,7 @@ Para que la conversión se realice, el contacto debe llegar a una etapa de Vambe
 En HubSpot, los **Leads** son un objeto pensado para Marketing y para prospectos que todavía están en las primeras etapas del embudo, antes de convertirse en un negocio concreto. Con el **Flujo de leads**, Vambe crea y mueve leads en HubSpot mientras el prospecto se califica, y crea el **deal** solo cuando la oportunidad se vuelve un negocio real. Así tu equipo de Marketing sigue el avance de cada prospecto y tu equipo comercial recibe en su pipeline de deals únicamente las oportunidades que ya están listas.
 
 {% hint style="info" %}
-**Para entrar:** en el menú lateral izquierdo, ve a **CRM**, abre la integración de HubSpot con el icono de Lápiz y selecciona **Crear en el CRM**. Luego, en la pestaña **Cuáles se sincronizan**, haz clic en el botón **Flujo cliente** (arriba a la derecha).
+**Para entrar:** en el menú lateral izquierdo, ve a **Conexiones → Integraciones**, abre los detalles de tu cuenta de HubSpot (**⋮ → Ver detalles**) y ve a **Ajustes → Conexión**. Ahí encontrarás **Configuración de flujo**.
 {% endhint %}
 
 **Cómo viaja un contacto en el Flujo de leads**
@@ -218,9 +203,9 @@ El deal solo se crea cuando el ticket entra a una etapa de Vambe mapeada a un pi
 
 **Paso 1: elige el Flujo de leads**
 
-En el panel **Flujo cliente** encontrarás dos opciones: **Flujo de leads** y **Flujo de deals**. Selecciona **Flujo de leads** y haz clic en **Guardar**.
+En **Configuración de flujo** encontrarás dos opciones: **Flujo de leads** y **Flujo de deals**. Selecciona **Flujo de leads** y haz clic en **Guardar cambios**.
 
-<figure><img src="../.gitbook/assets/hubspot-flujo-cliente.webp" alt="Panel Flujo cliente con las opciones Flujo de leads y Flujo de deals"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-crm-ajustes.webp" alt="Ajustes de la conexión con las opciones Flujo de leads y Flujo de deals"><figcaption></figcaption></figure>
 
 {% hint style="info" %}
 El flujo que elijas aplica a los contactos que se vinculen desde ese momento. Los contactos que ya están vinculados siguen sincronizando contra el objeto con el que fueron creados.
@@ -228,9 +213,7 @@ El flujo que elijas aplica a los contactos que se vinculen desde ese momento. Lo
 
 **Paso 2: indica qué etapas van a Leads y cuáles a deals**
 
-Ve a la sección **Etapas**. Junto a cada etapa de Vambe encontrarás un selector con dos íconos: el ícono de persona asocia la etapa al pipeline de **Leads** y el otro ícono la asocia a un pipeline de **deals**. Las etapas asociadas a Leads se muestran en color morado, y las asociadas a deals mantienen el color normal.
-
-<figure><img src="../.gitbook/assets/hubspot-etapas-leads-deals.webp" alt="Sección Etapas con etapas asociadas a Leads (en morado) y a deals"><figcaption></figcaption></figure>
+Ve a **Ticket → Mapeo de etapas**. Junto a cada etapa de Vambe encontrarás un selector con dos íconos: el ícono de persona asocia la etapa al pipeline de **Leads** y el otro ícono la asocia a un pipeline de **deals**. Las etapas asociadas a Leads se muestran en color morado, y las asociadas a deals mantienen el color normal.
 
 **Paso 3: elige el pipeline y la etapa en HubSpot**
 
@@ -246,7 +229,7 @@ Por ejemplo:
 
 #### 8. Automatización Inversa: Trigger de Workflow por Cambio de Etapa CRM
 
-Además de enviar información desde Vambe a tu CRM, ahora puedes configurar **Workflows en Vambe** que se activen automáticamente cuando un contacto **cambia de etapa directamente en tu CRM**. Esta funcionalidad simplifica significativamente la automatización y te permite reaccionar a eventos clave sin la necesidad de complejos flujos en tu sistema CRM.
+Además de enviar información desde Vambe a tu CRM, puedes configurar **Workflows en Vambe** que se activen automáticamente cuando un contacto **cambia de etapa directamente en tu CRM**. Esta funcionalidad simplifica significativamente la automatización y te permite reaccionar a eventos clave sin la necesidad de complejos flujos en tu sistema CRM.
 
 **Beneficios clave:**
 
@@ -260,10 +243,35 @@ Para configurar este trigger, dirígete a la sección de Workflows en Vambe y se
 
 ***
 
-#### 9. Ajustes Finales
+#### 9. Qué se importa y qué se mantiene al día
 
-En la pestaña Ajustes, podrás ver el estado de la sincronización o **Eliminar** la integración si necesitas desconectar el CRM.
+En **Ajustes** decides cómo se mueve la información entre Vambe y tu CRM.
+
+En **Importación** activas los datos que quieres traer desde tu CRM:
+
+* **Asignación de ejecutivos:** actualiza el ejecutivo del contacto cuando cambia en el CRM.
+* **Etiquetas:** sincroniza etiquetas y segmentos.
+* **Campos de contacto:** trae datos adicionales del contacto.
+* **Último negocio:** trae la referencia al negocio más reciente, para que tengas a la vista el contexto de ventas anteriores. Aquí mismo eliges en qué embudos de tu CRM se busca.
+* **Objetos personalizados:** habilita una pestaña para vincularlos con tus clientes y tickets.
+
+<figure><img src="../.gitbook/assets/nd-crm-importacion.webp" alt="Pestaña Importación con los datos que se traen desde el CRM"><figcaption></figcaption></figure>
+
+En **Sincronizaciones** defines la dirección de las actualizaciones en tiempo real. Para cada tipo de dato puedes activar **Traer de CRM a Vambe**, **Enviar de Vambe a CRM** o ambas. Por ejemplo, si activas las dos en **Etapas de negocios y tickets**, cuando un vendedor mueve un negocio en el CRM, el ticket también avanza en Vambe, y viceversa. También puedes enviar a tu CRM, como actividades, las **tareas** que agendas en Vambe.
+
+<figure><img src="../.gitbook/assets/nd-crm-sincronizaciones.webp" alt="Pestaña Sincronizaciones con la dirección de cada tipo de dato entre Vambe y el CRM"><figcaption></figcaption></figure>
+
+***
+
+#### 10. Ajustes de la conexión
+
+En **Ajustes → Conexión** ves el estado de tu integración y la fecha de la última sincronización de campos y ejecutivos. Desde aquí también puedes:
+
+* **Restablecer configuración:** borra los mapeos, etapas, etiquetas y ejecutivos configurados, pero mantiene la conexión para que la configures de nuevo.
+* **Eliminar conexión:** borra la conexión y toda su configuración.
+
+En ambos casos, los datos que ya están guardados en tu CRM no se tocan.
 
 {% hint style="danger" %}
-⚠️ **Advertencia**: Si eliminas el CRM, se perderá la configuración de mapeo realizada.
+**Advertencia:** si restableces o eliminas la conexión, perderás los mapeos realizados y tendrás que volver a configurarlos.
 {% endhint %}
