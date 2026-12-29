@@ -53,6 +53,20 @@ Una vez iniciada la llamada, aparecerá una **barra de llamada en la parte infer
 
 ***
 
+#### Califica la calidad de la llamada
+
+Cuando termina una llamada hecha o atendida por un ejecutivo, aparece la pregunta **¿Cómo estuvo la calidad de la llamada?** Se refiere a la conexión y al audio, no a cómo resultó la conversación con el cliente.
+
+Elige de 1 a 5 estrellas. Si das menos de 5, indica **¿Qué salió mal?**: por ejemplo, que se cortó antes de tiempo, que se escuchaba entrecortado o que hubo eco o ruido. También puedes escribir un comentario antes de hacer clic en **Enviar**.
+
+<figure><img src="../.gitbook/assets/eq-calidad-01.webp" alt="Encuesta de calidad de la llamada con tres estrellas y el motivo No escuchaba al cliente" width="520"><figcaption></figcaption></figure>
+
+Tu respuesta le llega al equipo de Vambe para detectar problemas de conexión y mejorar el servicio, por lo que no aparece en tus métricas. Si no quieres responder, cierra la ventana con la **X**.
+
+> 💡 La encuesta aparece solo en llamadas de ejecutivos, no en las que hace o contesta la IA.
+
+***
+
 #### Ver el historial de llamadas de un contacto
 
 Para revisar todas las llamadas que has tenido con un cliente específico:
