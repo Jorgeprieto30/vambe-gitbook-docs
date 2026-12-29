@@ -24,7 +24,7 @@ description: >-
 
 ## Configura el trigger
 
-<figure><img src="../.gitbook/assets/en-01-trigger.webp" alt="Selección del trigger Estado de envío cambió en un workflow"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nv-envio-trigger.webp" alt="Selección del trigger Estado de envío cambió en un workflow"><figcaption></figcaption></figure>
 
 ### 1. Elige la tienda
 
