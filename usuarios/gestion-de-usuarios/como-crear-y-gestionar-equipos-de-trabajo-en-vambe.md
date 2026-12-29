@@ -4,7 +4,7 @@
 
 En este artículo aprenderás cómo crear equipos de trabajo en Vambe y para qué sirven.
 
-Los equipos permiten **organizar a tus agentes** y, sobre todo, **medir métricas y desempeño por grupo**, en lugar de analizar solo resultados individuales.
+Los equipos permiten **organizar a tus ejecutivos** y, sobre todo, **medir métricas y desempeño por grupo**, en lugar de analizar solo resultados individuales.
 
 ### ¿Para qué sirven los equipos de trabajo?
 
@@ -38,42 +38,39 @@ Si aún no has creado usuarios, revisa el artículo: [**“Cómo crear usuarios 
 
 * Ve al menú lateral izquierdo.
 * Haz clic en **Ajustes**.
-* Selecciona **Equipos**.
-* Ingresa a la sección **Equipos**.
+* Selecciona **Tu equipo**.
+* Abre la pestaña **Equipos**.
 
-![](https://content.gitbook.com/content/PJ99HMo8PHzRCg7pW0PH/blobs/DxqhORoSRM5Cv8vGqDIH/image\(49\).png)
+<figure><img src="../.gitbook/assets/nd-tu-equipo-equipos.webp" alt="Pestaña Equipos dentro de Ajustes, Tu equipo"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 **Crear un nuevo equipo**
 
-* Si no tienes equipos creados, haz clic en la opción para **crear un nuevo equipo**.
+* Haz clic en **Crear Equipo**, arriba a la derecha.
+* Asigna un **nombre** representativo (ej.: _Atención al Cliente_, _Operaciones_, _Ventas_) y, si quieres, una **descripción**.
+* En **Miembros del Equipo**, marca a los ejecutivos que lo integran.
+* En **Líderes del Equipo**, marca a quien lo encabeza, si corresponde.
+* Haz clic en **Crear Equipo**. Aparecerá de inmediato en el listado.
 
-![](https://content.gitbook.com/content/PJ99HMo8PHzRCg7pW0PH/blobs/DovJgWVyqN5DJrmaUS8T/image\(50\).png)
+<figure><img src="../.gitbook/assets/nd-equipo-crear.webp" alt="Formulario Crear Equipo con nombre, descripción, miembros y líderes"><figcaption></figcaption></figure>
+{% endstep %}
 
-* Al crearlo, el equipo aparecerá inmediatamente en el listado.
-
-![](https://content.gitbook.com/content/PJ99HMo8PHzRCg7pW0PH/blobs/m8U74vo1AGGe5y4LMg9y/image\(52\).png)
-
+{% step %}
 **Cambiar el nombre del equipo**
 
-* Haz clic en el **ícono del lápiz**.
+* En la tarjeta del equipo, abre el menú **⋮** y elige **Editar Equipo**.
 
-![](https://content.gitbook.com/content/PJ99HMo8PHzRCg7pW0PH/blobs/s1oGBiFcWXc8oZj8RLRx/image\(53\).png)
-
-* Asigna un nombre representativo (ej.: _Atención al Cliente_, _Operaciones_, _Ventas_).
+<figure><img src="../.gitbook/assets/nd-equipo-menu.webp" alt="Menú de tres puntos de un equipo con la opción Editar Equipo"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 **Agregar miembros al equipo**
 
-1. Haz clic en la **flecha** ubicada al lado izquierdo del nombre del equipo.
-2. Selecciona **Manage Members**.
+1. En la tarjeta del equipo, haz clic en el **ícono de persona**, abajo a la derecha.
+2. En **Añadir Miembro**, elige a los ejecutivos que quieras sumar.
 
-![](https://content.gitbook.com/content/PJ99HMo8PHzRCg7pW0PH/blobs/0YWJTvs3wnFSprWGjVwL/image\(54\).png)
-
-3. Agrega los usuarios de Vambe que correspondan a ese equipo.
-4. Guarda los cambios.
+<figure><img src="../.gitbook/assets/nd-equipo-miembros.webp" alt="Panel de miembros del equipo con las opciones Añadir Líder y Añadir Miembro"><figcaption></figcaption></figure>
 
 Puedes agregar o quitar miembros en cualquier momento.
 {% endstep %}
@@ -90,9 +87,15 @@ Puedes agregar o quitar miembros en cualquier momento.
 
 ***
 
+### Nombra un líder para cada equipo
+
+Un líder ve los tickets de todos los miembros de su equipo, los filtra y los asigna entre ellos, sin necesidad de darle acceso a toda la cuenta. Se elige desde los miembros del equipo, con **Añadir Líder**. Revisa el detalle, según el rol de la persona, en [Líderes de equipo](lideres-de-equipo-que-cada-jefe-vea-y-asigne-los-tickets-de-su-gente.md).
+
+***
+
 ### Uso de equipos en la asignación automática avanzada
 
-Los equipos que crees en Vambe son fundamentales para las nuevas estrategias de asignación automática de tickets y leads. Ahora puedes dirigir contactos a equipos específicos basándote en reglas determinísticas o en el contexto de la conversación, optimizando la distribución de la carga de trabajo y asegurando que cada lead llegue al especialista adecuado.
+Los equipos que crees en Vambe son fundamentales para las nuevas estrategias de asignación automática de tickets y leads. Puedes dirigir contactos a equipos específicos basándote en reglas determinísticas o en el contexto de la conversación, optimizando la distribución de la carga de trabajo y asegurando que cada lead llegue al especialista adecuado.
 
 Para más detalles sobre cómo configurar la asignación automática a equipos, consulta el artículo: [**"Asignación Automática Avanzada de Tickets y Gestión de Notificaciones"**](https://academy.vambe.ai/usuarios/notificaciones/como-elegir-que-agente-recibe-un-ticket-y-activar-notificaciones-automaticas).
 

@@ -2,9 +2,9 @@
 
 Los rangos de usuario (Ejecutivo, Administrador y Super Administrador) definen un punto de partida razonable para la mayoría de los equipos, pero no todas las organizaciones funcionan igual. Puede que necesites que alguien de marketing gestione campañas sin tocar contactos, que una persona vea solo la analítica sin poder editar nada más, o que un encargado de equipos administre miembros sin acceder a la configuración general. Para estos casos, Vambe te permite editar los permisos de cada rango y crear roles completamente nuevos, ajustados a lo que esa persona realmente necesita hacer.
 
-Para entrar: en el menú de la izquierda, ve a **Ajustes > Equipos > Permisos**.
+Para entrar: en el menú de la izquierda, ve a **Ajustes > Tu equipo > Permisos**.
 
-<figure><img src="../.gitbook/assets/image (19).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-tu-equipo-permisos.webp" alt="Pestaña Permisos dentro de Ajustes, Tu equipo"><figcaption></figcaption></figure>
 
 ***
 
@@ -12,9 +12,9 @@ Para entrar: en el menú de la izquierda, ve a **Ajustes > Equipos > Permisos**.
 
 Dentro de la sección de **Permisos** vas a encontrar una tabla con todos los permisos disponibles en Vambe, organizados por área (Contactos, Tickets, Equipos, Analítica, Configuración, y más). Cada columna representa un rol —Administrador, Ejecutivo, Encargado de equipos y Super Administrador— y cada fila un permiso específico que puedes activar o desactivar con un simple check.
 
-Esto significa que ya no dependes únicamente de la definición estándar de cada rango: si quieres que tus Ejecutivos puedan exportar contactos, o que los Administradores dejen de ver ciertos dashboards, lo defines aquí directamente. El único rol que no se puede modificar es **Super Administrador**, ya que por diseño mantiene siempre todos los permisos activos.
+Esto significa que no dependes únicamente de la definición estándar de cada rango: si quieres que tus Ejecutivos puedan exportar contactos, o que los Administradores dejen de ver ciertos dashboards, lo defines aquí directamente. El único rol que no se puede modificar es **Super Administrador**, ya que por diseño mantiene siempre todos los permisos activos.
 
-<figure><img src="../.gitbook/assets/image (20).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-permisos-tabla.webp" alt="Tabla de permisos por rol, agrupados por área"><figcaption></figcaption></figure>
 
 ***
 
@@ -22,11 +22,11 @@ Esto significa que ya no dependes únicamente de la definición estándar de cad
 
 Editar los permisos de Administrador o Ejecutivo tiene sentido cuando el ajuste aplica a todas las personas que ya tienen ese rango. Pero si necesitas un perfil de acceso muy específico —por ejemplo, alguien de marketing que solo gestione campañas y plantillas, o una persona encargada únicamente de revisar analítica sin acceso a tickets ni contactos— lo recomendable es crear un rol nuevo en lugar de modificar los rangos generales. Así evitas afectar a todo el equipo y mantienes cada perfil de acceso limpio y fácil de entender.
 
-Para crear un rol nuevo, ve al menú de la izquierda dentro de Ajustes, entra a **Equipos** y luego a **Roles**. Desde ahí puedes definir un nombre para el rol y asignarle, permiso por permiso, exactamente lo que esa persona debe poder ver y hacer en Vambe.
+Para crear un rol nuevo, ve al menú de la izquierda dentro de Ajustes, entra a **Tu equipo** y luego a **Roles**. Desde ahí puedes definir un nombre para el rol y asignarle, permiso por permiso, exactamente lo que esa persona debe poder ver y hacer en Vambe.
 
 Como referencia rápida: si el cambio debería aplicar a todos los que ya tienen un rango (por ejemplo, todos los Ejecutivos), edítalo en Permisos. Si el cambio es para un perfil puntual y distinto a los rangos existentes, créalo como un rol nuevo en Roles.
 
-<figure><img src="../.gitbook/assets/image (21).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-tu-equipo-roles.webp" alt="Pestaña Roles dentro de Ajustes, Tu equipo"><figcaption></figcaption></figure>
 
 ***
 
@@ -54,11 +54,20 @@ Definen el acceso a la gestión operativa del embudo de ventas o atención.
 
 * **Crear**: crear nuevos tickets en el sistema.
 * **Leer**: ver todos los tickets del workspace.
-* **Leer Propios**: ver solo los tickets cuyo contacto está asignado al usuario.
+* **Leer Propios**: ver solo los tickets cuyo contacto está asignado al usuario. Si la persona es [líder de un equipo](lideres-de-equipo-que-cada-jefe-vea-y-asigne-los-tickets-de-su-gente.md), incluye los de sus miembros. Si **Leer** también está activo, prevalece y la persona ve toda la cuenta.
 * **Actualizar**: editar información y detalles de tickets.
 * **Cambiar Etapa**: mover tickets entre etapas del pipeline.
 * **Gestionar Ejecutivos**: asignar y reasignar ejecutivos a tickets.
 * **Cerrar**: cerrar y archivar tickets.
+* **Resolver**: marcar tickets como ganados o perdidos, de a uno o en masa.
+* **Transferir Sus Tickets**: transferir sus tickets activos a otro ejecutivo al cambiar de estado.
+* **Ver Historial de Ejecutivos**: ver qué ejecutivos tuvieron asignado cada ticket y cuándo.
+
+<figure><img src="../.gitbook/assets/ch-12-permisos.webp" alt="Permisos de tickets con Transferir Sus Tickets y Ver Historial de Ejecutivos"><figcaption></figcaption></figure>
+
+{% hint style="info" %}
+**Resolver**, **Ver Historial de Ejecutivos** y el acceso a **PandAI** vienen activos en todos los roles. Desactívalos si quieres limitarlos.
+{% endhint %}
 
 #### Equipos
 
@@ -139,6 +148,14 @@ Definen quién puede configurar y entrenar a los asistentes de IA.
 * **Gestionar Conocimiento**: gestionar base de conocimientos y datos de entrenamiento del asistente.
 * **Probar**: probar respuestas y funcionalidad del asistente.
 
+#### Asignaciones
+
+* **Ver**: revisar las reglas de asignación en modo de solo lectura.
+
+#### PandAI
+
+* **Acceso**: usar PandAI.
+
 #### Pipelines
 
 Regulan la configuración de los pipelines de ventas.
@@ -176,7 +193,7 @@ Regulan la configuración de los pipelines de ventas.
 
 #### Anuncios
 
-* **Acceso**: acceder a la plataforma de anuncios.
+* **Acceso**: acceder a Vambe Ads.
 * **Gestionar Campañas**: crear, editar y gestionar campañas de anuncios.
 
 ***

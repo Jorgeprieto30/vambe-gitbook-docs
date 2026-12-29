@@ -16,11 +16,11 @@ Cada ejecutivo puede indicar en qué situación se encuentra en Vambe. Esto perm
 
 1. Haz clic en tu avatar (arriba a la derecha).
 2. Haz clic en **Actualiza tu estado**.
-3. Selecciona uno de los cinco estados disponibles y haz clic en **Guardar**.
+3. Selecciona uno de los estados disponibles y haz clic en **Guardar**.
 
-<figure><img src="https://1206003950-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FPJ99HMo8PHzRCg7pW0PH%2Fuploads%2FuC6SCZwBdmeGC4QRu1iP%2Fimage.png?alt=media&#x26;token=d508c80b-7676-4b62-a3fa-96e1560e36ad" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-estado.webp" alt="Ventana para elegir el estado, cuándo termina y a quién transferir los tickets activos"><figcaption></figcaption></figure>
 
-Los estados disponibles son:
+Los estados que vienen en todas las cuentas son:
 
 | Estado                     | Descripción                                                                                                        |
 | -------------------------- | ------------------------------------------------------------------------------------------------------------------ |
@@ -32,13 +32,30 @@ Los estados disponibles son:
 
 > ⚠️ Algunos estados no permiten recibir nuevas asignaciones. El sistema te lo indicará en el panel al seleccionarlo.
 
+**Estados personalizados**
+
+Si tu equipo necesita distinguir otras situaciones, como Capacitación, Reunión o Baño, crea tus propios estados en **Configurar estados** con el botón **Agregar estado**. Tus ejecutivos los ven junto a los demás, no reciben tickets nuevos mientras los usan y cada uno se mide por separado.
+
+<figure><img src="../.gitbook/assets/ch-02-estados.webp" alt="Configuración de estados personalizados y cambio por inactividad"><figcaption></figcaption></figure>
+
+En la misma sección puedes ajustar cómo se comportan los estados en tu cuenta:
+
+* **Mostrar el tiempo en el estado:** el ejecutivo ve cuánto lleva en su estado actual, por ejemplo «Ocupado · 12m».
+* **Preguntar cuándo termina el estado:** decide si, al cambiar de estado, se le pide elegir cuándo termina. Si lo desactivas, el estado dura hasta que el ejecutivo lo cambie.
+* **Cambio por inactividad:** si un ejecutivo Disponible no tiene actividad durante el tiempo que definas, ve un aviso con cuenta regresiva y, si no responde, pasa a Ocupado. Requiere el complemento de Asignaciones.
+
+<figure><img src="../.gitbook/assets/ch-03-expiracion.webp" alt="Opciones para preguntar cuándo termina el estado y mostrar el tiempo transcurrido"><figcaption></figcaption></figure>
+
+<figure><img src="../.gitbook/assets/ch-04-inactividad.webp" alt="Aviso de cambio de estado por inactividad con cuenta regresiva"><figcaption></figcaption></figure>
+
 **Opciones avanzadas al configurar un estado**
 
 Al seleccionar un estado, puedes configurar opciones adicionales:
 
 * **Quitar después de:** programa cuándo expira el estado (ej: en 1 hora, o hasta una fecha específica).
-* **Revertir a:** define a qué estado vuelve automáticamente al expirar (ej: Disponible el lunes a las 9:00 h).
-* **Pausar notificaciones push:** las notificaciones al celular se pausan mientras el ejecutivo no está disponible. Los mensajes siguen registrándose en Vambe, pero no interrumpen el descanso del equipo.
+* **Cambiar a:** define a qué estado vuelve automáticamente al expirar (ej: Disponible el lunes a las 9:00 h).
+
+Si además quieres descansar de los avisos, haz clic en tu avatar y entra a **Notificaciones** o **Llamadas** para pausarlas. Los mensajes siguen registrándose en Vambe, pero no te interrumpen.
 
 > 💡 Desde la app móvil también puedes cambiar tu estado, pero por ahora las opciones de expiración automática y pausa de notificaciones no están disponibles en mobile.
 
@@ -48,13 +65,19 @@ Además del estado, cada ejecutivo tiene un **punto verde** visible en su avatar
 
 **Cambio de estado por un administrador**
 
-Un administrador puede cambiar el estado de cualquier ejecutivo desde **Ajustes → Equipos**, haciendo clic en el estado del ejecutivo. Esto es útil cuando alguien no tiene acceso a Vambe en ese momento.
+Un administrador puede cambiar el estado de cualquier ejecutivo desde **Ajustes → Tu equipo**, haciendo clic en el estado del ejecutivo. Esto es útil cuando alguien no tiene acceso a Vambe en ese momento.
+
+**Ver el estado de todo tu equipo en Workforce**
+
+En **Servicio → Workforce**, disponible con el complemento Workforce, una grilla muestra a cada ejecutivo con su estado, el tiempo que lleva en él, sus tickets y su última actividad. Puedes filtrar por estado para saber, por ejemplo, quiénes están disponibles en este momento.
+
+<figure><img src="../.gitbook/assets/ch-01-grilla.webp" alt="Grilla de Workforce con el estado, los tickets y la última actividad de cada ejecutivo"><figcaption></figcaption></figure>
 
 ***
 
 #### Parte 2: Transferencia de tickets al ausentarse
 
-Cuando un ejecutivo elige un estado de ausencia (Almuerzo, Fuera de la oficina, Vacaciones), puede transferir sus conversaciones activas a otros miembros del equipo. Hay tres estrategias disponibles:
+Cuando un ejecutivo elige un estado de ausencia (Almuerzo, Fuera de la oficina, Vacaciones), puede transferir sus conversaciones activas a otros miembros del equipo: en la misma ventana del estado, activa **Transferir tickets activos a otros ejecutivos**. Hay tres estrategias disponibles:
 
 **Directo**
 
@@ -68,6 +91,16 @@ Distribuye los tickets entre varios ejecutivos priorizando a quienes tienen **me
 
 Reparte los tickets de forma igualitaria entre los ejecutivos seleccionados, sin considerar la carga actual. Por ejemplo, si hay 8 tickets y 4 ejecutivos, cada uno recibe 2.
 
+**Reasignar los tickets de otra persona**
+
+Cuando alguien se ausenta sin transferir sus tickets, puedes hacerlo tú desde **Workforce**: abre el menú **⋯** del ejecutivo y elige reasignar. Seleccionas la estrategia, las etapas que quieres traspasar y quiénes reciben los tickets. El estado del ejecutivo no cambia. Requiere el complemento de Asignaciones.
+
+<figure><img src="../.gitbook/assets/ch-05-reasignar.webp" alt="Reasignación de los tickets de un ejecutivo desde Workforce"><figcaption></figcaption></figure>
+
+Al asignar un ticket a mano, en el Embudo o en el Chat, también verás el estado de cada ejecutivo y cuántos tickets tiene, para elegir a quien realmente puede tomarlo.
+
+<figure><img src="../.gitbook/assets/ch-06-carga.webp" alt="Lista de ejecutivos con su estado y cantidad de tickets al asignar"><figcaption></figcaption></figure>
+
 ***
 
 #### Parte 3: Filtrar asignaciones por disponibilidad
@@ -76,17 +109,27 @@ Puedes configurar tus asignaciones automáticas para que solo asignen tickets a 
 
 **¿Dónde se configura?**
 
-<figure><img src="https://1206003950-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FPJ99HMo8PHzRCg7pW0PH%2Fuploads%2FYjki5oHh2m9nwvMUFlw3%2Fimage.png?alt=media&#x26;token=84b47645-7aac-4556-96d1-fb03c3a0d822" alt="" width="563"><figcaption></figcaption></figure>
+Ve a **Servicio → Asignaciones**, donde ves todas tus asignaciones y en qué etapas se usan. También puedes llegar desde **Atender → Embudo**, con el ícono de configuración de una etapa y la opción **Asignación automática**.
 
-Al crear o editar una asignación automática desde la configuración de una etapa, encontrarás estas opciones en los ajustes avanzados:
+<figure><img src="../.gitbook/assets/nd-asignaciones.webp" alt="Sección Asignaciones con la lista de asignaciones y los embudos asociados"><figcaption></figcaption></figure>
+
+Al crear o editar una asignación, encontrarás estas opciones en **Ajustes avanzados opcionales**:
+
+<figure><img src="../.gitbook/assets/nd-asignacion-avanzados.webp" alt="Ajustes avanzados de una asignación: disponibilidad, control de carga y capacidad por ejecutivo"><figcaption></figcaption></figure>
 
 **Refrescar ejecutivos** Si el cliente vuelve a entrar al embudo, se realiza una nueva asignación de ejecutivos. Por defecto está inactivo.
+
+**Mantener al ejecutivo asignado** Si el contacto ya tiene un ejecutivo, lo conserva y no se agrega a otro, aunque no esté en la lista de la asignación.
 
 **Filtrar por disponibilidad** Cuando está activo, el sistema solo asigna tickets a ejecutivos cuyo estado sea Disponible. Si un ejecutivo pasa a Ocupado o Almuerzo, no recibirá nuevas asignaciones hasta volver a Disponible.
 
 > 💡 Por defecto este filtro está desactivado.
 
-**Refrescar por disponibilidad** Si un ejecutivo recibe un ticket y luego pasa a un estado de ausencia (Vacaciones, Almuerzo, Fuera de la oficina), el sistema lo **desasigna automáticamente** cuando el cliente vuelve a escribir y reasigna la conversación a un ejecutivo disponible.
+**Respetar el horario de cada ejecutivo** Aparece al activar **Filtrar por disponibilidad**. La regla solo asigna a quienes están dentro de su horario laboral, que se define en **Editar ejecutivo**. Quienes no tienen un horario asignado siguen recibiendo tickets.
+
+<figure><img src="../.gitbook/assets/ch-07-horario.webp" alt="Ajustes avanzados de una asignación con la opción Respetar el horario de cada ejecutivo"><figcaption></figcaption></figure>
+
+**Reasignar por disponibilidad** Si un ejecutivo recibe un ticket y luego pasa a un estado de ausencia (Vacaciones, Almuerzo, Fuera de la oficina), el sistema lo **desasigna automáticamente** cuando el cliente vuelve a escribir y reasigna la conversación a un ejecutivo disponible.
 
 > ⚠️ Esta reasignación **no ocurre si el ejecutivo está en estado Ocupado**, ya que se asume que sigue en Vambe y puede responder después.
 
@@ -96,9 +139,7 @@ También puedes definir en qué **etapas del pipeline** aplica esta lógica. Por
 
 #### Parte 4: Control de carga de trabajo por ejecutivo
 
-**Etapas de carga de trabajo**
-
-<figure><img src="https://1206003950-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FPJ99HMo8PHzRCg7pW0PH%2Fuploads%2FACF54X8Vea2yVFhQx0Fl%2Fimage.png?alt=media&#x26;token=903a5a4b-ab2e-4345-a357-fc6a116ee6af" alt=""><figcaption></figcaption></figure>
+**Control de carga de trabajo por etapa**
 
 Puedes definir qué etapas del embudo cuentan como "trabajo activo" al calcular la carga de un ejecutivo. Esto es especialmente útil para la estrategia Balanceada y para que la asignación condicional tome decisiones más informadas.
 
@@ -106,9 +147,7 @@ Por ejemplo, si tienes una etapa de "Espera de respuesta del cliente" donde los 
 
 > Por defecto, el sistema considera todas las etapas.
 
-**Capacidad por ejecutivo (tickets máximos)**
-
-<figure><img src="https://1206003950-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FPJ99HMo8PHzRCg7pW0PH%2Fuploads%2FnuRi2fKNzb8QcB0GAqG8%2Fimage.png?alt=media&#x26;token=10537520-ccb5-486d-a334-9441441a300a" alt=""><figcaption></figcaption></figure>
+**Capacidad por ejecutivo**
 
 Puedes definir un **límite máximo de tickets activos** que un ejecutivo puede tener asignados desde un trigger en particular al mismo tiempo.
 
@@ -133,9 +172,9 @@ Si todos los ejecutivos están no disponibles o han alcanzado su límite de capa
 
 #### Parte 5: Gestión de ejecutivos y equipos
 
-La sección de gestión fue rediseñada completamente. Puedes encontrarla en **Ajustes → Equipos**.
+La gestión de tus ejecutivos y equipos está en **Ajustes → Tu equipo**.
 
-<figure><img src="https://1206003950-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FPJ99HMo8PHzRCg7pW0PH%2Fuploads%2F6Hnby3wvsuoaHIVVYhwE%2Fimage.png?alt=media&#x26;token=df0b6463-4020-4039-a484-32480ed2ca90" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-tu-equipo-ejecutivos.webp" alt="Pestaña Ejecutivos dentro de Ajustes, Tu equipo"><figcaption></figcaption></figure>
 
 **Vista de ejecutivos**
 
@@ -146,20 +185,22 @@ La pestaña **Ejecutivos** muestra todos los ejecutivos de tu cuenta en formato 
 
 **Invitar un ejecutivo con permisos desde el inicio**
 
-<figure><img src="https://1206003950-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2FPJ99HMo8PHzRCg7pW0PH%2Fuploads%2FSbRt0XKQG7AMI1Qgdmat%2Fimage.png?alt=media&#x26;token=63bb6570-a340-43dc-82f0-24e9611e6934" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/nd-invitar.webp" alt="Formulario Invita a tu equipo con el rol, los embudos y los canales"><figcaption></figcaption></figure>
 
-Al hacer clic en **Agregar ejecutivo**, puedes definir desde el mismo formulario de invitación:
+Al hacer clic en **Invita a tu equipo**, puedes definir desde el mismo formulario de invitación:
 
 * Nombre y apellido
-* Rol (Super Admin, Admin, Ejecutivo)
+* Alias, si quieres que el cliente vea otro nombre
+* Teléfono y correo
+* Rol (Super Administrador, Administrador, Ejecutivo o uno propio)
 * Embudos disponibles
 * Canales a los que tendrá acceso (todos o específicos)
 
-Antes había que invitar al ejecutivo y luego configurar sus permisos por separado. Ahora todo se hace en un solo paso.
+Si vas a sumar a varios a la vez, usa la pestaña **Varias personas**.
 
 **Crear y gestionar equipos**
 
-En la pestaña **Equipos** puedes crear grupos de ejecutivos y agregar miembros directamente al crear el equipo. Desde esta vista también puedes ver los miembros de cada equipo, desasignar miembros y buscar ejecutivos dentro del equipo.
+En la pestaña **Equipos** puedes crear grupos de ejecutivos y agregar miembros directamente al crear el equipo. Desde esta vista también puedes ver los miembros de cada equipo, desasignar miembros y buscar ejecutivos dentro del equipo. Si quieres que un jefe vea y asigne los tickets de su gente, nómbralo [líder del equipo](../gestion-de-usuarios/lideres-de-equipo-que-cada-jefe-vea-y-asigne-los-tickets-de-su-gente.md).
 
 ***
 
@@ -170,7 +211,7 @@ En la pestaña **Equipos** puedes crear grupos de ejecutivos y agregar miembros 
 | Estados de disponibilidad    | El sistema sabe a quién puede asignarle un ticket en cada momento.      |
 | Transferencia al ausentarse  | Los tickets no quedan sin atención cuando un ejecutivo se ausenta.      |
 | Filtrar por disponibilidad   | Solo asigna a ejecutivos que pueden atender activamente.                |
-| Refrescar por disponibilidad | Si el ejecutivo asignado no está, el sistema reasigna al instante.      |
+| Reasignar por disponibilidad | Si el ejecutivo asignado no está, el sistema reasigna al instante.      |
 | Control de carga por etapa   | Evita que los ejecutivos se saturen con tickets de etapas activas.      |
 | Capacidad por ejecutivo      | Limita el máximo de tickets simultáneos por ejecutivo.                  |
 | Cola de espera               | Ningún ticket se pierde aunque no haya nadie disponible en ese momento. |
