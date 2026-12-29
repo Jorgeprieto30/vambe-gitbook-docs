@@ -39,7 +39,7 @@ Ambos triggers permiten configurar etapas específicas del embudo, una duración
 
 #### Paso 1: Crear el Flow
 
-1. Ve al menú lateral izquierdo → **Workflows** → **Flows**.
+1. Ve al menú lateral izquierdo → **Construir** → **Workflows** → **Flows**.
 2. Haz clic en **Crear Flow**.
 3. Haz clic en el nodo de trigger y selecciona el tipo de inactividad que necesitas.
 
@@ -53,9 +53,11 @@ Al seleccionar **Inactividad del contacto** o **Inactividad del agente**, verás
 
 **Etapas:** Selecciona en qué etapas del embudo se monitorea la inactividad. Solo los contactos que estén en esas etapas activarán el trigger.
 
+**Contar desde la última respuesta del negocio** (Inactividad del contacto): Si la activas, el tiempo empieza cuando un ejecutivo responde, marca el chat como atendido o lo deja en proceso esperando al cliente. Si el contacto escribe, el conteo se detiene. Así evitas enviar un recordatorio a alguien que todavía espera una respuesta tuya.
+
+<figure><img src="../.gitbook/assets/ch-13-inactividad.webp" alt="Trigger de inactividad del contacto con la opción Contar desde la última respuesta del negocio"><figcaption></figcaption></figure>
+
 **Espera Inteligente:** Actívala si quieres que el tiempo de inactividad solo cuente dentro de tu horario hábil. Define horas activas, días activos y zona horaria.
-
-
 
 > 💡 **Ejemplo con Espera Inteligente:** Si un cliente escribe a las 7 PM y configuras inactividad de 30 minutos con horario hábil de 9 AM a 6 PM, el trigger no se activará hasta el día siguiente a las 9 AM — evitando enviar mensajes fuera de horario.
 

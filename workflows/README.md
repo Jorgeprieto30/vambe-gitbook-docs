@@ -4,13 +4,13 @@ Los **Workflows** son el motor de automatización de Vambe. Similar a herramient
 
 **¿Para qué sirven?** Desde enviar un mensaje de "Fuera de Horario" los fines de semana, hasta encuestar a un cliente 4 días después de una compra en Shopify. Si ocurre "X", Vambe hará "Y".
 
-<figure><img src="https://3884081802-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F0xCLgfGby0xiCWJaqr57%2Fuploads%2FDJXlUy9wldfzRSN3ALIE%2F1-antes-workflow-sin-secuencias.png?alt=media&#x26;token=62037929-7f9d-4271-ba26-ba4ccc10aa61" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/nd-flows.webp" alt="Sección Workflows dentro de Construir, con el listado de flows y el botón Crear Flow"><figcaption></figcaption></figure>
 
 ***
 
 #### 1. Estructura de un Workflow
 
-Para crear uno, dirígete al menú lateral izquierdo Workflows y haz clic en Crear Flow.
+Para crear uno, ve a **Construir → Workflows** en el menú lateral izquierdo y haz clic en **Crear Flow**. Puedes partir de una plantilla o de cero, conversando con **PandAI** o editando a mano en la vista **Manual**. Nada se guarda hasta que tú lo confirmas.
 
 Un flujo se compone de tres piezas clave:
 
@@ -28,7 +28,7 @@ Lo primero es definir qué debe pasar para que el flujo se active. Vambe ofrece 
 
 * **Etiqueta asignada:** Ej: Si etiquetan a alguien como "VIP".
 * **Campos actualizados:** Ej: Si cambia el estado de un pedido.
-* **Agente asignado:** Cuando se asigna un agente al ticket.
+* **Ejecutivo asignado:** Cuando se asigna un ejecutivo al ticket.
 * **Lead score asignado:** Cuando cambia el puntaje del lead.
 * **Monto del ticket actualizado:** Cuando se modifica el monto.
 * **Estado del ticket cambiado:** Cuando el ticket pasa a ganado, perdido, etc.
@@ -43,10 +43,13 @@ Lo primero es definir qué debe pasar para que el flujo se active. Vambe ofrece 
 
 **E-commerce y Agendamiento (Evento Capturado):** Fundamental para Shopify/WooCommerce. Se activa cuando se crea una orden (Order Created), se recupera un carrito, o se agenda una cita.
 
+* **Reunión agendada, reagendada, confirmada o cancelada:** Se eligen en **Evento capturado** y corresponden a las reuniones del [bloque de Calendario](https://academy.vambe.ai/asistentes-de-agendamiento/google-calendar-y-outlook-calendar/bloque-de-calendario-agenda-reuniones-con-google-calendar-y-outlook). La reunión se confirma cuando el contacto acepta la invitación en su calendario.
+* **Estado de envío cambió:** Se activa cuando el pedido de un comprador avanza, por ejemplo a En tránsito o Entregado. Ver el detalle en [Avisos de estado de envío](https://academy.vambe.ai/asistente-ecommerce/parte-3-automatizaciones/avisos-de-estado-de-envio-informa-a-tu-comprador-sin-que-tenga-que-preguntar).
+
 **Conversacional:**
 
-* **Mensaje recibido en etapa humana:** Ideal para auto-respuestas cuando el agente no está.
-* **Mensaje enviado por un humano:** Se activa cuando un agente envía un mensaje.
+* **Mensaje recibido en etapa humana:** Ideal para auto-respuestas cuando el ejecutivo no está.
+* **Mensaje enviado por un humano:** Se activa cuando un ejecutivo envía un mensaje.
 * **NPS/CSAT respondido:** Para tomar acciones según la calificación del cliente.
 * **Llamada finalizada:** Cuando termina una llamada con el contacto.
 * **Llamada entrante (Nuevo):** Se activa en cuanto entra una llamada a uno de los teléfonos de voz que selecciones — antes de que la llamada se conecte con nadie. Ver el detalle en [Cómo armar lógica de Call Center con el nodo Llamada entrante](como-armar-logica-de-call-center-con-el-nodo-llamada-entrante.md).
@@ -123,13 +126,13 @@ Al configurar esta acción, primero eliges el canal de email desde el que sale e
 | **Correo del contacto** | Envía el correo a la dirección del cliente asociado al ticket.                                                              |
 | **Rol interno**         | Envía el correo a todos los ejecutivos que tengan el rol que selecciones.                                                   |
 | **Ejecutivo asignado**  | Envía el correo a los ejecutivos asignados al ticket.                                                                       |
-| **Personalizado**       | Defines manualmente los campos Para, CC y CCO. Solo admite direcciones internas: no permite ingresar el correo del cliente. |
+| **Correo interno**      | Defines manualmente los campos Para, CC y CCO. Solo admite direcciones internas: no permite ingresar el correo del cliente. |
+
+<figure><img src=".gitbook/assets/nd-wf-email-dest.webp" alt="Opciones de destinatario: Correo del contacto, Rol interno, Ejecutivo asignado y Correo interno" width="420"><figcaption></figcaption></figure>
 
 Para el contenido, puedes elegir una **plantilla** ya creada o pedirle a un **agente** que redacte el correo. Si eliges que lo escriba un agente, tú defines el asunto y le das instrucciones sobre qué debe incluir el mensaje. También puedes elegir qué agente redacta el correo; si dejas el campo vacío, Vambe usa el agente asignado a la etapa donde está el ticket. Cuando el workflow se ejecuta a partir de un evento dentro de una conversación, el agente redacta el correo con el contexto de esa conversación.
 
-<figure><img src="https://3884081802-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F0xCLgfGby0xiCWJaqr57%2Fuploads%2FZjlJh4J63xRFtWSPzwDA%2Fimage.png?alt=media&#x26;token=3f7c060c-4b6f-4172-a382-0f359646537d" alt=""><figcaption></figcaption></figure>
-
-<figure><img src="https://3884081802-files.gitbook.io/~/files/v0/b/gitbook-x-prod.appspot.com/o/spaces%2F0xCLgfGby0xiCWJaqr57%2Fuploads%2FqgelnnWVW6vCFANAIf8z%2Fimage.png?alt=media&#x26;token=710ca2b1-7a12-49e9-96b5-ef7b03fabee0" alt=""><figcaption></figcaption></figure>
+<figure><img src=".gitbook/assets/nd-wf-email.webp" alt="Acción Enviar plantilla de email con el canal, el destinatario, el contenido y la vista previa de la plantilla"><figcaption></figcaption></figure>
 
 #### CRM
 
@@ -149,6 +152,12 @@ Para el contenido, puedes elegir una **plantilla** ya creada o pedirle a un **ag
 * **Secuencia (Nuevo):** Agrupa varios nodos que se ejecutan en orden, con esperas y condiciones de salida configurables entre cada uno —ideal para lógicas de reintento. Ver [Secuencias: agrupa reintentos sin duplicar nodos](secuencias-agrupa-reintentos-sin-duplicar-nodos.md).
 * **Cancelar flujo programado**
 * **Detener flujo**
+
+**Desasignar ejecutivos y el SLA**
+
+En la acción **Desasignar ejecutivos** puedes activar **Contar como atendido por el ejecutivo que se desasigna (SLA)**. Úsalo cuando el ejecutivo ya hizo su parte y el flujo libera el ticket: la desasignación cuenta como respuesta y no queda como un incumplimiento.
+
+<figure><img src=".gitbook/assets/ch-10-desasignar.webp" alt="Acción Desasignar ejecutivos con la opción de contar como atendido"><figcaption></figcaption></figure>
 
 **Cancelación inteligente en el nodo Espera**
 
@@ -222,7 +231,9 @@ El nodo de Espera cuenta con opciones de cancelación automática.
 
 **Trigger:** Llamada entrante (decidir el enrutamiento en este flujo activado) **Condición:** Condición de etapa — ¿Está en una etapa humana? **Acción (Si):** Cambiar etapa a una etapa con IA → Enrutar llamada **Acción (No):** Rechazar llamada. Ver el detalle completo en [Cómo armar lógica de Call Center con el nodo Llamada entrante](como-armar-logica-de-call-center-con-el-nodo-llamada-entrante.md).
 
-<figure><img src=".gitbook/assets/image (37).png" alt=""><figcaption></figcaption></figure>
+Puedes combinar esta lógica con otros nodos. En este ejemplo, un **Menú IVR** le pregunta al cliente si quiere hablar con un ejecutivo o con la IA antes de enrutar la llamada:
+
+<figure><img src=".gitbook/assets/nd-wf-llamada.webp" alt="Workflow de llamada entrante con condición de etapa, menú IVR, cambio de etapa, enrutar y rechazar llamada"><figcaption></figcaption></figure>
 
 ***
 
@@ -235,3 +246,9 @@ El nodo de Espera cuenta con opciones de cancelación automática.
 #### 12. Modo Test
 
 Antes de lanzar tu workflow al público, utiliza el Modo Test para simular una conversación y ver paso a paso cómo se activan los triggers y si las condiciones se cumplen o fallan.
+
+***
+
+#### 13. Revisa la salud de tus workflows
+
+Una vez activo, cada workflow muestra un estado según sus ejecuciones de los últimos 7 días, para que detectes a tiempo los que fallan. Revisa cómo interpretarlo, y qué hacer con las ejecuciones en espera al desactivar uno, en [Salud de tus workflows](salud-de-tus-workflows-detecta-fallas-y-controla-las-ejecuciones-en-espera.md).

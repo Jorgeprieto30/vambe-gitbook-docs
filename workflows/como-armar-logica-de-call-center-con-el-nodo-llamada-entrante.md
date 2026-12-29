@@ -1,6 +1,10 @@
 # Cómo armar lógica de Call Center con el nodo Llamada entrante
 
-Hasta ahora, Workflows podía reaccionar a una llamada una vez que esta **terminaba** (con el trigger **Llamada finalizada**), pero no había forma de tomar acciones **mientras el teléfono aún está sonando**, antes de que la llamada se conecte con alguien. El nuevo trigger **Llamada entrante**, junto con los nodos **Rechazar llamada** y **Enrutar llamada**, resuelve esto y permite armar lógica de call center nativa dentro de Vambe.
+El trigger **Llamada entrante**, junto con los nodos **Rechazar llamada** y **Enrutar llamada**, te permite tomar acciones **mientras el teléfono aún está sonando**, antes de que la llamada se conecte con alguien. Con ellos armas lógica de call center dentro de Vambe.
+
+{% hint style="info" %}
+Para definir quién contesta, en qué orden y en qué horario no necesitas un workflow: configúralo en las reglas de cada embudo, en **Llamadas › Ajustes › Derivación**. Revisa [Configura tus llamadas](https://academy.vambe.ai/canal/vambe-llamados/configura-tus-llamadas-decide-quien-contesta-y-en-que-orden). Usa un workflow cuando necesites evaluar condiciones o actuar sobre el ticket antes de conectar la llamada.
+{% endhint %}
 
 ***
 
@@ -13,12 +17,12 @@ Al configurarlo, tienes un interruptor clave:
 * **Decidir el enrutamiento en este flujo** — si lo activas, los nodos que agregues **antes** del enrutamiento se ejecutan mientras el teléfono suena, y pueden cambiar la etapa, asignar al ejecutivo o rechazar la llamada; los nodos que agregues **después** se ejecutan recién una vez que la llamada ya se conectó.
 
 {% hint style="info" %}
-Si dejas este interruptor apagado, la llamada se enruta de forma automática como ocurre hoy —sin que tu flujo decida ese paso—, y el nodo Llamada entrante funciona solo como gatillante para el resto de tu lógica.
+Si dejas este interruptor apagado, la llamada se enruta de forma automática según las reglas de derivación de tu embudo —sin que tu flujo decida ese paso—, y el nodo Llamada entrante funciona solo como gatillante para el resto de tu lógica.
 {% endhint %}
 
 ***
 
-### Los dos nodos nuevos
+### Los dos nodos de enrutamiento
 
 * **Rechazar llamada** — corta la llamada entrante.
 * **Enrutar llamada** — conecta la llamada con un ejecutivo o con IA. Este nodo **solo aparece** si activaste "Decidir el enrutamiento en este flujo" en el trigger Llamada entrante, y existe justamente para asegurar que tus acciones previas (cambiar etapa, asignar ejecutivo, etc.) se ejecuten **antes** de que la llamada se conecte.
