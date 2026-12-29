@@ -36,95 +36,75 @@ Estos hitos pueden activarse:
 
 ***
 
+## Ganado / Perdido o Resuelto / No resuelto
+
+«Ganado» y «Perdido» funcionan bien en ventas, pero no siempre describen una atención de soporte o postventa. Puedes elegir con qué nombres se cierran los tickets en tu cuenta: **Ganado / Perdido** o **Resuelto / No resuelto**.
+
+Para cambiarlo, abre tu embudo en **Atender → Embudo**, haz clic en **⋯**, elige **Editar embudo**, entra a **Ticket** y abre la pestaña **Cierre**. Solo pueden cambiarlo el dueño de la cuenta o un Super Administrador.
+
+<figure><img src="../.gitbook/assets/ch-11-resuelto.webp" alt="Selector para cerrar los tickets como Ganado / Perdido o Resuelto / No resuelto"><figcaption></figcaption></figure>
+
+{% hint style="info" %}
+Cambia el nombre del resultado en toda la cuenta, no la forma de cerrar. En esta guía usamos Ganado y Perdido; si eliges la otra opción, equivalen a Resuelto y No resuelto.
+{% endhint %}
+
+***
+
 ## Cómo cerrar un ticket
 
-Existen cinco formas principales de cerrar un ticket dentro de la plataforma. Todas se configuran desde la misma sección. A continuación se describen y se muestran los pasos para cada una:
+Existen cinco formas principales de cerrar un ticket en Vambe. Las automáticas se arman con **Workflows**: eliges qué las activa y agregas la acción **Cerrar ticket**.
 
 {% stepper %}
 {% step %}
 #### Cierre al entrar a una etapa (ejemplo: Finalizado)
 
-Este método se usa cuando el simple hecho de ingresar a una etapa específica **confirma que el ticket fue exitoso**.
-
-Ejemplo: etapa “Finalizado” en un embudo de agendamiento.
+Este método se usa cuando el simple hecho de ingresar a una etapa específica **confirma que el ticket fue exitoso**, como la etapa «Finalizado» en un embudo de agendamiento.
 
 Pasos:
 
-1. Ir a la etapa donde quieres configurar esta acción.
-2. Hacer clic en **Configuraciones**.
-3. Entrar a **Acciones automáticas**.
+1. Ve a **Construir → Workflows** y haz clic en **Crear Flow**.
+2. Como disparador, elige **Ingreso a etapa** y selecciona la etapa.
+3. Agrega la acción **Cerrar ticket**.
+4. En **Nuevo estado del ticket**, elige **Ganado**, **Perdido** o **Decidir con IA**.
+5. En **Seleccionar etapa de retorno**, define dónde queda el contacto para su próxima interacción: la primera etapa del embudo, la misma etapa u otra que elijas.
+6. Guarda y activa el workflow.
 
-![](<../.gitbook/assets/image png 4.png>)
+<figure><img src="../.gitbook/assets/nd-workflow-cerrar-ticket.webp" alt="Acción Cerrar ticket con el nuevo estado y la etapa de retorno"><figcaption></figcaption></figure>
 
-4. En el menú izquierdo, seleccionar **Resolución (Ganado/Perdido)**.
-5. En “configurar activación”, seleccionar **Cuando un contacto entre a una etapa**.
-6. En el panel derecho, elegir si esa etapa debe marcar el ticket como **ganado** o **perdido**.
-7. Activar o desactivar el **switch de cierre de ticket**, según si deseas que el ticket se cierre (archive) automáticamente.
+Un mismo workflow puede resolver ambos resultados. En este ejemplo, los tickets que entran a la etapa Ganado se cierran como ganados y los demás, como perdidos:
 
-![](<../.gitbook/assets/image png 2.png>)
+<figure><img src="../.gitbook/assets/nd-workflow-cierre.webp" alt="Workflow que cierra el ticket como ganado o perdido según la etapa"><figcaption></figcaption></figure>
 
-8. Si se cierra, seleccionar:
-   * **Embudo** donde se cerrará.
-   * **Etapa de retorno**, normalmente la primera etapa.
-9. Guardar la acción automática.
+{% hint style="info" %}
+Para ver qué workflows actúan sobre una etapa, haz clic en su ícono de configuración en el embudo y elige **Workflows**. Ahí mismo puedes activarlos o desactivarlos.
+{% endhint %}
 
-Ahora cuando entre alguien a la etapa "Finalizado"...
-
-![](<../.gitbook/assets/ezgif 7b50f3265ea82399 gif.gif>)
+<figure><img src="../.gitbook/assets/nd-etapa-menu.webp" alt="Menú de configuración de una etapa con la opción Workflows"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 #### Cierre por tiempo de inactividad (sin respuesta)
 
-Se usa cuando un ticket debe considerarse perdido si el cliente no avanza después de cierto plazo.
-
-Ejemplo: etapa inicial “Información de agendamiento”, donde un cliente que no agenda después de X días se considera no interesado.
+Se usa cuando un ticket debe considerarse perdido si el cliente no avanza después de cierto plazo. Por ejemplo, en la etapa inicial «Información de agendamiento», un cliente que no responde en dos días se considera no interesado.
 
 Pasos:
 
-1. Entrar a la etapa correspondiente.
-2. Ir a **Configuraciones → Acciones automáticas**.
-
-![](<../.gitbook/assets/image png 4.png>)
-
-3. En el menú izquierdo, seleccionar **Resolución (Ganado/Perdido)**.
-4. Elegir la opción **tiempo**.
-5. Definir el tiempo de espera (ejemplo: 2 días).
-
-![](<../.gitbook/assets/image png Nov 18 2025 09 16 06 1309 PM.png>)
-
-6. Seleccionar si el ticket será marcado como **ganado** o **perdido**.
-7. Activar el **cierre de ticket** si corresponde.
-8. Seleccionar el embudo y la etapa de retorno.
-9. Editar y guardar.
+1. Crea un workflow con el disparador **Inactividad del contacto**.
+2. Define el tiempo de espera (ejemplo: 2 días) y las etapas que quieres monitorear.
+3. Agrega la acción **Cerrar ticket**, elige **Perdido** y la etapa de retorno.
+4. Guarda y activa el workflow.
 {% endstep %}
 
 {% step %}
 #### Cierre periódico (por horario o día específico)
 
-Permite cerrar tickets de forma automática cada cierto día y hora, sin depender de un evento puntual del cliente.
-
-Ejemplos:
-
-* Todos los lunes a las 09:00
-* Todos los martes a las 16:00
+Permite cerrar tickets cada cierto día y hora, sin depender de un evento puntual del cliente. Por ejemplo, todos los lunes a las 09:00.
 
 Pasos:
 
-1. Entrar a **Configuraciones → Acciones automáticas** desde la etapa correspondiente.
-
-![](<../.gitbook/assets/image png 4.png>)
-
-2. En el menú izquierdo, ir a **Resolución (Ganado/Perdido)**.
-
-![](<../.gitbook/assets/image png Nov 18 2025 09 20 01 9097 PM.png>)
-
-3. Seleccionar **Periódicamente**.
-4. Definir el día y la hora.
-5. Elegir si marcar como **ganado** o **perdido**.
-6. Activar el **cierre de ticket** si deseas que el ticket se archive.
-7. Elegir embudo y etapa de retorno.
-8. Guardar la acción.
+1. Crea un workflow con el disparador **Trigger Recurrente** y define el día y la hora.
+2. Agrega la acción **Cerrar ticket**, elige el estado y la etapa de retorno.
+3. Guarda y activa el workflow.
 {% endstep %}
 
 {% step %}
@@ -134,54 +114,50 @@ Es la forma más directa y permite decidir caso por caso.
 
 Pasos:
 
-1. Haz click sobre el ticket para abrirlo.
-2. En el menú derecho, ingresar a la sección de **Información del ticket**.
-3. Seleccionar si se marca como **ganado** o **perdido**.
+1. Haz clic sobre el ticket para abrirlo.
+2. En el panel derecho, abre **Información del Ticket**.
+3. Haz clic en **Marcar Ganado** o **Marcar Perdido**.
 
-![](<../.gitbook/assets/image png Nov 18 2025 09 22 44 8535 PM.png>)
+<figure><img src="../.gitbook/assets/nd-ticket-marcar.webp" alt="Información del Ticket con los botones Marcar Ganado y Marcar Perdido"><figcaption></figcaption></figure>
 
-4. Si quieres cerrarlo, activar el **switch de cierre de ticket**.
-
-![](<../.gitbook/assets/image png Nov 18 2025 09 25 01 9731 PM.png>)
-
-5. Seleccionar el embudo y la etapa de retorno.
-
-![](<../.gitbook/assets/image png Nov 18 2025 09 25 01 9731 PM.png>)
-
-6. Guardar los cambios.
+También puedes hacerlo sin abrirlo, con los íconos ✓ y ✗ de su tarjeta en el embudo.
 {% endstep %}
 
 {% step %}
-#### Etapas Ganadoras o de Leads Perdidos
+#### Etapas ganadoras o perdidas
 
-Este método se utiliza cuando quieres que una etapa específica del embudo determine automáticamente si un ticket debe considerarse **ganado** o **perdido**, sin necesidad de configurar acciones automáticas adicionales. Una vez marcada como “Ganada” o “Perdida”, cualquier ticket que llegue a esa etapa se resolverá de inmediato según el tipo elegido.
+Este método se utiliza cuando quieres que una etapa del embudo determine por sí sola si un ticket se considera **ganado** o **perdido**, sin armar un workflow.
 
 Pasos:
 
-1. Ir al embudo donde deseas configurar esta acción.
-2. Seleccionar la etapa que quieres convertir en **etapa ganadora** o **etapa de leads perdidos**.
-3. Hacer clic en **Configuraciones** dentro de esa etapa.
+1. En el embudo, haz clic en el **ícono de configuración** de la etapa.
+2. Elige **Cambiar tipo de etapa**.
 
-![](<../.gitbook/assets/image png Nov 24 2025 09 08 35 4533 PM.png>)
+<figure><img src="../.gitbook/assets/nd-etapa-menu-tipo.webp" alt="Menú de configuración de una etapa con la opción Cambiar tipo de etapa"><figcaption></figcaption></figure>
 
-4. Desplazarte hacia abajo hasta encontrar la opción **Cambiar tipo de etapa**.
-5. Seleccionar si esa etapa será una:
-   * **Etapa Ganada**, o
-   * **Etapa Perdida**
+3. Selecciona **Etapa ganadora** o **Etapa perdida** y haz clic en **Guardar**.
 
-![](<../.gitbook/assets/image png Nov 24 2025 09 09 40 2030 PM.png>)
+<figure><img src="../.gitbook/assets/nd-etapa-tipo.webp" alt="Ventana Tipo de etapa con las opciones Etapa ganadora, Etapa perdida y Etapa normal"><figcaption></figcaption></figure>
 
-6. Guardar.
-
-Resultado: la etapa cambiará de color para indicar su tipo. Desde ese momento, cada vez que un ticket entre en esa etapa será automáticamente marcado como **ganado** o **perdido**.
-
-![](<../.gitbook/assets/image png Nov 24 2025 09 11 01 4797 PM.png>)
+La etapa cambia de color para indicar su tipo. Desde ese momento, cada ticket que entre en ella se considera **ganado** o **perdido**.
 {% endstep %}
 {% endstepper %}
 
 ***
 
-{% include "../.gitbook/includes/untitled.md" %}
+<details>
+
+<summary>¿Qué significa cerrar un ticket?</summary>
+
+Cerrar un ticket es archivarlo para que el cliente pueda generar un nuevo ticket en su próxima interacción.
+
+El cierre:
+
+* Mantiene el embudo limpio.
+* Permite medir correctamente la cantidad de interacciones por cliente.
+* No elimina información; solo archiva ese ciclo.
+
+</details>
 
 ***
 
@@ -193,6 +169,6 @@ Resultado: la etapa cambiará de color para indicar su tipo. Desde ese momento, 
   * tiempo de inactividad,
   * periodicidad programada,
   * o de manera manual.
-* Cada cierre requiere decidir si se activa o no el **switch de cierre de ticket**.
-* Todas las configuraciones se hacen desde **Configuraciones → Acciones automáticas → Resolución (ganado/perdido)**.
+* En cada cierre decides el estado del ticket y a qué etapa vuelve el contacto.
+* Los cierres automáticos se configuran en **Construir → Workflows**, con la acción **Cerrar ticket**.
 * El cierre archiva el ticket y deja al contacto listo para generar uno nuevo en el futuro.
